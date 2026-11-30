@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796051357941",
+  "versionTag": "dialogue-editor-1796052173182",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "eb1e2bfba53d7e7af31bf2fe4eefb87cd4c11ffbd761787493981dc4d4b2bb1a",
+  "gameSha256": "12533661c0899c75ba86ab150b999a0af482eeaf605ce761bcaece8103242b81",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
-  "pngImages": 60,
+  "pngImages": 61,
   "files": [
     {
       "path": "minigames/index.html",
       "bytes": 431343,
-      "sha256": "eb1e2bfba53d7e7af31bf2fe4eefb87cd4c11ffbd761787493981dc4d4b2bb1a"
+      "sha256": "12533661c0899c75ba86ab150b999a0af482eeaf605ce761bcaece8103242b81"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -356,6 +356,16 @@
       "path": "artwork-drafts/scene-ending-modern-poem-pendant-v1.prompt.json",
       "bytes": 1792,
       "sha256": "1522d1afa543d4a665fa36a28767de37e2a4f0be85f94ef58618556f097ffde6"
+    },
+    {
+      "path": "artwork-drafts/scene-summer-teaching-children-v2.png",
+      "bytes": 3020968,
+      "sha256": "a5cbaf226931857a7ed33c20b6f6d060636212ec6a9e3bd77721e348af0dc3fc"
+    },
+    {
+      "path": "artwork-drafts/scene-summer-teaching-children-v2.prompt.json",
+      "bytes": 1484,
+      "sha256": "d981a46e9cf49682252e89c4f68607d97a8a0fca93f86e4ec5c8cc15f8bd95c1"
     }
   ],
   "answerFreeGuidanceEntries": 245,

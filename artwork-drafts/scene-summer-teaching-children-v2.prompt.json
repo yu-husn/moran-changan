@@ -1,0 +1,10 @@
+{
+  "tool": "built-in image_gen",
+  "mode": "edit",
+  "date": "2026-11-30",
+  "file": "scene-summer-teaching-children-v2.png",
+  "source": "exec-92fab932-c367-404d-80fd-0c5349b8ed82.png",
+  "prompt": "Use case: precise-object-edit. Edit target: the supplied summer teaching scene. Make ONLY this correction: rotate the black calligraphy character 器 on the paper exactly 180 degrees within the plane of the sheet, preserving its perspective, so it is upright and naturally readable to Shen Qingshuang, the blue-robed woman sitting behind the desk and holding the brush. From the camera/viewer's side the character MUST therefore appear upside down. The TOP of the character should point toward the FRONT edge of the desk / camera; the BASE of the character should point toward the woman at the far edge of the paper. Do not simply redraw a viewer-upright character. Retain the same character 器, its size, black brush ink texture, and paper placement. Preserve the ENTIRE remainder exactly: the three children's faces, the two protagonists' faces, adult proportions, all five people's poses, outfits, hair ornaments, brush held in her hand, hands, desk, inkstone, ceramic pot, books, sunlit lattice window, background, colors, lighting, refined illustration style, canvas dimensions, and composition. No new objects, no captions or watermark.",
+  "editTarget": "scene-summer-teaching-children-v1.png",
+  "change": "紙上「器」字在紙面內旋轉180度，朝向女主角。"
+}
