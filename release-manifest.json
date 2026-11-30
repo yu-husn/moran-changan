@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796055456843",
+  "versionTag": "dialogue-editor-1796056113433",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "bf7273be014fe2f524920f161a59f42b971b88c9fbd84af567021a06edf48f33",
+  "gameSha256": "81003e6098a0b824914f6ae2c500af9ae9a6e6d8cab1e6cfee86590fa19faef0",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
-  "pngImages": 66,
+  "pngImages": 68,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 446189,
-      "sha256": "bf7273be014fe2f524920f161a59f42b971b88c9fbd84af567021a06edf48f33"
+      "bytes": 447384,
+      "sha256": "81003e6098a0b824914f6ae2c500af9ae9a6e6d8cab1e6cfee86590fa19faef0"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -391,6 +391,26 @@
       "path": "minigames/assets/cap112-seal-d.png",
       "bytes": 8841,
       "sha256": "d758210e5b84c18a71b4b753fe0ab901ae725a7b1e955f62f0e19d7cd5e5ed28"
+    },
+    {
+      "path": "artwork-drafts/scene-touhu-embrace-lesson-v1.png",
+      "bytes": 3181496,
+      "sha256": "20a7705cdb7a376fb533afc4d1e08caf36b47bdc5168a0c1aa1664ff8c390c5d"
+    },
+    {
+      "path": "artwork-drafts/scene-touhu-embrace-lesson-v1.prompt.json",
+      "bytes": 3262,
+      "sha256": "deb4046560c0408328b1ae77a42bcc10c9014db3301996f0b8137ba6bdc183e8"
+    },
+    {
+      "path": "artwork-drafts/scene-touhu-first-hit-v1.png",
+      "bytes": 3120655,
+      "sha256": "dc7b5114b9f3961c5ad56db4fae289dd7648e77b1e2f98e5a2a79e14fad50324"
+    },
+    {
+      "path": "artwork-drafts/scene-touhu-first-hit-v1.prompt.json",
+      "bytes": 2615,
+      "sha256": "7a2ff4ec3ff0cd8472c45566951ce7169fb77339a25eef3a3e8e6b2293924a47"
     }
   ],
   "answerFreeGuidanceEntries": 245,

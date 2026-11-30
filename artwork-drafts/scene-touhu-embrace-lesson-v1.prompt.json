@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-01",
+  "tool": "built-in image_gen",
+  "useCase": "illustration-story",
+  "title": "懷瑾從身後環抱清霜，帶她練習投箭",
+  "prompt": "Use case: illustration-story / historical-scene. Create ONE finished landscape 16:9 full-bleed narrative CG for the existing Traditional Chinese romantic adventure game 墨染長安. Input image roles: image 1 (the user's attached close embrace throwing lesson) is a POSE reference only; image 2 is the identity and exact chapter-two outfit reference for adult male Gu Huaijin; image 3 is the identity and exact chapter-two outfit reference for adult female Shen Qingshuang; image 4 is the existing garden, pot and quiver continuity reference. Depict the same two ADULT protagonists in their twenties. Gu Huaijin stands immediately behind Shen Qingshuang, gently embracing her from behind while teaching her to throw a wooden arrow into a touhu pot. His arm circles around her waist over her fully closed clothing, and his other hand naturally guides her throwing hand/forearm. She holds ONE wooden throwing arrow steadily, her shoulders relaxed, both looking attentively toward the open pot mouth, a gentle and slightly shy affectionate teaching moment. Preserve their recognizable faces, black long hair, her peach-blossom hair ornaments, and his silver hair crown / blue-green forehead ornament. Crucially match image 2 man's jade/dark emerald green and silver bamboo embroidery with ivory layers, and image 3 woman's apricot yellow and ivory floral robes, coral sash; do not copy the navy/pink outfit from pose reference 1. Same soft sunny Chinese courtyard as image 4: grey paving, pale wall with round moon window, willow, peach blossoms, pond and roofed pavilion. Ornate green patinated bronze and gold touhu pot with long central neck and three small symmetrical upward-facing mouths sits ON THE GROUND toward the right at a plausible throwing distance, NOT on a table; a finely detailed wooden quiver with resting arrows also stands on the ground, matching image 4. Wider three-quarter/full standing figures with normal adult head-to-body proportions; keep both faces, guiding hands and held arrow readable, not an extreme face close-up. Frame the couple near the central-left area and the pot on the right so the scene can be cropped for a portrait phone; keep faces and guiding hands around the upper-middle central region, leave the lowest quarter mostly paving/robes for the game's overlaid dialogue. Rich realistic romantic fantasy illustration, highly refined cloth and hair details, coherent anatomy with only two hands per person, soft natural light, subdued garden colors so outfits remain prominent, natural contact shadows. No text, no lettering, no captions, no UI, no collage, no border, no watermark. It is before the practice throw: arrow is still in her hand, no arrow in flight yet.",
+  "source": "C:/Users/user/.codex/generated_images/01a20405-b8e7-7ee0-923c-e9782abf1c20/exec-c40b5821-96f2-4498-a8e3-1dc0fbddcef3.png",
+  "savedTo": "C:\\Users\\user\\Desktop\\CODEX\\詞性遊戲\\output\\artwork-drafts\\scene-touhu-embrace-lesson-v1.png",
+  "width": 1672,
+  "height": 941,
+  "chapter": 2,
+  "palette": {
+    "male": "青綠銀",
+    "female": "杏黃米白"
+  }
+}

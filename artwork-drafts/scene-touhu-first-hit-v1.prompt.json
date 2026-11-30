@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-01",
+  "tool": "built-in image_gen",
+  "useCase": "illustration-story",
+  "title": "清霜放手投箭，箭成功落入中央壺口",
+  "prompt": "Use case: illustration-story, narrative continuity edit. This reference is the immediately preceding throwing-lesson scene in the game 墨染長安. Create ONE new 16:9 full-bleed CG showing the NEXT MOMENT, the young adult heroine Shen Qingshuang has successfully thrown her first arrow into the touhu pot. Preserve the exact recognizable adult male and female identities, hairstyles, faces and CHAPTER TWO outfits: his jade dark emerald green robe with silver bamboo embroidery and ivory layers, her apricot yellow and ivory embroidered floral robe with coral sash. Preserve the exact same soft sunlit garden camera position, white moon-window wall, willow, peach blossoms, pond, pavilion, ornate patinated green-bronze and gold four-mouth touhu pot ON THE GROUND at the right, finely detailed wooden quiver on the ground. Change the action only: her throwing hand is OPEN and empty, extended naturally at the end of the throw, no arrow still in her hand. Show the single thrown wooden arrow successfully entering the pot's tall CENTRAL upward-facing mouth, its front/tip already inside the dark opening and its feathered tail projecting clearly above the rim; arrow should be a plausible length similar to the quiver arrows and visually unmistakable, no impossible floating arrow or penetrating solid bronze. The man stands just behind and beside her, his teaching hand now released, proud gentle smile as he watches the successful shot; she looks toward the pot with a delighted relieved smile. Warm and slightly shy romantic mood suitable for a school reading game, fully clothed. Retain normal adult proportions and clear natural hands. Couple near central-left with their faces and hands in upper-middle, pot on right, enough empty paving/robes in lowest quarter for a later dialogue panel. Detailed realistic romantic fantasy illustration matched to reference. No text, captions, UI, arrows as diagrams, motion streaks, collage, border, watermark. The arrow is IN THE POT, not held; do not show a second thrown arrow. Keep the same single scene and lighting.",
+  "source": "C:/Users/user/.codex/generated_images/01a20405-b8e7-7ee0-923c-e9782abf1c20/exec-6f2da391-c190-4a4f-b4a7-3815c31ea0ce.png",
+  "savedTo": "C:\\Users\\user\\Desktop\\CODEX\\詞性遊戲\\output\\artwork-drafts\\scene-touhu-first-hit-v1.png",
+  "width": 1672,
+  "height": 941,
+  "chapter": 2,
+  "palette": {
+    "male": "青綠銀",
+    "female": "杏黃米白"
+  }
+}
