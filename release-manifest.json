@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796052173182",
+  "versionTag": "dialogue-editor-1796053079934",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "12533661c0899c75ba86ab150b999a0af482eeaf605ce761bcaece8103242b81",
+  "gameSha256": "2e0fe07a8ee17351e7ccd9ffc5262dfbd4fd9fac07c50a8693e2f1483f8a7d23",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
-  "pngImages": 61,
+  "pngImages": 66,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 431343,
-      "sha256": "12533661c0899c75ba86ab150b999a0af482eeaf605ce761bcaece8103242b81"
+      "bytes": 437719,
+      "sha256": "2e0fe07a8ee17351e7ccd9ffc5262dfbd4fd9fac07c50a8693e2f1483f8a7d23"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -366,6 +366,31 @@
       "path": "artwork-drafts/scene-summer-teaching-children-v2.prompt.json",
       "bytes": 1484,
       "sha256": "d981a46e9cf49682252e89c4f68607d97a8a0fca93f86e4ec5c8cc15f8bd95c1"
+    },
+    {
+      "path": "minigames/assets/cap112-seal-options.png",
+      "bytes": 47385,
+      "sha256": "a7cd89593f5fe01107416f13f3e1c53305b78243b33b2fc18460d6428301f951"
+    },
+    {
+      "path": "minigames/assets/cap112-seal-a.png",
+      "bytes": 11159,
+      "sha256": "6114291d0c5259355587d05c5904c8ae1e72f285b960f457f4c87c84b53919ac"
+    },
+    {
+      "path": "minigames/assets/cap112-seal-b.png",
+      "bytes": 9672,
+      "sha256": "ef2b52598d2b2fe8852811a8c2bb00ffde7fd4d8bf8f3d07e7911cfe931aa041"
+    },
+    {
+      "path": "minigames/assets/cap112-seal-c.png",
+      "bytes": 10538,
+      "sha256": "dea73b8b54b9a890d4afde7d408595ba4964dd8d372f1814c272f346e629c51e"
+    },
+    {
+      "path": "minigames/assets/cap112-seal-d.png",
+      "bytes": 8841,
+      "sha256": "d758210e5b84c18a71b4b753fe0ab901ae725a7b1e955f62f0e19d7cd5e5ed28"
     }
   ],
   "answerFreeGuidanceEntries": 245,
