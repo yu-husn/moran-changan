@@ -1,0 +1,13 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-11-30",
+  "file": "scene-autumn-accounting-together-v1.png",
+  "source": "exec-49aeddb2-85af-465d-86a3-b0ca04ddef53.png",
+  "prompt": "Use case: illustration-story. One finished wide 16:9 Chinese historical romance game CG, precisely retain the two young adults' facial identities, beauty, hairstyles and refined semi-realistic illustrated style from image 1. Image 2 is the same hero's moon-white and pale aqua costume reference; image 3 is the same heroine's lake-blue silver costume reference. Scene: autumn evening in their Tang dynasty Chang'an wooden study, open lattice window reveals gold-brown leaves and dusk. Couple seated together at an elegant wooden desk by a single warm bronze oil lamp. Gu Huaijin is practicing numbers in a household account book with a brush, slightly embarrassed and amused by a small mistake. Shen Qingshuang leans close pointing at the ledger, playfully smiling, affectionate eye contact. Show both hands naturally and both upper bodies, normal adult proportions. Paper contains only a few sparse simple ink marks, no captions, no large generated words. Tiny jade double-loop pendant can rest at her waist. Keep the background gently muted, clothing and faces the main visual focus, warm lamplight not dark, delicate fabrics and wood grain, no modern objects, no extra people, no UI or watermark. Composition centered so both people remain readable when cropped for a portrait phone.",
+  "editPrompt": "Edit target: the supplied autumn study illustration. Preserve both protagonists' faces, hairstyles, adult proportions, expressions, gestures, white-aqua and blue-silver hanfu, desk, window and autumn lighting exactly. Make three precise continuity corrections only: (1) REMOVE the pale green interlocking double-circle jade pendant hanging at the heroine's waist on the left. She has not received that gift yet; leave only cloth belt and tassels there. (2) Replace the glass-chimney Victorian-looking oil lamp at the right with a historically inspired open bronze oil dish on a slender bronze stand, with a small uncovered flame, no glass chimney. Keep the same soft warm illumination. (3) Replace the abacus on the lower right with a simple closed wooden writing-supplies box. Keep the composition, canvas dimensions and every other part as unchanged as possible. No text or watermark.",
+  "references": [
+    "scene-ending-tang-calligraphy-together-soft-v1.png",
+    "gu-ch3-moonwhite-aqua-v1.png",
+    "shen-ch3-lakeblue-silver-v1.png"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-11-30",
+  "file": "scene-winter-observatory-letter-v1.png",
+  "source": "exec-53ed5804-92b3-4850-b4cf-7442669172ff.png",
+  "prompt": "Use case: illustration-story. Create one wide 16:9 completed CG for the same refined Chinese historical romance game. Reference image 1 fixes the hero and heroine's exact faces, hairstyles and drawing style; images 2 and 3 fix moon-white/aqua hero and lake-blue/silver heroine costumes. Scene: a winter evening in Tang dynasty Chang'an. The same couple sit together beside a low writing desk in Gu Huaijin's study, reading a folded letter from the observatory. Soft snow on branches and rooftops seen through lattice window, warm open bronze oil-dish light indoors, no glass chimney. He holds the letter in one hand and gently points to it, she listens with a wistful but hopeful expression; another hand rests naturally beside hers. Paper angled to camera with indistinct ink strokes, no generated readable text. Plain cloth waist belt and tassels on heroine, NO double-loop jade pendant yet, since it will be gifted later. Keep both adults' natural proportions and both faces in the middle half of the composition, clear hands, tender quiet companionship. Deep background desaturated and subdued, clothing more vivid; detailed silk and warm wood, atmospheric but bright enough to see clearly. No modern objects, no extra people, no UI, no captions or watermark.",
+  "references": [
+    "scene-ending-tang-calligraphy-together-soft-v1.png",
+    "gu-ch3-moonwhite-aqua-v1.png",
+    "shen-ch3-lakeblue-silver-v1.png"
+  ]
+}

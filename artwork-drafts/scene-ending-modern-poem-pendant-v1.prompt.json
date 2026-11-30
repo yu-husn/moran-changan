@@ -1,0 +1,11 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-11-30",
+  "file": "scene-ending-modern-poem-pendant-v1.png",
+  "source": "exec-db682919-c71e-4a11-b54a-b692dcd623fc.png",
+  "prompt": "Use case: illustration-story. One finished wide 16:9 CG for the modern ending of this illustrated Chinese romance game. Image 1 is the exact identity, modern clothing and painterly style reference: same young woman in coral blouse and ivory skirt, long dark hair with a small pink floral clip, guide lanyard; same young man in navy shirt and beige trousers, long dark hair. Image 2 is the exact museum and framed calligraphy exhibit reference. Scene: several months after returning to the present, the pair stand together beside this familiar framed calligraphy in the bright serene museum. They look lovingly toward one another and the exhibit, heroine touches a small pale green two-interlocking-circles jade pendant hanging from a long delicate necklace outside her blouse. He gently points toward the small inscription margin near the left signature of the calligraphy. Preserve the poem characters from image 2 exactly as a coherent artwork, do not invent different large characters. Leave a narrow plain pale paper margin next to the signature for small annotation; the exact annotation will be shown by the game's separate readable inset. Compose the two people in middle/right half, heads same natural adult scale, visible at least to knees, framed artwork visible on left/center, calm restrained museum background. Faces, hands, clothing consistent with reference 1, romance warm and gentle, background colors subdued. No other people, no UI, no captions, no watermark.",
+  "references": [
+    "scene-ending-modern-museum-together-soft-v1.png",
+    "scene-modern-museum-cuihu-exhibit-v2.png"
+  ]
+}

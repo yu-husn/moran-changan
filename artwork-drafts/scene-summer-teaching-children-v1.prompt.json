@@ -1,0 +1,12 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-11-30",
+  "file": "scene-summer-teaching-children-v1.png",
+  "source": "exec-b7f14445-8195-46a1-8dad-9fa01477be6a.png",
+  "prompt": "Use case: illustration-story. Create one complete wide 16:9 narrative game illustration, detailed refined semi-realistic Chinese historical romance painting, matching these existing game references. Input image 1 is style and character identity reference (the couple at the writing desk); images 2 and 3 are exact costume and facial references for the same hero and heroine. Scene: Tang dynasty Chang'an, summer afternoon inside Gu Huaijin's tasteful wooden study, leafy green garden visible through lattice windows. Shen Qingshuang in lake-blue and silver embroidered hanfu is gently teaching three cute Tang-dynasty children, two girls and one boy about 9-12 years old, wearing plain pale cream, sage and dusty-rose historical robes, no modern uniforms. Children seated at a low wooden desk on the left/center, smiling and thanking her, faces clearly visible. Hero Gu Huaijin in moon-white/pale-aqua silver bamboo embroidered hanfu stands beside her on right, watching with a warm admiring smile. Feminine head-to-body proportions natural, identities strongly consistent, no oversized heads. A brush, inkstone and a small ceramic vessel on the desk; paper can have a single large clear Chinese character 器, otherwise no text. Frame everyone from at least waist/knees, balanced five-person composition, protagonist faces around upper middle, scene background softly muted and less saturated than clothing. Gentle daylight, affectionate everyday atmosphere, polished rich fabric and wood detail, no modern objects, no UI, no captions, no watermark. This must look like a complete story scene, not a collage, grid or character sheet.",
+  "references": [
+    "scene-ending-tang-calligraphy-together-soft-v1.png",
+    "gu-ch3-moonwhite-aqua-v1.png",
+    "shen-ch3-lakeblue-silver-v1.png"
+  ]
+}

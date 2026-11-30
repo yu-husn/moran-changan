@@ -1,0 +1,10 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-11-30",
+  "file": "scene-ending-tang-lantern-pendant-v1.png",
+  "source": "exec-e7935bce-cadd-461a-8575-5de8c5f8511d.png",
+  "prompt": "Use case: illustration-story. One complete wide 16:9 Chinese historical romance CG. Use the supplied Tang study couple as exact identity and art-style reference. Scene: the following year's Lantern Festival in Tang Chang'an, a quiet stone bridge and garden walkway above the river, soft distant lanterns and subdued architectural colors. Same young woman Shen Qingshuang, natural adult proportions, pink floral hair ornaments and delicate forehead ornament, wearing a beautiful rouge-red and champagne-gold embroidered hanfu. Same young man Gu Huaijin, long black hair with silver crown and turquoise forehead band, wearing black-burgundy and muted-gold embroidered robes. They stand close, lovingly smiling at each other, holding hands. Her free hand touches a clearly visible small pale green jade pendant at her waist: two round interlocking loops, symmetrical, delicate, NOT a heart shape. He carries a small rolled calligraphy scroll tucked under his free arm. Show their bodies to below knees, both heads the same natural scale; keep couple in middle half of frame so portrait crops can follow them. Background lanterns less saturated than their clothes, soft warm night light with readable faces, refined silk texture, realistic hands, elegant gentle romance suitable for middle-school educational story. No modern objects, no text, no UI, no captions or watermark.",
+  "references": [
+    "scene-ending-tang-calligraphy-together-soft-v1.png"
+  ]
+}

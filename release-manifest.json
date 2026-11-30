@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1795831406157",
+  "versionTag": "dialogue-editor-1796051357941",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "79bd9959d2f517afb8fa257a41e05faa98e07ee61d178db0eb8df2bcc6fb91b3",
+  "gameSha256": "eb1e2bfba53d7e7af31bf2fe4eefb87cd4c11ffbd761787493981dc4d4b2bb1a",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
-  "pngImages": 55,
+  "pngImages": 60,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 410706,
-      "sha256": "79bd9959d2f517afb8fa257a41e05faa98e07ee61d178db0eb8df2bcc6fb91b3"
+      "bytes": 431343,
+      "sha256": "eb1e2bfba53d7e7af31bf2fe4eefb87cd4c11ffbd761787493981dc4d4b2bb1a"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -306,17 +306,67 @@
       "path": "minigames/assets/touhu-wood-quiver-matching-v1.png",
       "bytes": 2059744,
       "sha256": "0219a6b35570cd766775e7c25d3d87d491ad4e892d09b44945453f68047d8fa6"
+    },
+    {
+      "path": "artwork-drafts/scene-summer-teaching-children-v1.png",
+      "bytes": 3180396,
+      "sha256": "b5ebe306a153551213334581f4cd11e41d25e003961f4cefadcf8d611d337fa3"
+    },
+    {
+      "path": "artwork-drafts/scene-summer-teaching-children-v1.prompt.json",
+      "bytes": 1976,
+      "sha256": "dedf38d76eb42c8d2aab5526e91fc1b28d2a06e76aaadad743bf1c580b92d868"
+    },
+    {
+      "path": "artwork-drafts/scene-autumn-accounting-together-v1.png",
+      "bytes": 2783817,
+      "sha256": "4f66c09c0b43d1004051ec3251d56ec622b5c4eae8857a1ef0c714368d71e74d"
+    },
+    {
+      "path": "artwork-drafts/scene-autumn-accounting-together-v1.prompt.json",
+      "bytes": 2536,
+      "sha256": "797168309d965c78efc973de0ebb4afe2b4ee9ed39d8a596f4a75d8e76858284"
+    },
+    {
+      "path": "artwork-drafts/scene-winter-observatory-letter-v1.png",
+      "bytes": 3016144,
+      "sha256": "98ec7787027aa8a36f302f6643ce83ba41137f308e36190fb3732c80c7efd45c"
+    },
+    {
+      "path": "artwork-drafts/scene-winter-observatory-letter-v1.prompt.json",
+      "bytes": 1606,
+      "sha256": "c6cb136f5f9ec36faf38617c80d9b2e159753e2231ea5d3552a58b3c664561f7"
+    },
+    {
+      "path": "artwork-drafts/scene-ending-tang-lantern-pendant-v1.png",
+      "bytes": 3053228,
+      "sha256": "14fcd84798cfad98a538edf964c6c16e6b7cca638d57d8223bb3bbb89a08ae0a"
+    },
+    {
+      "path": "artwork-drafts/scene-ending-tang-lantern-pendant-v1.prompt.json",
+      "bytes": 1642,
+      "sha256": "6129460b806092cf79e060ad57864b1b793146b73cb33dcda970fe4d330d0b95"
+    },
+    {
+      "path": "artwork-drafts/scene-ending-modern-poem-pendant-v1.png",
+      "bytes": 2565473,
+      "sha256": "63bbac486d8fbbbb03d11759547aa7213cbe07ecc72f6a9a4a898d2e48568bae"
+    },
+    {
+      "path": "artwork-drafts/scene-ending-modern-poem-pendant-v1.prompt.json",
+      "bytes": 1792,
+      "sha256": "1522d1afa543d4a665fa36a28767de37e2a4f0be85f94ef58618556f097ffde6"
     }
   ],
   "answerFreeGuidanceEntries": 245,
   "speakingCharacters": 11,
-  "checkedDialogueInstances": 261,
-  "storyDialogueInstances": 260,
+  "checkedDialogueInstances": 292,
+  "storyDialogueInstances": 291,
   "quotedClueInstances": 1,
-  "skippedDialogueSlots": 50,
+  "skippedDialogueSlots": 57,
   "followupOnlySlots": 3,
-  "removedDialogueSlots": 54,
-  "removedReplySlots": 48,
+  "removedDialogueSlots": 61,
+  "removedReplySlots": 52,
   "visualAssets": {
     "touhuBackground": "artwork-drafts/scene-touhu-garden-empty-v3.png",
     "touhuQuiver": "minigames/assets/touhu-wood-quiver-matching-v1.png",
@@ -325,5 +375,7 @@
   "activeQuestionPool": 239,
   "excludedQuestionIds": [
     "ALL-145"
-  ]
+  ],
+  "storyFlowVersion": 2,
+  "updatedDate": "2026-11-30"
 }
