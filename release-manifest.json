@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796128482419",
+  "versionTag": "dialogue-editor-1796133217716",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "8f293b28c2d3cee07e527f605e11cf62d5f0356b23053bb451b831ff5072feab",
+  "gameSha256": "60129ef64bcf5a9d27cd34d595237acc9df8f806b33979b909b0d448b22f7053",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
-  "pngImages": 76,
+  "pngImages": 77,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 498447,
-      "sha256": "8f293b28c2d3cee07e527f605e11cf62d5f0356b23053bb451b831ff5072feab"
+      "bytes": 508069,
+      "sha256": "60129ef64bcf5a9d27cd34d595237acc9df8f806b33979b909b0d448b22f7053"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -546,6 +546,26 @@
       "path": "artwork-drafts/changan-couple-interactions-manifest-v1.json",
       "bytes": 12782,
       "sha256": "5368f0d0f10e5c72489d098c7b342c86670f6504dfda620a6525aa2440a814da"
+    },
+    {
+      "path": "minigames/assets/changan-romance-opening-poster-v2.png",
+      "bytes": 1835112,
+      "sha256": "5bb4f2d09903799f889d4326651c59c3fe4aaddc661c2152dbedbc4e7f659b21"
+    },
+    {
+      "path": "minigames/assets/changan-romance-opening-mobile-v2.mp4",
+      "bytes": 13395534,
+      "sha256": "b89887884970793622cf3aec4e471ebe341946d4e3ec34479994a624e16a344c"
+    },
+    {
+      "path": "minigames/assets/changan-romance-opening-v2.mp4",
+      "bytes": 31260238,
+      "sha256": "42cd9d17969ec4a022145141c1e653cbed2eec904f9b6b97c3e4d9e9bcb1a79e"
+    },
+    {
+      "path": "artwork-drafts/changan-couple-interactions-manifest-v2.json",
+      "bytes": 13151,
+      "sha256": "5715997e292225820483a77c403fb85506ca4d69f48fb162f4c46d725561a2f1"
     }
   ],
   "answerFreeGuidanceEntries": 245,

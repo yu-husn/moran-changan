@@ -335,24 +335,70 @@ dialog.art-viewer[open]{display:flex;flex-direction:column}.art-viewer::backdrop
  .scene.story-layout:not(.is-silent){--story-header:104px;--story-reading:250px;height:auto;min-height:100svh;grid-template-rows:var(--story-header) minmax(210px,52svh) var(--story-reading);overflow:visible}
 }
 
-/* The film and title occupy separate columns so no faces sit behind menu copy. */
-.scene.opening-title{display:grid;grid-template-columns:minmax(300px,.85fr) minmax(0,1.6fr);align-items:center;gap:clamp(22px,4vw,60px);min-height:100svh;padding:42px max(24px,4vw);background:radial-gradient(ellipse at 78% 35%,#78544355,transparent 64%),#10353d;overflow:visible}
-.scene.opening-title:before,.scene.opening-title:after{display:none}
-.opening-title .title-copy{position:static;top:auto;max-width:none;margin:0;padding:20px 0 20px 26px;background:none;backdrop-filter:none}
-.opening-title h1{font-size:clamp(40px,5.1vw,76px);white-space:nowrap;letter-spacing:.12em;line-height:1.3}
-.opening-title .subtitle{font-size:clamp(25px,2.8vw,38px);margin-bottom:24px}
-.opening-title .title-copy p{font-size:.97rem;line-height:1.9}
-.opening-title .actions{margin-top:22px}.opening-title .title-credit{margin-bottom:0}
-.opening-film-panel{min-width:0;width:100%}
-.opening-film{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#102f36;border:1px solid #bba477;border-radius:6px;box-shadow:0 18px 45px #051b2766}
-.opening-film-tools{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-top:14px}
-.opening-film-tools>a{color:#f2d69d;font-size:.8rem;line-height:1.7;text-underline-offset:5px;padding:10px 0;min-height:44px}
+
+/* A story title, with the film as its setting rather than a separate player card. */
+.scene.opening-title.cinematic-title{--cover-gold:#efd7a1;--cover-ink:#0c2429;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;gap:0;position:relative;height:100svh;min-height:100svh;padding:24px max(28px,4.5vw) max(24px,env(safe-area-inset-bottom));overflow:hidden;background:#163038;isolation:isolate;color:#fff4d7}
+.cinematic-title:before,.cinematic-title:after{display:none}
+.cinematic-title .opening-ambient{position:absolute;inset:-3%;z-index:0;background:url('assets/changan-romance-opening-poster-v2.png') center/cover;filter:blur(22px) saturate(.7);opacity:.65;pointer-events:none}
+.cinematic-title .opening-film-panel{position:absolute;inset:0;z-index:1;width:100%;height:100%;pointer-events:none}
+.cinematic-title .opening-film{display:block;width:100%;height:100%;aspect-ratio:auto;object-fit:contain;object-position:center;border:0;border-radius:0;background:transparent;box-shadow:none}
+.cinematic-title .opening-veil{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,#081d28b8,transparent 57%),linear-gradient(0deg,#071e28ed,transparent 35%),linear-gradient(180deg,#081d287a,transparent 27%)}
+.opening-topline{grid-row:1;z-index:4;position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:46px}
+.opening-mark{display:flex;align-items:center;gap:12px;color:#f0ddb7;text-shadow:0 2px 6px #081925}
+.opening-mark>span{display:grid;place-items:center;border:1px solid #e5c58d8f;background:#9d453dd9;width:31px;height:41px;font-size:24px;border-radius:2px;box-shadow:0 4px 20px #08232966}
+.opening-mark>small{font-size:.7rem;letter-spacing:.12em;line-height:1.7}
+.opening-topline nav{display:flex;align-items:center;gap:22px}
+.cinematic-title .opening-topline .btn{border:0;border-radius:0;border-bottom:1px solid #e3c99780;background:transparent;min-height:44px;padding:8px 1px;color:#fff0cf;font-size:.82rem;letter-spacing:.08em;text-shadow:0 2px 8px #00101e;box-shadow:none}
+.cinematic-title .opening-topline .btn:hover{border-color:#fff0c5;background:#ddbd7b10;transform:none}
+.cinematic-title .title-copy{grid-row:2;align-self:start;position:relative;inset:auto;transform:none;z-index:4;width:max-content;max-width:100%;margin:clamp(20px,6svh,75px) 0 0;padding:0;border:0;border-radius:0;background:none;backdrop-filter:none;box-shadow:none}
+.cinematic-title .title-copy h1{display:flex;gap:.03em;white-space:nowrap;margin:0;line-height:1.25;letter-spacing:.06em;font-family:'DFKai-SB','BiauKai','KaiTi','STKaiti',serif;font-size:clamp(64px,6.5vw,102px);font-weight:500;text-shadow:0 2px 3px #041c1d,0 8px 35px #00131fcc;color:#fff3d1}
+.cinematic-title .title-copy h1>span{display:block;animation:opening-ink-reveal 1.25s ease-out both}
+.cinematic-title .title-copy h1>span+span{color:#f3d9ac;animation-delay:.15s}
+.cinematic-title .title-copy .subtitle{margin:16px 0 0 6px;color:#f3c4bb;font-family:'DFKai-SB','BiauKai','KaiTi',serif;font-size:clamp(24px,2.5vw,36px);letter-spacing:.45em;text-shadow:0 2px 8px #041b25}
+.opening-bottom{grid-row:3;position:relative;z-index:4;display:flex;align-items:flex-end;justify-content:space-between;gap:28px;min-width:0}
+.opening-start{min-width:0}.opening-start .opening-tagline{margin:0 0 16px;color:#f4e4c7;font-size:.89rem;letter-spacing:.08em;line-height:1.8;text-shadow:0 2px 8px #001421}
+.cinematic-title .opening-start .actions{margin:0;gap:12px;align-items:stretch}
+.cinematic-title .opening-start .btn{min-height:53px;border-radius:3px;font-size:.95rem;letter-spacing:.1em;padding:12px 23px;box-shadow:0 5px 24px #04192066;transition:background .18s,border-color .18s,box-shadow .18s}
+.cinematic-title .opening-start .btn.primary{display:inline-flex;justify-content:space-between;align-items:center;gap:38px;min-width:218px;border:1px solid #f8dfaa;color:#2e3e3b;background:linear-gradient(110deg,#f7e6bd,#d4b476);box-shadow:0 0 25px #eac78323,0 6px 24px #061b2370}
+.cinematic-title .opening-start .btn.primary:hover{background:linear-gradient(110deg,#fff2d3,#ebcc91);box-shadow:0 0 30px #eac78344,0 6px 24px #061b2370;transform:none}
+.cinematic-title .opening-start .btn i{font-style:normal;font-size:1.1em}
+.cinematic-title .opening-start .btn.resume{border-color:#e3c99791;background:#17353b7a;color:#fff0cf;backdrop-filter:blur(5px)}
+.cinematic-title .opening-start .title-credit{font-size:.66rem!important;letter-spacing:.03em;margin:14px 0 0;color:#d9d2bc;text-shadow:0 2px 6px #08202a}
+.cinematic-title .opening-film-tools{display:block;width:min(265px,30vw);flex:none;margin:0;padding:0;color:#eddfc4;text-shadow:0 1px 6px #001625}
+#opening-film-caption{display:block;height:1.6em;line-height:1.6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:right;font-size:.72rem;letter-spacing:.07em}
+.opening-film-progress{height:1px;background:#efddba3b;margin:9px 0 4px;overflow:hidden}.opening-film-progress i{display:block;width:100%;height:100%;background:#f3d499;transform:scaleX(0);transform-origin:left}
+.opening-film-actions{display:flex;align-items:center;justify-content:flex-end;gap:16px}
+.cinematic-title .opening-film-actions .btn,.cinematic-title .opening-film-actions a{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:6px 0;border:0;border-radius:0;background:transparent;box-shadow:none;color:#eadcc0;font-size:.7rem;line-height:1.6;letter-spacing:.06em;text-decoration:none}
+.cinematic-title .opening-film-actions a:hover,.cinematic-title .opening-film-actions .btn:hover{color:#fff3cc;text-decoration:underline;text-underline-offset:6px;transform:none}
+.opening-petals{position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden}
+.opening-petals i{position:absolute;left:var(--x);top:-25px;width:10px;height:16px;border-radius:90% 15% 80% 20%;background:linear-gradient(125deg,#ffe8dd9c,#d48e9e64);opacity:0;filter:drop-shadow(0 0 2px #ecc3ad55);animation:opening-petal-drift var(--duration) var(--delay) linear infinite}
+@keyframes opening-petal-drift{0%{opacity:0;transform:translate3d(0,-5vh,0) rotate(0)}10%{opacity:.45}85%{opacity:.3}100%{opacity:0;transform:translate3d(var(--drift),110vh,0) rotate(280deg)}}
+@keyframes opening-ink-reveal{from{opacity:0;filter:blur(3px)}to{opacity:1;filter:blur(0)}}
+@media(min-width:1650px){.cinematic-title .title-copy{margin-top:8svh}.cinematic-title .title-copy h1{font-size:128px}}
 @media(max-width:900px){
- .scene.opening-title{grid-template-columns:minmax(0,1fr);padding:22px max(14px,4vw);gap:22px}
- .opening-film-panel{grid-row:1}.opening-title .title-copy{grid-row:2;padding:4px 0 6px 20px}
- .opening-title h1{font-size:clamp(38px,8vw,68px);margin-top:14px}.opening-title .subtitle{font-size:clamp(24px,5.5vw,34px);margin-bottom:16px}
- .opening-title .title-copy p{max-width:none;font-size:.95rem}.opening-title .actions{margin-top:18px}.opening-film-tools{margin-top:8px}
+ .scene.opening-title.cinematic-title{padding:20px 28px max(22px,env(safe-area-inset-bottom))}
+ .cinematic-title .title-copy{margin-top:5svh}.cinematic-title .title-copy h1{font-size:clamp(60px,9vw,88px)}
+ .cinematic-title .opening-start .btn.primary{min-width:190px;gap:24px}.opening-start .opening-tagline{font-size:.82rem}
 }
+@media(max-width:650px){
+ .scene.opening-title.cinematic-title{padding:15px 20px max(15px,env(safe-area-inset-bottom));grid-template-rows:44px minmax(0,1fr) auto}
+ .opening-topline{min-height:44px;gap:14px}.opening-mark>small{display:none}.opening-mark>span{width:27px;height:36px;font-size:22px}
+ .opening-topline nav{gap:18px}.cinematic-title .opening-topline .btn{font-size:.75rem;letter-spacing:.02em}
+ .cinematic-title .title-copy{margin-top:24px}.cinematic-title .title-copy h1{font-size:clamp(50px,13.4vw,72px);letter-spacing:.07em}.cinematic-title .title-copy .subtitle{font-size:24px;margin:10px 0 0 3px;letter-spacing:.35em}
+ .cinematic-title .opening-veil{background:linear-gradient(180deg,#081e2aba,transparent 39%),linear-gradient(0deg,#081e2af2,transparent 42%)}
+ .opening-bottom{display:block}.opening-start .opening-tagline{font-size:.79rem;letter-spacing:.03em;line-height:1.8;margin-bottom:11px}
+ .cinematic-title .opening-start .actions{gap:9px}.cinematic-title .opening-start .btn{min-height:48px;padding:11px 15px;font-size:.89rem}
+ .cinematic-title .opening-start .btn.primary{flex:1;min-width:0;justify-content:center;gap:16px}.cinematic-title .opening-start .btn.resume{flex:1;padding-left:10px;padding-right:10px}
+ .cinematic-title .opening-start .title-credit{margin-top:10px;font-size:.62rem!important}
+ .cinematic-title .opening-film-tools{width:100%;margin-top:4px}#opening-film-caption,.opening-film-progress{display:none}.opening-film-actions{justify-content:flex-end;gap:22px}.cinematic-title .opening-film-actions .btn,.cinematic-title .opening-film-actions a{min-height:36px;font-size:.68rem}
+ .opening-petals i{width:7px;height:12px}.opening-petals i:nth-child(n+6){display:none}
+}
+@media(max-height:520px) and (orientation:landscape){
+ .scene.opening-title.cinematic-title{padding:12px 24px;grid-template-rows:42px minmax(0,1fr) auto}
+ .cinematic-title .title-copy{margin-top:3px}.cinematic-title .title-copy h1{font-size:62px}.cinematic-title .title-copy .subtitle{font-size:23px;margin-top:1px}
+ .opening-start .opening-tagline{font-size:.7rem;margin-bottom:8px}.cinematic-title .opening-start .btn{min-height:44px;padding:9px 17px}.cinematic-title .opening-start .title-credit{margin-top:8px}.cinematic-title .opening-film-tools{width:230px}
+}
+@media(prefers-reduced-motion:reduce){.opening-petals{display:none}.cinematic-title .title-copy h1>span{animation:none}.cinematic-title .opening-start .btn{transition:none}}
 </style>
 </head>
 <body>
@@ -874,12 +920,13 @@ function speechDialogue(b,speaker,text,onNext,options={}){
 function title(){
  stop();restoreOriginalEnding();playing=false;const saved=load();state=saved||fresh();
  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches,small=window.matchMedia('(max-width: 650px)').matches;
- app.innerHTML=`<main class="scene title-screen opening-title" data-screen="title"><section class="title-copy"><div class="eyebrow">唐代長安・詞性與閱讀冒險</div><h1>墨染長安</h1><p class="subtitle">一筆相思</p><p>一幅書法，牽起跨越千年的相遇。<br>和沈清霜一起追查真相，<br>也讀懂顧懷瑾藏在筆墨裡的心意。</p><div class="actions"><button class="btn primary" id="new-journey">開始新旅程</button>${saved?'<button class="btn" id="resume-journey">接續旅程</button>':''}</div><div class="actions"><button class="btn ghost small" id="open-guide">任務說明</button><button class="btn ghost small" id="open-teacher">章節展示</button></div><p class="title-credit">五關・40題詞性＋5題會考・總分100<br>自動儲存於此瀏覽器，支援滑鼠、觸控與鍵盤。</p></section><section class="opening-film-panel" aria-label="清霜與懷瑾的相遇"><video id="opening-film" class="opening-film" ${reduced?'':'autoplay'} muted loop playsinline controls preload="metadata" poster="assets/changan-romance-opening-poster-v1.png" aria-label="依事件先後串接的22張兩人互動畫面"><source src="${small?'assets/changan-romance-opening-mobile-v1.mp4':'assets/changan-romance-opening-v1.mp4'}" type="video/mp4">你的瀏覽器無法播放影片。</video><div class="opening-film-tools"><button class="btn ghost small" id="opening-film-toggle">${reduced?'播放影片':'暫停影片'}</button><a href="../artwork-drafts/changan-couple-interactions-gallery.html" target="_blank" rel="noopener">互動圖庫・22張</a></div></section></main>`;
- const film=$('#opening-film'),toggle=$('#opening-film-toggle');let disposed=false,resumeOnVisible=false;
+ app.innerHTML=`<main class="scene title-screen opening-title cinematic-title" data-screen="title"><div class="opening-ambient" aria-hidden="true"></div><section class="opening-film-panel" aria-label="清霜與懷瑾的相遇"><video id="opening-film" class="opening-film" ${reduced?'':'autoplay'} muted loop playsinline preload="metadata" poster="assets/changan-romance-opening-poster-v2.png" aria-label="依事件先後串接的22張兩人互動畫面"><source src="${small?'assets/changan-romance-opening-mobile-v2.mp4':'assets/changan-romance-opening-v2.mp4'}" type="video/mp4"></video></section><div class="opening-veil" aria-hidden="true"></div><div class="opening-petals" aria-hidden="true">${Array.from({length:8},(_,i)=>'<i style="--x:'+(9+i*12)+'%;--delay:'+(-i*3.7)+'s;--duration:'+(18+i*1.8)+'s;--drift:'+(i%2?90:-80)+'px"></i>').join('')}</div><header class="opening-topline"><div class="opening-mark"><span>墨</span><small>唐代長安・詞性與閱讀冒險</small></div><nav aria-label="遊戲導覽"><button class="btn ghost small" id="open-guide">任務說明</button><button class="btn ghost small" id="open-teacher">章節展示</button></nav></header><section class="title-copy"><h1 aria-label="墨染長安"><span>墨染</span><span>長安</span></h1><p class="subtitle">一筆相思</p></section><footer class="opening-bottom"><div class="opening-start"><p class="opening-tagline">一幅書法，牽起跨越千年的相遇。</p><div class="actions"><button class="btn primary" id="new-journey"><span>開始新旅程</span><i aria-hidden="true">→</i></button>${saved?'<button class="btn resume" id="resume-journey">接續旅程</button>':''}</div><p class="title-credit">五關・40題詞性＋5題會考・總分100</p></div><div class="opening-film-tools"><span id="opening-film-caption">長安・顧府門前的相遇</span><div class="opening-film-progress" aria-hidden="true"><i id="opening-film-progress"></i></div><div class="opening-film-actions"><button class="btn ghost small" id="opening-film-toggle">${reduced?'播放影片':'暫停影片'}</button><button class="btn ghost small" id="opening-film-restart">重播</button><a href="../artwork-drafts/changan-couple-interactions-gallery.html" target="_blank" rel="noopener">互動圖庫</a></div></div></footer></main>`;
+ const film=$('#opening-film'),toggle=$('#opening-film-toggle'),caption=$('#opening-film-caption'),progress=$('#opening-film-progress'),cuts=[{"at":0,"title":"長安・顧府門前的相遇"},{"at":3.375,"title":"借你的肩膀一下"},{"at":6.75,"title":"書房窗外・耳邊低語"},{"at":10.125,"title":"書房裡的人離開了"},{"at":13.5,"title":"懷瑾辨認自己的原稿"},{"at":16.875,"title":"投壺比賽前・練習投箭"},{"at":20.25,"title":"庭園・第一箭投中了"},{"at":23.625,"title":"庭園・泥地上的數字"},{"at":27,"title":"同時拿起毛筆・指尖相觸"},{"at":30.375,"title":"隔天近午・河邊聚會"},{"at":33.75,"title":"曲水小歇・一方手帕"},{"at":37.125,"title":"那年夏天・顧府書房"},{"at":40.5,"title":"那年秋天・燈下記帳"},{"at":43.875,"title":"那年冬天・司天臺的回信"},{"at":47.25,"title":"同心結玉佩・一份心意"},{"at":50.625,"title":"馬車裡打瞌睡"},{"at":54,"title":"不小心靠上肩膀"},{"at":57.375,"title":"隔天早晨・回家的新線索"},{"at":60.75,"title":"結局・留在長安"},{"at":64.125,"title":"結局・留在長安"},{"at":67.5,"title":"結局・回到現代"},{"at":70.875,"title":"結局・回到現代"}];let disposed=false,resumeOnVisible=false;
  const update=()=>{if(!disposed){toggle.textContent=film.paused?'播放影片':'暫停影片';toggle.setAttribute('aria-label',film.paused?'播放首頁影片':'暫停首頁影片');}};
+ const timeline=()=>{if(disposed)return;const shot=cuts.findLast(c=>c.at<=film.currentTime)||cuts[0];caption.textContent=shot.title;progress.style.transform='scaleX('+(film.duration?Math.min(1,film.currentTime/film.duration):0)+')';};
  const play=()=>{const pending=film.play();pending?.catch(()=>{update();});};
- film.muted=true;film.addEventListener('play',update);film.addEventListener('pause',update);film.addEventListener('error',update);
- toggle.onclick=()=>{if(film.paused)play();else film.pause();};
+ film.muted=true;film.addEventListener('play',update);film.addEventListener('pause',update);film.addEventListener('error',update);film.addEventListener('timeupdate',timeline);
+ toggle.onclick=()=>{if(film.paused)play();else film.pause();};$('#opening-film-restart').onclick=()=>{film.currentTime=0;timeline();play();};
  const visibility=()=>{if(document.hidden){resumeOnVisible=!film.paused;film.pause();}else if(resumeOnVisible){resumeOnVisible=false;play();}};
  document.addEventListener('visibilitychange',visibility);
  cleanup=()=>{disposed=true;document.removeEventListener('visibilitychange',visibility);film.pause();film.removeAttribute('src');film.querySelectorAll('source').forEach(source=>source.removeAttribute('src'));film.load();};
