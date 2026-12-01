@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796119123721",
+  "versionTag": "dialogue-editor-1796119574973",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "3b45dcd25e5fa9f9d1c0502a85dff888dfc816b97bdf8b14779b809f4363222b",
+  "gameSha256": "efb255bc426ec02196e3aeb1dd5424bcb13955bc58c282eec2bf58e5c10ef4e4",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
-  "pngImages": 74,
+  "pngImages": 75,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 490255,
-      "sha256": "3b45dcd25e5fa9f9d1c0502a85dff888dfc816b97bdf8b14779b809f4363222b"
+      "bytes": 490929,
+      "sha256": "efb255bc426ec02196e3aeb1dd5424bcb13955bc58c282eec2bf58e5c10ef4e4"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -459,8 +459,8 @@
     },
     {
       "path": "review/index.html",
-      "bytes": 282737,
-      "sha256": "582859db7476b271f18f7d99ffc225ca59eaac8089893bb6e7a577729a14c9ce"
+      "bytes": 283077,
+      "sha256": "df7be4df798afea4e0610cda2772973f89c1cb55860c38fed919c76fd5e70721"
     },
     {
       "path": "review/review.js",
@@ -479,18 +479,18 @@
     },
     {
       "path": "review/data.json",
-      "bytes": 438831,
-      "sha256": "ea70eadd23bdab9c61be2658496adb0ca1aa02c24eb598a1e88ac3cd22b61af7"
+      "bytes": 439280,
+      "sha256": "e0b520efb566b2474f0aa8c25bb985e9774ac3489e85d895dc5d84fa07ca32c0"
     },
     {
       "path": "review/dialogues.txt",
-      "bytes": 38072,
-      "sha256": "0e6c2a9ca3451a96ed1beb5bd42f6d8a67d4cdb83e03eec45c46a929bdd3dc2e"
+      "bytes": 38269,
+      "sha256": "98181ec4e32ae6003d14b9136df0357ed7457f61fb3bd39465ddb57f9308c08d"
     },
     {
       "path": "review/questions.json",
       "bytes": 139866,
-      "sha256": "e464371fe39669165f8993ea1aab7961ca3623d52940049a27000c00e3c91eb6"
+      "sha256": "6af93fefaa7fcc1079472ecf890fdc8b3cd1e2fe9ffd061f5bedcf93791e7b8d"
     },
     {
       "path": "review/questions.txt",
@@ -500,7 +500,7 @@
     {
       "path": "review/README.md",
       "bytes": 1000,
-      "sha256": "0d1d86edf1a90324f2e7ce6642d1f47834f6f7509b71cccdecf4254353a52d89"
+      "sha256": "3adc15771372a4267f07eddd688a8bdcf591a6dd1dd7c4fe7bf7e6b2db38a829"
     },
     {
       "path": "artwork-drafts/scene-study-window-whisper-approved-v6.png",
@@ -511,17 +511,27 @@
       "path": "artwork-drafts/scene-study-window-whisper-approved-v6.prompt.json",
       "bytes": 473,
       "sha256": "9049c0ac4344d5aee48f7bfa7cb63ad7527c24b92f37858ce35e8afad825cf25"
+    },
+    {
+      "path": "artwork-drafts/scene-touhu-arabic-numerals-soil-v1.png",
+      "bytes": 3435147,
+      "sha256": "5b9ecd81e19bae1b1a77d6c4df937d8015149d72e6621b32accf6385d1e3c818"
+    },
+    {
+      "path": "artwork-drafts/scene-touhu-arabic-numerals-soil-v1.prompt.json",
+      "bytes": 4570,
+      "sha256": "a913ca10cf4bf97eb32a17654ca7adc50485cae3b57e738b1eb56f2eb22a0b2a"
     }
   ],
   "answerFreeGuidanceEntries": 245,
   "speakingCharacters": 11,
-  "checkedDialogueInstances": 270,
-  "storyDialogueInstances": 270,
+  "checkedDialogueInstances": 272,
+  "storyDialogueInstances": 272,
   "quotedClueInstances": 0,
   "skippedDialogueSlots": 74,
   "followupOnlySlots": 3,
   "removedDialogueSlots": 78,
-  "removedReplySlots": 56,
+  "removedReplySlots": 55,
   "visualAssets": {
     "touhuBackground": "artwork-drafts/scene-touhu-garden-empty-v3.png",
     "touhuQuiver": "minigames/assets/touhu-wood-quiver-matching-v1.png",
@@ -535,8 +545,8 @@
   "updatedDate": "2026-12-01",
   "reviewEntry": "review/index.html",
   "reviewData": "review/data.json",
-  "reviewRevision": "public-826a66664ac267099b78eeda3c525f2233ff3a8514a821cd21010da725714c7c",
-  "reviewDataSha256": "ea70eadd23bdab9c61be2658496adb0ca1aa02c24eb598a1e88ac3cd22b61af7",
-  "activeReviewDialogue": 270,
+  "reviewRevision": "public-eb19bde50e37d42dd00dcd47386596dc997e8d175f1ccbb1187c4f6642a0fd9a",
+  "reviewDataSha256": "e0b520efb566b2474f0aa8c25bb985e9774ac3489e85d895dc5d84fa07ca32c0",
+  "activeReviewDialogue": 272,
   "availableReviewPosQuestions": 236
 }

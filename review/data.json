@@ -170,7 +170,7 @@
       "id": "D013",
       "kind": "line",
       "at": 14,
-      "speaker": "清霜",
+      "speaker": "參觀學生",
       "text": "咦，導覽員，落款旁好像還有一行小字，可惜字太小，看不清楚……",
       "scene": "museum-guide",
       "title": "歷代書法展・唐代展區",
@@ -444,7 +444,7 @@
       "kind": "line",
       "at": 35,
       "speaker": "官兵",
-      "text": "御史大人已看過文稿，認為此事確有疑點，特准予寬限三日。但顧學士這七日內你須留在長安城中，隨時聽候傳喚，不得擅自離開！",
+      "text": "御史大人已看過文稿，認為此事確有疑點，特准予寬限三日。但顧學士這三日內你須留在長安城中，隨時聽候傳喚，不得擅自離開！",
       "scene": "arrest",
       "title": "官兵來到顧府",
       "conditions": [],
@@ -781,13 +781,13 @@
       "id": "D060",
       "kind": "followup",
       "at": 57,
-      "speaker": "懷瑾（低聲）",
-      "text": "跟緊我，先到書房窗外看看。",
+      "speaker": "清霜（低聲）",
+      "text": "看不出來啊，沒想到文縐縐的翰林學士，身手居然這麼好！",
       "scene": "wall-huaijin-vault",
       "title": "懷瑾一躍翻過院牆",
       "conditions": [],
       "canDelete": true,
-      "deleted": true
+      "deleted": false
     },
     {
       "key": "58.followup.0",
@@ -913,6 +913,19 @@
       "at": 64,
       "speaker": "清霜",
       "text": "找到了！椅子這側的桌緣下有一道細縫，應該就是機關所在！",
+      "scene": "luban",
+      "title": "書桌裡的暗格",
+      "conditions": [],
+      "canDelete": true,
+      "deleted": false
+    },
+    {
+      "key": "64.followup.0",
+      "id": "X070A",
+      "kind": "followup",
+      "at": 64,
+      "speaker": "懷瑾",
+      "text": "這暗屜被機關鎖住了，硬拉恐怕會弄出聲響。",
       "scene": "luban",
       "title": "書桌裡的暗格",
       "conditions": [],
@@ -1585,8 +1598,8 @@
       "at": 103,
       "speaker": "清霜",
       "text": "看，我用竹片在泥地上寫數字「1、2、3」，這樣記分快多了！",
-      "scene": "touhu-intro",
-      "title": "當天下午・庭園投壺聚會",
+      "scene": "touhu-arabic-numerals",
+      "title": "庭園・泥地上的數字",
       "conditions": [],
       "canDelete": true,
       "deleted": false
@@ -1598,8 +1611,8 @@
       "at": 104,
       "speaker": "懷瑾",
       "text": "這三個符號我看不太懂，它們是什麼意思？",
-      "scene": "touhu-intro",
-      "title": "當天下午・庭園投壺聚會",
+      "scene": "touhu-arabic-numerals",
+      "title": "庭園・泥地上的數字",
       "conditions": [],
       "canDelete": true,
       "deleted": false
@@ -1611,8 +1624,8 @@
       "at": 105,
       "speaker": "清霜",
       "text": "這是阿拉伯數字，你們唐代好像稱阿拉伯為大食，有空我可以帶你練習。",
-      "scene": "touhu-intro",
-      "title": "當天下午・庭園投壺聚會",
+      "scene": "touhu-arabic-numerals",
+      "title": "庭園・泥地上的數字",
       "conditions": [],
       "canDelete": true,
       "deleted": false
@@ -1624,8 +1637,8 @@
       "at": 106,
       "speaker": "懷瑾",
       "text": "妳能清楚辨認我的字跡，卻沒玩過投壺，還會寫這些奇怪的符號，真讓人好奇。",
-      "scene": "touhu-intro",
-      "title": "當天下午・庭園投壺聚會",
+      "scene": "touhu-arabic-numerals",
+      "title": "庭園・泥地上的數字",
       "conditions": [],
       "canDelete": true,
       "deleted": false
@@ -5422,7 +5435,7 @@
       "deleted": false
     }
   ],
-  "spoken": 376,
+  "spoken": 377,
   "choices": 6,
   "review": {
     "version": 1,
@@ -6128,7 +6141,8 @@
         "scene": "luban",
         "title": "書桌裡的暗格",
         "entries": [
-          "64"
+          "64",
+          "64.followup.0"
         ],
         "when": null
       },
@@ -6470,8 +6484,8 @@
         "at": 103,
         "type": "line",
         "chapter": 1,
-        "scene": "touhu-intro",
-        "title": "當天下午・庭園投壺聚會",
+        "scene": "touhu-arabic-numerals",
+        "title": "庭園・泥地上的數字",
         "entries": [
           "103"
         ],
@@ -6481,8 +6495,8 @@
         "at": 104,
         "type": "line",
         "chapter": 1,
-        "scene": "touhu-intro",
-        "title": "當天下午・庭園投壺聚會",
+        "scene": "touhu-arabic-numerals",
+        "title": "庭園・泥地上的數字",
         "entries": [
           "104"
         ],
@@ -6492,8 +6506,8 @@
         "at": 105,
         "type": "line",
         "chapter": 1,
-        "scene": "touhu-intro",
-        "title": "當天下午・庭園投壺聚會",
+        "scene": "touhu-arabic-numerals",
+        "title": "庭園・泥地上的數字",
         "entries": [
           "105"
         ],
@@ -6503,8 +6517,8 @@
         "at": 106,
         "type": "line",
         "chapter": 1,
-        "scene": "touhu-intro",
-        "title": "當天下午・庭園投壺聚會",
+        "scene": "touhu-arabic-numerals",
+        "title": "庭園・泥地上的數字",
         "entries": [
           "106"
         ],
@@ -17176,13 +17190,13 @@
     "order": {},
     "requests": {},
     "counts": {
-      "activeDialogue": 270,
-      "dialogueSlots": 376,
+      "activeDialogue": 272,
+      "dialogueSlots": 377,
       "pos": 236,
       "exam": 5
     }
   },
-  "revision": "public-826a66664ac267099b78eeda3c525f2233ff3a8514a821cd21010da725714c7c",
+  "revision": "public-eb19bde50e37d42dd00dcd47386596dc997e8d175f1ccbb1187c4f6642a0fd9a",
   "publishEnabled": false,
   "busy": null
 }
