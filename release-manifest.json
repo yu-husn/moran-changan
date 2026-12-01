@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796097508452",
+  "versionTag": "dialogue-editor-1796098964823",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "4f073d628d2a2b050b1b5e86a1ae7575b381c6c2478cb4922e64519c1d34bc75",
+  "gameSha256": "d1e3c566ca111d7ba7947b59d5aeefeae1b81dd0f9260168d4b73d97528649d3",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
-  "pngImages": 69,
+  "pngImages": 72,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 481495,
-      "sha256": "4f073d628d2a2b050b1b5e86a1ae7575b381c6c2478cb4922e64519c1d34bc75"
+      "bytes": 481565,
+      "sha256": "d1e3c566ca111d7ba7947b59d5aeefeae1b81dd0f9260168d4b73d97528649d3"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -416,6 +416,36 @@
       "path": "artwork-drafts/tongxin-symmetric-20x20-approved-v1.png",
       "bytes": 235021,
       "sha256": "321a2025d8065ab6c22377781c52d8a80a1a80d594ed80b65495cfc35986996b"
+    },
+    {
+      "path": "artwork-drafts/scene-modern-museum-cuihu-xingshu-v1.png",
+      "bytes": 2198763,
+      "sha256": "a3dbc44e879c2913b15ef55da6922cd311351311af2a33bab2e121fb549f6f4d"
+    },
+    {
+      "path": "artwork-drafts/scene-modern-museum-cuihu-xingshu-v1.prompt.json",
+      "bytes": 3002,
+      "sha256": "8c93de2da035fe4b878b6aa6ad437f59ca70d6a84d6c58216eebdb2b6666a9c7"
+    },
+    {
+      "path": "artwork-drafts/scene-modern-museum-falling-peach-petals-xingshu-v1.png",
+      "bytes": 2419154,
+      "sha256": "87f5d744c7d6e160282c350a49aa850b25a1827ae32baf11990cee37f8d32271"
+    },
+    {
+      "path": "artwork-drafts/scene-modern-museum-falling-peach-petals-xingshu-v1.prompt.json",
+      "bytes": 3129,
+      "sha256": "03066f6d8692aa74478fa37ccbf66a953f7f7b4cc631c61cd2bb45bf22ffac13"
+    },
+    {
+      "path": "artwork-drafts/scene-ending-modern-poem-pendant-xingshu-v1.png",
+      "bytes": 2349325,
+      "sha256": "588f2111a5ab8cca9451bae3a5a12fd9a4119080020ad7fec8d63f57dc6477d0"
+    },
+    {
+      "path": "artwork-drafts/scene-ending-modern-poem-pendant-xingshu-v1.prompt.json",
+      "bytes": 3315,
+      "sha256": "f25ce5715503762dbc46d41dd2c0273a178934f5c1eafc0c0b9df1bbbc8d79ca"
     }
   ],
   "answerFreeGuidanceEntries": 245,
