@@ -773,7 +773,7 @@ function sceneShell(b,inner,speaker='',onReady=null){
 }
 function speechDialogue(b,speaker,text,onNext,options={}){
  const pages=ChanganPictures.splitDialogue(text);let page=0;const nextId=options.nextId||'dialogue-next',readId=options.readId||'read-line';
- function draw(){cancelSpeech();sceneShell(b,`<section class="dialogue-box"><div class="speaker ${/懷瑾/.test(speaker)?'male':''}">${esc(speaker)}</div><p class="dialogue-text">${esc(pages[page])}</p>${artifactHTML(b)}<div class="dialogue-footer"><span class="scene-progress">${options.footer||''}${pages.length>1?(options.footer?'　':'')+(page+1)+'／'+pages.length:''}</span><div class="actions"><button class="btn small" id="${readId}" aria-label="朗讀目前這句話">朗讀</button><button class="btn primary" id="${nextId}">${page+1<pages.length?'下一句':options.nextLabel||'繼續'}</button></div></div></section>`,speaker,()=>{if(state.voice)speak(pages[page]);if(page>0)$('#'+nextId)?.focus({preventScroll:true});});
+ function draw(){cancelSpeech();sceneShell(b,`<section class="dialogue-box"><div class="speaker ${/懷瑾/.test(speaker)?'male':''}">${esc(speaker)}</div><p class="dialogue-text">${esc(pages[page])}</p>${artifactHTML(b)}<div class="dialogue-footer"><span class="scene-progress">${options.footer||''}</span><div class="actions"><button class="btn small" id="${readId}" aria-label="朗讀目前這句話">朗讀</button><button class="btn primary" id="${nextId}">${page+1<pages.length?'下一句':options.nextLabel||'繼續'}</button></div></div></section>`,speaker,()=>{if(state.voice)speak(pages[page]);if(page>0)$('#'+nextId)?.focus({preventScroll:true});});
   $('#'+readId).onclick=()=>speak(pages[page]);$('#'+nextId).onclick=()=>{if(++page<pages.length)draw();else onNext();};
  }
  draw();
