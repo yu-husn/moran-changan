@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796095463783",
+  "versionTag": "dialogue-editor-1796095968809",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "32d0e35fe07a59b36d408acaefb2762e4cc0f05f66483449fe50b7ddc7648b95",
+  "gameSha256": "db05389e22d746d3c77952dee8413bd15e5d0f919b4048f0b7da808533c445f9",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
-  "pngImages": 68,
+  "pngImages": 69,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 481371,
-      "sha256": "32d0e35fe07a59b36d408acaefb2762e4cc0f05f66483449fe50b7ddc7648b95"
+      "bytes": 481766,
+      "sha256": "db05389e22d746d3c77952dee8413bd15e5d0f919b4048f0b7da808533c445f9"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -411,6 +411,11 @@
       "path": "artwork-drafts/scene-touhu-first-hit-v1.prompt.json",
       "bytes": 2615,
       "sha256": "7a2ff4ec3ff0cd8472c45566951ce7169fb77339a25eef3a3e8e6b2293924a47"
+    },
+    {
+      "path": "artwork-drafts/tongxin-symmetric-20x20-approved-v1.png",
+      "bytes": 235021,
+      "sha256": "321a2025d8065ab6c22377781c52d8a80a1a80d594ed80b65495cfc35986996b"
     }
   ],
   "answerFreeGuidanceEntries": 245,
