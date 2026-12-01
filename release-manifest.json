@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796110741280",
+  "versionTag": "dialogue-editor-1796115296113",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "d1f786dba8e1bcf76ce9b83f728717c94a0274371461bb6fd0a80fa6b064a727",
+  "gameSha256": "6d7afadf4db374fe0b5a07973a35c808a10daec9b4470132568a020678c714de",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
   "pngImages": 73,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 489160,
-      "sha256": "d1f786dba8e1bcf76ce9b83f728717c94a0274371461bb6fd0a80fa6b064a727"
+      "bytes": 490489,
+      "sha256": "6d7afadf4db374fe0b5a07973a35c808a10daec9b4470132568a020678c714de"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -459,8 +459,8 @@
     },
     {
       "path": "review/index.html",
-      "bytes": 280288,
-      "sha256": "af2aea13125e3ea65278fd5bcd85349daa54e4e0e360e65bdd178321cdbb4a99"
+      "bytes": 282052,
+      "sha256": "f2c0cb2f4e1c2368863f2a8147b611a02931cc6534114b7b31e63c145645afa6"
     },
     {
       "path": "review/review.js",
@@ -479,18 +479,18 @@
     },
     {
       "path": "review/data.json",
-      "bytes": 436382,
-      "sha256": "398f1a6d1395af1f4a08ecdbe44ef64add73eb318ddc7bae5307078c4a76fa45"
+      "bytes": 438146,
+      "sha256": "4dc6a92475c7352df2d47da044b7bebdc71ce3fb47ee1dec6b0e0f4fab5cd037"
     },
     {
       "path": "review/dialogues.txt",
-      "bytes": 35619,
-      "sha256": "96aafae8df10c15eb4debad7231b1833f017a96f96db2069123855236844ecec"
+      "bytes": 37379,
+      "sha256": "16b3aa0bb2fabe46cc1bb0a78d92812e7da9e96c45174467b0f4fb215ca43396"
     },
     {
       "path": "review/questions.json",
-      "bytes": 139850,
-      "sha256": "5b0449c3dd6edca47d8b0c666b7b8b7d3ecdccde922cf7ce4db01f0c7270cb6f"
+      "bytes": 139849,
+      "sha256": "c824a6501787c7e2a8103110400bcb0c204de839f004e8fcd044dd63ca8d8922"
     },
     {
       "path": "review/questions.txt",
@@ -500,17 +500,17 @@
     {
       "path": "review/README.md",
       "bytes": 1000,
-      "sha256": "05732ab85b1a1e549041376ac37762ed0cdab67bea32c77a5784510edcae4b41"
+      "sha256": "6248bf48b340e249d581e8809cdf86b05e49e19f9676c957d075a16b08c558d2"
     }
   ],
   "answerFreeGuidanceEntries": 245,
   "speakingCharacters": 11,
-  "checkedDialogueInstances": 284,
-  "storyDialogueInstances": 283,
+  "checkedDialogueInstances": 282,
+  "storyDialogueInstances": 281,
   "quotedClueInstances": 1,
-  "skippedDialogueSlots": 64,
+  "skippedDialogueSlots": 66,
   "followupOnlySlots": 3,
-  "removedDialogueSlots": 68,
+  "removedDialogueSlots": 70,
   "removedReplySlots": 53,
   "visualAssets": {
     "touhuBackground": "artwork-drafts/scene-touhu-garden-empty-v3.png",
@@ -525,8 +525,8 @@
   "updatedDate": "2026-12-01",
   "reviewEntry": "review/index.html",
   "reviewData": "review/data.json",
-  "reviewRevision": "public-63d39040ca42194cc03fbecaab755cc6dc7121541f5f8b699864f2232d3c6719",
-  "reviewDataSha256": "398f1a6d1395af1f4a08ecdbe44ef64add73eb318ddc7bae5307078c4a76fa45",
-  "activeReviewDialogue": 284,
+  "reviewRevision": "public-ed22606a6bdbae4b0bbe5dc8d3092c410bd91a6d19432be76fbe50cff92540fb",
+  "reviewDataSha256": "4dc6a92475c7352df2d47da044b7bebdc71ce3fb47ee1dec6b0e0f4fab5cd037",
+  "activeReviewDialogue": 282,
   "availableReviewPosQuestions": 236
 }
