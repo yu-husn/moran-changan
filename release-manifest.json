@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796134633791",
+  "versionTag": "dialogue-editor-1796137318192",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "9b7066b667cba639527420ffb0c24eb04e0a982013850e32ac46c84f60fbbade",
+  "gameSha256": "42929ed1d6dfca17bbf180ee46d9a00b2bdcf1bb5251c0298a95ff57744df874",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
-  "pngImages": 78,
+  "pngImages": 80,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 508069,
-      "sha256": "9b7066b667cba639527420ffb0c24eb04e0a982013850e32ac46c84f60fbbade"
+      "bytes": 509737,
+      "sha256": "42929ed1d6dfca17bbf180ee46d9a00b2bdcf1bb5251c0298a95ff57744df874"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -586,6 +586,36 @@
       "path": "artwork-drafts/changan-couple-interactions-manifest-v3.json",
       "bytes": 12656,
       "sha256": "a49950c3c609599a3e0de36cd5f762d85c0869313a63d092b1e57f0c2551a559"
+    },
+    {
+      "path": "minigames/assets/changan-romance-opening-poster-v4.png",
+      "bytes": 1761338,
+      "sha256": "321ae5880bf9b8b71b594901ce9006253b26d4713631c0d0c3b0b741345c3f8f"
+    },
+    {
+      "path": "minigames/assets/changan-romance-opening-mobile-v4.mp4",
+      "bytes": 2258720,
+      "sha256": "3c9c54f83b2545be3bb74049e17c9b1b8a162cd4b04d1326ae0ddd00ed3956c7"
+    },
+    {
+      "path": "minigames/assets/changan-romance-opening-v4.mp4",
+      "bytes": 5111911,
+      "sha256": "8ae8f8a9cf94935a91762d2b6544107f6d2bc9428d5ed0f3554bc05036bd390b"
+    },
+    {
+      "path": "minigames/assets/changan-title-xingshu-art-v1.png",
+      "bytes": 849723,
+      "sha256": "bcc15e061e0114ad20c8fedac6d0926a1c9080f407bb284998e87a3e30bfe2e0"
+    },
+    {
+      "path": "minigames/assets/changan-title-xingshu-art-v1.prompt.json",
+      "bytes": 1664,
+      "sha256": "2ca432718c75593e26660b3999a0d5897c95b1098bfc60114772bd8d557a23e7"
+    },
+    {
+      "path": "artwork-drafts/changan-couple-interactions-manifest-v4.json",
+      "bytes": 3552,
+      "sha256": "993407752c31418baed54a4aef6f1da15fde16bb2b13f4496b4c9da0bcf12523"
     }
   ],
   "answerFreeGuidanceEntries": 245,

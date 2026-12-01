@@ -1,0 +1,11 @@
+{
+  "title": "墨染長安・一筆相思／行書標題",
+  "method": "Built-in imagegen",
+  "transparent_background": true,
+  "prompt": "Create a transparent-background Chinese calligraphy wordmark asset for a romantic Tang-dynasty educational game website. This is a lettering-only logo with two horizontal lines, no background, no scenery, no frame, no stamp, no added text. Exact TRADITIONAL Chinese text, all eight characters must be present and legible: top large line「墨染長安」, bottom smaller line「一筆相思」. Do not include quote marks. Critical: use traditional 長 and 筆, NOT simplified 长 or 笔. Style: authentic elegant Chinese 行書 running-script brush calligraphy, fluid connected brush rhythm, graceful variation of thick and thin strokes, clearly semi-cursive yet readable, NOT stiff printed regular script and NOT illegible wild cursive. Top line in pale warm ivory gold #fff0cc, lower line in soft dusty blush #efc0b8. Wide horizontal canvas, approximately 2:1. Top line spans most of the width; bottom line is about half that width and aligned to the left edge of the top text. Compact two-line vertical arrangement with a modest space between rows. Leave safe padding so no stroke is clipped. Crisp transparent alpha edges suitable for display over photography; absolutely no black/white/color rectangle behind the letters. Avoid decoration or flourishes unrelated to the characters. Exact texts: 墨染長安 / 一筆相思.",
+  "text": [
+    "墨染長安",
+    "一筆相思"
+  ],
+  "source": "C:/Users/user/.codex/generated_images/01a20405-b8e7-7ee0-923c-e9782abf1c20/exec-3041c158-f687-463c-b991-89f5380fc085.png"
+}
