@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796094422096",
+  "versionTag": "dialogue-editor-1796094524275",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "b7380ea5ad4e9c37ddbc1c6b6cc63c316e704f0c003bc84ee35e4ceb1a95e5ce",
+  "gameSha256": "1e3b1edb778550e8a3095161b3ecd947d526aca46b08a2049ab668ff1b622d08",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
   "pngImages": 68,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 481156,
-      "sha256": "b7380ea5ad4e9c37ddbc1c6b6cc63c316e704f0c003bc84ee35e4ceb1a95e5ce"
+      "bytes": 481180,
+      "sha256": "1e3b1edb778550e8a3095161b3ecd947d526aca46b08a2049ab668ff1b622d08"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
