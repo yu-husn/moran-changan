@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796115296113",
+  "versionTag": "dialogue-editor-1796116057712",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "6d7afadf4db374fe0b5a07973a35c808a10daec9b4470132568a020678c714de",
+  "gameSha256": "dd4ff567913dbf3c3212c3715f302fd4d6ee9217795edb1614cdd65b193ec265",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
-  "pngImages": 73,
+  "pngImages": 74,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 490489,
-      "sha256": "6d7afadf4db374fe0b5a07973a35c808a10daec9b4470132568a020678c714de"
+      "bytes": 490525,
+      "sha256": "dd4ff567913dbf3c3212c3715f302fd4d6ee9217795edb1614cdd65b193ec265"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -501,6 +501,16 @@
       "path": "review/README.md",
       "bytes": 1000,
       "sha256": "6248bf48b340e249d581e8809cdf86b05e49e19f9676c957d075a16b08c558d2"
+    },
+    {
+      "path": "artwork-drafts/scene-study-window-whisper-approved-v6.png",
+      "bytes": 3210321,
+      "sha256": "dc16d563619da33f3048db3edd6dcd232e1837f4cb337608e53476f8c968b540"
+    },
+    {
+      "path": "artwork-drafts/scene-study-window-whisper-approved-v6.prompt.json",
+      "bytes": 473,
+      "sha256": "9049c0ac4344d5aee48f7bfa7cb63ad7527c24b92f37858ce35e8afad825cf25"
     }
   ],
   "answerFreeGuidanceEntries": 245,
