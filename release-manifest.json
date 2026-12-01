@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796099570422",
+  "versionTag": "dialogue-editor-1796100434132",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "ed951d5e94dc835659111da3abf52f78dd4f68020cd9f94a8c4399c2fde3bd21",
+  "gameSha256": "16fcaa831d3045d37cd0144996722112305aeabacd38a9adae38154e35730f54",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
   "pngImages": 72,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 482147,
-      "sha256": "ed951d5e94dc835659111da3abf52f78dd4f68020cd9f94a8c4399c2fde3bd21"
+      "bytes": 483744,
+      "sha256": "16fcaa831d3045d37cd0144996722112305aeabacd38a9adae38154e35730f54"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -450,12 +450,12 @@
   ],
   "answerFreeGuidanceEntries": 245,
   "speakingCharacters": 11,
-  "checkedDialogueInstances": 284,
-  "storyDialogueInstances": 283,
+  "checkedDialogueInstances": 285,
+  "storyDialogueInstances": 284,
   "quotedClueInstances": 1,
-  "skippedDialogueSlots": 64,
+  "skippedDialogueSlots": 63,
   "followupOnlySlots": 3,
-  "removedDialogueSlots": 68,
+  "removedDialogueSlots": 67,
   "removedReplySlots": 53,
   "visualAssets": {
     "touhuBackground": "artwork-drafts/scene-touhu-garden-empty-v3.png",
