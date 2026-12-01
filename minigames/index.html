@@ -309,6 +309,50 @@ dialog.art-viewer[open]{display:flex;flex-direction:column}.art-viewer::backdrop
 .dialogue-footer:has(>.image-presentation-note){flex-wrap:wrap}
 .art-first-actions>.image-presentation-note,.silent-scene-actions>.image-presentation-note{color:#fff0ce;justify-content:center;text-align:center}
 .image-loading button:disabled,.image-presenting button:disabled{cursor:wait}
+
+/* A constant viewport allocation prevents image and dialogue pumping while loading. */
+.scene.story-layout:not(.is-silent){--story-header:74px;--story-reading:clamp(260px,32svh,320px);display:grid;gap:0;padding:0;height:100svh;min-height:100svh;grid-template-rows:var(--story-header) minmax(0,1fr) var(--story-reading);overflow:hidden}
+.scene.story-layout:not(.is-silent)>.topbar{height:100%;min-height:0;overflow:hidden}
+.scene.story-layout:not(.is-silent)>.scene-stage{grid-row:2;height:100%;min-height:0;aspect-ratio:auto}
+.scene.story-layout:not(.is-silent)>.story-dialogue{grid-row:3;height:100%;min-height:0;max-height:none;overflow:hidden}
+.scene.story-layout:not(.is-silent) .story-dialogue>.dialogue-box{height:100%;min-height:0;overflow:hidden}
+.scene.story-layout .story-dialogue>.dialogue-box:not(:has(.dialogue-text)){overflow:auto}
+.scene.story-layout .narrative-artifact{display:flex;align-items:center;gap:12px;flex:none;margin:0 0 8px;padding:7px 10px;max-height:64px;overflow:auto}
+.scene.story-layout .narrative-artifact figcaption{flex:none;margin:0;font-size:.73rem}
+.scene.story-layout .narrative-artifact blockquote{margin:0;font-size:.88rem;line-height:1.5}
+.scene.story-layout .dialogue-box>.speaker{flex:none;min-height:1.5em;margin:0 0 10px;line-height:1.5}
+.scene.story-layout .dialogue-text{flex:1;min-height:0;overflow:auto;margin:0 0 10px;font-size:1.2rem;line-height:1.75;text-wrap:wrap;overscroll-behavior:contain}
+.scene.story-layout .dialogue-footer{position:relative;flex:none;min-height:70px;padding-top:24px;align-items:flex-end;flex-wrap:nowrap}
+.scene.story-layout .dialogue-footer>.image-presentation-note{position:absolute;inset:0 0 auto 0;min-height:22px;width:100%;margin:0;padding:0;font-size:.75rem;line-height:1.5;background:var(--paper);z-index:2}
+.scene.story-layout:not(.is-silent).art-first>.art-first-actions{grid-row:3;height:100%;padding:22px max(24px,env(safe-area-inset-right));justify-content:flex-end;align-content:flex-end;background:var(--paper);border-top:2px solid #c9ae73}
+.art-first-actions>.image-presentation-note{color:#486568}
+@media(max-width:900px) and (orientation:portrait){
+ .scene.story-layout:not(.is-silent){--story-header:104px;--story-reading:clamp(280px,43svh,370px)}
+ .scene.story-layout:not(.is-silent)>.scene-stage,.scene.story-layout:not(.is-silent).cg>.scene-stage.has-actor{min-height:0;aspect-ratio:auto}
+ .scene.story-layout .dialogue-text{font-size:1.12rem;line-height:1.85}
+}
+@media(max-height:600px) and (orientation:landscape){
+ .scene.story-layout:not(.is-silent){--story-header:104px;--story-reading:250px;height:auto;min-height:100svh;grid-template-rows:var(--story-header) minmax(210px,52svh) var(--story-reading);overflow:visible}
+}
+
+/* The film and title occupy separate columns so no faces sit behind menu copy. */
+.scene.opening-title{display:grid;grid-template-columns:minmax(300px,.85fr) minmax(0,1.6fr);align-items:center;gap:clamp(22px,4vw,60px);min-height:100svh;padding:42px max(24px,4vw);background:radial-gradient(ellipse at 78% 35%,#78544355,transparent 64%),#10353d;overflow:visible}
+.scene.opening-title:before,.scene.opening-title:after{display:none}
+.opening-title .title-copy{position:static;top:auto;max-width:none;margin:0;padding:20px 0 20px 26px;background:none;backdrop-filter:none}
+.opening-title h1{font-size:clamp(40px,5.1vw,76px);white-space:nowrap;letter-spacing:.12em;line-height:1.3}
+.opening-title .subtitle{font-size:clamp(25px,2.8vw,38px);margin-bottom:24px}
+.opening-title .title-copy p{font-size:.97rem;line-height:1.9}
+.opening-title .actions{margin-top:22px}.opening-title .title-credit{margin-bottom:0}
+.opening-film-panel{min-width:0;width:100%}
+.opening-film{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#102f36;border:1px solid #bba477;border-radius:6px;box-shadow:0 18px 45px #051b2766}
+.opening-film-tools{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-top:14px}
+.opening-film-tools>a{color:#f2d69d;font-size:.8rem;line-height:1.7;text-underline-offset:5px;padding:10px 0;min-height:44px}
+@media(max-width:900px){
+ .scene.opening-title{grid-template-columns:minmax(0,1fr);padding:22px max(14px,4vw);gap:22px}
+ .opening-film-panel{grid-row:1}.opening-title .title-copy{grid-row:2;padding:4px 0 6px 20px}
+ .opening-title h1{font-size:clamp(38px,8vw,68px);margin-top:14px}.opening-title .subtitle{font-size:clamp(24px,5.5vw,34px);margin-bottom:16px}
+ .opening-title .title-copy p{max-width:none;font-size:.95rem}.opening-title .actions{margin-top:18px}.opening-film-tools{margin-top:8px}
+}
 </style>
 </head>
 <body>
@@ -600,7 +644,18 @@ window.ChanganInstruments=Object.freeze({mount(game,host,options){return({luban,
 (()=>{'use strict';
  const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const viewer=document.createElement('dialog');viewer.id='art-viewer';viewer.className='art-viewer';viewer.setAttribute('aria-label','查看完整場景圖');document.body.append(viewer);
- function splitDialogue(text){
+ function splitDialogue(text,box=null){
+  // Measure a copy out of flow; retain every character while keeping type size fixed.
+  if(box&&box.clientWidth>0&&box.clientHeight>0){
+   const measure=box.cloneNode(false),height=box.clientHeight-1,letters=Array.from(text),pages=[];
+   Object.assign(measure.style,{position:'fixed',left:'-20000px',top:'0',width:box.clientWidth+'px',height:'auto',minHeight:'0',maxHeight:'none',visibility:'hidden',pointerEvents:'none',overflow:'visible',flex:'none',margin:'0'});
+   box.parentNode.append(measure);
+   try{let at=0;while(at<letters.length){let low=1,high=letters.length-at,best=1;while(low<=high){const mid=Math.floor((low+high)/2);measure.textContent=letters.slice(at,at+mid).join('');if(measure.scrollHeight<=height){best=mid;low=mid+1;}else high=mid-1;}
+    if(at+best<letters.length){for(let n=best;n>=Math.max(1,Math.floor(best*.65));n--)if(/[。！？；，、!?;，\n]/u.test(letters[at+n-1])){best=n;break;}}
+    pages.push(letters.slice(at,at+best).join(''));at+=best;
+   }}finally{measure.remove();}
+   return pages.length?pages:[text];
+  }
   const parts=text.match(/[^。！？!?]+(?:[。！？!?]+[」』”"]*|$)/gu)||[text];
   if(parts.join('')!==text)return[text];
   const pages=[];for(let i=0;i<parts.length;i+=2)pages.push(parts.slice(i,i+2).join(''));return pages.length?pages:[text];
@@ -782,7 +837,7 @@ function stop(){clearInterval(clock);clock=null;ChanganPictures.cancelPresentati
 function toast(text){document.querySelector('.toast')?.remove();const d=document.createElement('div');d.className='toast';d.setAttribute('role','status');d.textContent=text;document.body.append(d);clearTimeout(toastTimer);toastTimer=setTimeout(()=>d.remove(),2400);}
 function sound(ok){if(!state?.audio)return;try{const a=window.changanAudio??=new(window.AudioContext||window.webkitAudioContext)();a.resume();const o=a.createOscillator(),g=a.createGain();o.connect(g);g.connect(a.destination);o.frequency.value=ok?659:220;g.gain.setValueAtTime(.035,a.currentTime);g.gain.exponentialRampToValueAtTime(.001,a.currentTime+.25);o.start();o.stop(a.currentTime+.26);}catch{}}
 function speak(text){if(!('speechSynthesis'in window)){toast('這個瀏覽器未提供語音朗讀。');return;}cancelSpeech();speech=new SpeechSynthesisUtterance(text);speech.lang='zh-TW';speech.rate=.82;const voices=speechSynthesis.getVoices();speech.voice=voices.find(v=>v.lang==='zh-TW')||voices.find(v=>v.lang.startsWith('zh'))||null;speechSynthesis.speak(speech);}
-function hud(story=null){const s=scores(),context=story?'<div class="story-location"><div><small>'+esc(alternateEnding?'如果當初選擇：'+endingLabel(state.ending):locationLabel(story))+'</small><span>'+esc(story.sceneTitle||C.scenes[story.scene]?.title||'長安之旅')+'</span></div><button class="btn small" data-view-art>看完整圖</button></div>':'';return `<header class="topbar"><div class="brand"><span class="seal">墨</span><div><strong>墨染長安</strong><small>一筆相思</small></div></div>${context}<div class="top-right"><div class="score-chip">總分 <b id="total-score">${s.total}</b> / 100</div><div class="score-chip heart-chip">彼此好感度 <b id="love-score">${s.love}</b> / 10<span class="heart-track"><i style="width:${s.love*10}%"></i></span></div><button class="btn ghost small" data-menu ${alternateEnding?'data-ending-return aria-label="返回原本的結局"':''}>${alternateEnding?'返回':'旅程'}</button></div></header>`;}
+function hud(story=null){const s=scores(),context=story?'<div class="story-location"><div><small>'+esc(alternateEnding?'如果當初選擇：'+endingLabel(state.ending):locationLabel(story))+'</small><span>'+esc(story.sceneTitle||C.scenes[story.scene]?.title||'長安之旅')+'</span></div></div>':'';return `<header class="topbar"><div class="brand"><span class="seal">墨</span><div><strong>墨染長安</strong><small>一筆相思</small></div></div>${context}<div class="top-right"><div class="score-chip">總分 <b id="total-score">${s.total}</b> / 100</div><div class="score-chip heart-chip">彼此好感度 <b id="love-score">${s.love}</b> / 10<span class="heart-track"><i style="width:${s.love*10}%"></i></span></div><button class="btn ghost small" data-menu ${alternateEnding?'data-ending-return aria-label="返回原本的結局"':''}>${alternateEnding?'返回':'旅程'}</button></div></header>`;}
 function updateHud(){const s=scores();if($('#total-score'))$('#total-score').textContent=s.total;if($('#love-score'))$('#love-score').textContent=s.love;const fill=$('.heart-track i');if(fill)fill.style.width=s.love*10+'%';}
 function bindHud(){document.querySelectorAll('[data-menu]').forEach(button=>button.addEventListener('click',button.hasAttribute('data-ending-return')?returnToOriginalEnding:showMenu));}
 function locationLabel(b){return C.scenes[b.scene]?.location||(b.chapter<0?'現代・博物館':`第${b.chapter+1}關・${C.chapters[b.chapter].name}`);}
@@ -796,31 +851,45 @@ function sceneShell(b,inner,speaker='',onReady=null){
  const attributes=`data-screen="story" data-scene="${b.scene}" data-dialogue-id="${esc(b.dialogueId||'')}" data-speaker="${esc(speaker)}" data-character="${character?.id||''}" data-speaker-visual="${visual}"`;
  if(!framed){app.innerHTML=`<main class="scene ${cg?'cg':''}" style="--bg:url('${bg(b)}')" ${attributes}>${hud()}<div class="location"><small>${locationLabel(b)}</small>${esc(b.sceneTitle||scene?.title||'長安之旅')}</div>${cg?`<img class="scene-art" src="${bg(b)}" alt="${esc(scene?.label||scene?.title||'故事場景')}" width="${scene?.width||1672}" height="${scene?.height||941}" decoding="async">`:''}${portrait}${inner}</main>`;bindHud();presentImages(app.querySelector('main'),b,onReady);return;}
  const silent=inner.includes('class="silent-scene-actions"'),intro=!silent&&(C.scenePresentation?.previewFirst||[]).includes(b.scene)&&!state.sceneArtSeen?.[bg(b)],previous=app.querySelector('main')?.dataset.scene;
- app.innerHTML=`<main class="scene story-layout ${cg?'cg':''} ${intro?'art-first':''} ${silent?'is-silent':''}" style="--bg:url('${bg(b)}');--art-ratio:${scene?.width||1672}/${scene?.height||941}" ${attributes} data-art-mode="${intro?'intro':silent?'visual':'dialogue'}">${hud(b)}<section class="scene-stage ${portrait?'has-actor':''}" aria-label="${esc(scene?.label||scene?.title||'故事場景')}"><img class="scene-art" src="${bg(b)}" alt="${esc(scene?.label||scene?.title||'故事場景')}" width="${scene?.width||1672}" height="${scene?.height||941}" decoding="async">${portrait}</section><div class="story-dialogue">${inner}</div>${intro?'<div class="art-first-actions"><button class="btn small" data-view-art>看完整圖・放大</button><button class="btn primary" id="art-first-next">繼續對話</button></div>':''}</main>`;
+ app.innerHTML=`<main class="scene story-layout ${cg?'cg':''} ${intro?'art-first':''} ${silent?'is-silent':''}" style="--bg:url('${bg(b)}');--art-ratio:${scene?.width||1672}/${scene?.height||941}" ${attributes} data-art-mode="${intro?'intro':silent?'visual':'dialogue'}">${hud(b)}<section class="scene-stage ${portrait?'has-actor':''}" aria-label="${esc(scene?.label||scene?.title||'故事場景')}"><img class="scene-art" src="${bg(b)}" alt="${esc(scene?.label||scene?.title||'故事場景')}" width="${scene?.width||1672}" height="${scene?.height||941}" decoding="async">${portrait}</section><div class="story-dialogue">${inner}</div>${intro?'<div class="art-first-actions"><button class="btn primary" id="art-first-next">繼續對話</button></div>':''}</main>`;
  if(alternateEnding&&(intro||silent))app.querySelector('.art-first-actions,.silent-scene-actions')?.insertAdjacentHTML('afterbegin','<button class="btn small" data-menu data-ending-return>回原結局</button>');
  bindHud();const root=app.querySelector('main'),header=root.querySelector('.topbar'),panel=root.querySelector('.story-dialogue');
  root.querySelectorAll('.scene-stage>img').forEach(img=>{img.setAttribute('data-view-art','');img.setAttribute('role','button');img.tabIndex=0;img.setAttribute('aria-label',(img.alt||'場景圖')+'，點擊放大查看');});
  root.querySelectorAll('[data-view-art]').forEach(button=>{const inspect=()=>{cancelSpeech();const portrait=button.classList.contains('actor');ChanganPictures.open({src:portrait?button.getAttribute('src'):root.querySelector('.scene-art')?.getAttribute('src')||bg(b),title:portrait?button.alt:scene?.title,alt:portrait?button.alt:scene?.label});};button.onclick=inspect;if(button.tagName==='IMG')button.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();inspect();}};});
- if(intro||silent){header.hidden=true;header.inert=true;}
+ if(silent){header.hidden=true;header.inert=true;}
  let gate;
  if(intro){panel.hidden=true;panel.inert=true;cancelSpeech();root.querySelector('#art-first-next').onclick=()=>{if(!gate.ready)return;(state.sceneArtSeen??={})[bg(b)]=true;save();root.classList.remove('art-first');root.dataset.artMode='dialogue';header.hidden=false;header.inert=false;panel.hidden=false;panel.inert=false;root.querySelector('.art-first-actions').remove();window.scrollTo(0,0);gate=presentImages(root,b,()=>{onReady?.();(panel.querySelector('.dialogue-footer .btn.primary')||panel.querySelector('button'))?.focus({preventScroll:true});});};}
  gate=presentImages(root,b,intro?null:onReady);
  if(previous!==b.scene||intro||silent)window.scrollTo(0,0);
 }
 function speechDialogue(b,speaker,text,onNext,options={}){
- const pages=ChanganPictures.splitDialogue(text);let page=0;const nextId=options.nextId||'dialogue-next',readId=options.readId||'read-line';
- function draw(){cancelSpeech();sceneShell(b,`<section class="dialogue-box"><div class="speaker ${/懷瑾/.test(speaker)?'male':''}">${esc(speaker)}</div><p class="dialogue-text">${esc(pages[page])}</p>${artifactHTML(b)}<div class="dialogue-footer"><span class="scene-progress">${options.footer||''}</span><div class="actions"><button class="btn small" id="${readId}" aria-label="朗讀目前這句話">朗讀</button><button class="btn primary" id="${nextId}">${page+1<pages.length?'下一句':options.nextLabel||'繼續'}</button></div></div></section>`,speaker,()=>{if(state.voice)speak(pages[page]);if(page>0)$('#'+nextId)?.focus({preventScroll:true});});
+ let pages=ChanganPictures.splitDialogue(text),fitted=false;let page=0;const nextId=options.nextId||'dialogue-next',readId=options.readId||'read-line';
+ function fit(){const box=$('.dialogue-text');if(fitted||!box?.clientWidth||!box?.clientHeight)return;pages=ChanganPictures.splitDialogue(text,box);fitted=true;box.textContent=pages[page];$('#'+nextId).textContent=page+1<pages.length?'下一句':options.nextLabel||'繼續';}
+ function draw(){cancelSpeech();sceneShell(b,`<section class="dialogue-box"><div class="speaker ${/懷瑾/.test(speaker)?'male':''}">${esc(speaker)}</div><p class="dialogue-text">${esc(pages[page])}</p>${artifactHTML(b)}<div class="dialogue-footer"><span class="scene-progress">${options.footer||''}</span><div class="actions"><button class="btn small" id="${readId}" aria-label="朗讀目前這句話">朗讀</button><button class="btn primary" id="${nextId}">${page+1<pages.length?'下一句':options.nextLabel||'繼續'}</button></div></div></section>`,speaker,()=>{fit();if(state.voice)speak(pages[page]);if(page>0)$('#'+nextId)?.focus({preventScroll:true});});
+  fit();
   $('#'+readId).onclick=()=>speak(pages[page]);$('#'+nextId).onclick=()=>{if(++page<pages.length)draw();else onNext();};
  }
  draw();
 }
-function title(){stop();restoreOriginalEnding();playing=false;const saved=load();state=saved||fresh();app.innerHTML=`<main class="scene title-screen" style="--bg:url('../artwork-drafts/scene-lantern-festival-terrace-soft-v1.png')" data-screen="title"><img class="actor female" src="${heroine}" alt="沈清霜"><img class="actor right" src="${hero}" alt="顧懷瑾"><section class="title-copy"><div class="eyebrow">唐代長安・詞性與閱讀冒險</div><h1>墨染長安</h1><p class="subtitle">一筆相思</p><p>一幅書法，牽起跨越千年的相遇。<br>和沈清霜一起追查真相，<br>也讀懂顧懷瑾藏在筆墨裡的心意。</p><div class="actions"><button class="btn primary" id="new-journey">開始新旅程</button>${saved?'<button class="btn" id="resume-journey">接續旅程</button>':''}</div><div class="actions"><button class="btn ghost small" id="open-guide">任務說明</button><button class="btn ghost small" id="open-teacher">章節展示</button></div><p class="title-credit">五關・40題詞性＋5題會考・總分100<br>自動儲存於此瀏覽器，支援滑鼠、觸控與鍵盤。</p></section></main>`;
+function title(){
+ stop();restoreOriginalEnding();playing=false;const saved=load();state=saved||fresh();
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches,small=window.matchMedia('(max-width: 650px)').matches;
+ app.innerHTML=`<main class="scene title-screen opening-title" data-screen="title"><section class="title-copy"><div class="eyebrow">唐代長安・詞性與閱讀冒險</div><h1>墨染長安</h1><p class="subtitle">一筆相思</p><p>一幅書法，牽起跨越千年的相遇。<br>和沈清霜一起追查真相，<br>也讀懂顧懷瑾藏在筆墨裡的心意。</p><div class="actions"><button class="btn primary" id="new-journey">開始新旅程</button>${saved?'<button class="btn" id="resume-journey">接續旅程</button>':''}</div><div class="actions"><button class="btn ghost small" id="open-guide">任務說明</button><button class="btn ghost small" id="open-teacher">章節展示</button></div><p class="title-credit">五關・40題詞性＋5題會考・總分100<br>自動儲存於此瀏覽器，支援滑鼠、觸控與鍵盤。</p></section><section class="opening-film-panel" aria-label="清霜與懷瑾的相遇"><video id="opening-film" class="opening-film" ${reduced?'':'autoplay'} muted loop playsinline controls preload="metadata" poster="assets/changan-romance-opening-poster-v1.png" aria-label="依事件先後串接的22張兩人互動畫面"><source src="${small?'assets/changan-romance-opening-mobile-v1.mp4':'assets/changan-romance-opening-v1.mp4'}" type="video/mp4">你的瀏覽器無法播放影片。</video><div class="opening-film-tools"><button class="btn ghost small" id="opening-film-toggle">${reduced?'播放影片':'暫停影片'}</button><a href="../artwork-drafts/changan-couple-interactions-gallery.html" target="_blank" rel="noopener">互動圖庫・22張</a></div></section></main>`;
+ const film=$('#opening-film'),toggle=$('#opening-film-toggle');let disposed=false,resumeOnVisible=false;
+ const update=()=>{if(!disposed){toggle.textContent=film.paused?'播放影片':'暫停影片';toggle.setAttribute('aria-label',film.paused?'播放首頁影片':'暫停首頁影片');}};
+ const play=()=>{const pending=film.play();pending?.catch(()=>{update();});};
+ film.muted=true;film.addEventListener('play',update);film.addEventListener('pause',update);film.addEventListener('error',update);
+ toggle.onclick=()=>{if(film.paused)play();else film.pause();};
+ const visibility=()=>{if(document.hidden){resumeOnVisible=!film.paused;film.pause();}else if(resumeOnVisible){resumeOnVisible=false;play();}};
+ document.addEventListener('visibilitychange',visibility);
+ cleanup=()=>{disposed=true;document.removeEventListener('visibilitychange',visibility);film.pause();film.removeAttribute('src');film.querySelectorAll('source').forEach(source=>source.removeAttribute('src'));film.load();};
+ if(!reduced)play();else film.pause();
  $('#new-journey').onclick=()=>{if(saved)confirmAction('開始新旅程？','只會重設這個完整版的進度；舊版遊戲的存檔會保留。',()=>{state=fresh();preview=false;mission(true);});else{state=fresh();preview=false;mission(true);}};
  $('#resume-journey')?.addEventListener('click',()=>{state=saved;preview=false;playing=true;render();});$('#open-guide').onclick=()=>mission(false);$('#open-teacher').onclick=()=>chapterMenu();}
 function mission(start){
  stop();
  const choiceCount=new Set(C.beats.filter(b=>b.type==='choice'&&b.choice.scored).map(b=>b.choice.id)).size,examCount=new Set(C.beats.filter(b=>b.type==='exam').map(b=>b.question)).size;
- app.innerHTML=`<main class="mission-layout" data-screen="mission"><article class="mission"><div class="eyebrow">出發前・長安任務指南</div><h1>準備好，和他一起走進長安</h1><p>跟著博物館導覽員沈清霜穿越長安，幫助顧懷瑾查明冤案。在五種古風機關裡讀懂詞性，也在一次次選擇中靠近彼此。</p><div class="table-wrap"><table><thead><tr><th>關卡／項目</th><th>題數／次數</th><th>判斷／計分</th><th>滿分</th></tr></thead><tbody>${C.chapters.map((c,i)=>`<tr><td>${i+1}．${c.name.split('・')[1]}</td><td>${c.count}題</td><td>${c.targets}個詞性</td><td>${c.count*2}分</td></tr>`).join('')}<tr><td>${C.chapters.length+1}．對話選擇</td><td>${choiceCount}次</td><td>每次＋1～2分</td><td>${C.scoring.affection}分</td></tr><tr><td>${C.chapters.length+2}．會考小挑戰</td><td>${examCount}題</td><td>每題最高2分</td><td>${C.scoring.exam}分</td></tr></tbody><tfoot><tr><td colspan="3">總分</td><td>${C.scoring.total}分</td></tr></tfoot></table></div><div class="rule-grid"><div class="rule-card"><b>讀懂句子，限時作答</b><br>每題完整出現後倒數20秒。第1次答對得2分，第2次答對得1分，第3次起答對得0分。答錯或逾時都算一次作答；後兩關須兩個詞性全對才算答對。</div><div class="rule-card"><b>對話選擇，靠近彼此</b><br>五關各一次情感二選一，一個選項＋2分，另一個＋1分。「彼此好感度」共用一條，最高10分。結局的世界選擇不加減好感。</div><div class="rule-card"><b>會考文化小挑戰</b><br>加入112年會考第8題，以及115年第33、34、35、36題，每題最高2分，共10分。先不限時閱讀文章與圖片，題目出現後才開始20秒倒數。</div><div class="rule-card"><b>操作方式</b><br>劇情、閱讀與機關操作不限時。答錯先看判斷詳解，不公布詞性或選項；答對後才顯示答案與原解析，錯題複習不改已得分。所有進度自動保存。</div></div><div class="actions"><button class="btn" id="guide-back">返回</button><button class="btn primary" id="guide-go">${start?'開始旅程':'接著出發'}</button></div></article></main>`;
+ app.innerHTML=`<main class="mission-layout" data-screen="mission"><article class="mission"><div class="eyebrow">出發前・長安任務指南</div><h1>準備好，和他一起走進長安</h1><p>跟著博物館導覽員沈清霜穿越長安，幫助顧懷瑾查明冤案。在五種古風機關裡讀懂詞性，也在一次次選擇中靠近彼此。</p><div class="table-wrap"><table><thead><tr><th>關卡／項目</th><th>題數／次數</th><th>判斷／計分</th><th>滿分</th></tr></thead><tbody>${C.chapters.map((c,i)=>`<tr><td>${i+1}．${c.name.split('・')[1]}</td><td>${c.count}題</td><td>每題${c.targets}詞性</td><td>${c.count*2}分</td></tr>`).join('')}<tr><td>${C.chapters.length+1}．對話選擇</td><td>${choiceCount}次</td><td>每次＋1～2分</td><td>${C.scoring.affection}分</td></tr><tr><td>${C.chapters.length+2}．會考小挑戰</td><td>${examCount}題</td><td>每題最高2分</td><td>${C.scoring.exam}分</td></tr></tbody><tfoot><tr><td colspan="3">總分</td><td>${C.scoring.total}分</td></tr></tfoot></table></div><div class="rule-grid"><div class="rule-card"><b>讀懂句子，限時作答</b><br>每題完整出現後倒數20秒。第1次答對得2分，第2次答對得1分，第3次起答對得0分。答錯或逾時都算一次作答；後兩關須兩個詞性全對才算答對。</div><div class="rule-card"><b>對話選擇，靠近彼此</b><br>五關各一次情感二選一，一個選項＋2分，另一個＋1分。「彼此好感度」共用一條，最高10分。結局的世界選擇不加減好感。</div><div class="rule-card"><b>會考文化小挑戰</b><br>加入112年會考第8題，以及115年第33、34、35、36題，每題最高2分，共10分。先不限時閱讀文章與圖片，題目出現後才開始20秒倒數。</div><div class="rule-card"><b>操作方式</b><br>劇情、閱讀與機關操作不限時。答錯先看判斷詳解，不公布詞性或選項；答對後才顯示答案與原解析，錯題複習不改已得分。所有進度自動保存。</div></div><div class="actions"><button class="btn" id="guide-back">返回</button><button class="btn primary" id="guide-go">${start?'開始旅程':'接著出發'}</button></div></article></main>`;
  $('#guide-back').onclick=title;$('#guide-go').onclick=()=>{playing=true;save();render();};
 }
 function confirmAction(titleText,text,action){modal(`<h2>${esc(titleText)}</h2><p>${esc(text)}</p><div class="actions"><button class="btn" data-close>取消</button><button class="btn primary" id="confirm-action">確認</button></div>`);$('#confirm-action').onclick=()=>{overlay.close();action();};}
@@ -859,7 +928,7 @@ function review(){const wrong=recordEntries().filter(([id,r])=>!excluded.has(id)
 function advancePosition(){const f=C.museumFlow;if(state.at===f.poemIntroEnd){state.museumPoemIntroduced=true;if(museumExamDone(state)){state.at=f.poemStart;return;}}if(state.at===f.question){state.at=state.museumPoemIntroduced?f.poemStart:f.poemIntroStart;return;}state.at=playbackNext.get(state.at)??C.beats.length;}
 function next(){advancePosition();state.question=null;state.reply=null;save();render();}
 function render(){stop();playing=true;while(state.at<C.beats.length){const b=current();if(b.type==='skip'){advancePosition();state.question=null;state.reply=null;continue;}if(!allowed(b)){advancePosition();continue;}break;}save();const b=current();if(!b){result();return;}if(state.reply){reply(b);return;}switch(b.type){case'followup':state.reply={lines:b.followup,index:0};save();reply(b);break;case'line':line(b);break;case'visual':visual(b);break;case'reading':reading(b);break;case'exam':if((C.exam.replacements||[]).some(r=>r.to===b.question&&state.records[r.from]&&!state.records[r.to])){next();return;}quizScreen(b,true);break;case'explore':explore(b);break;case'game':game(b);break;case'choice':choice(b);break;case'gift':gift(b);break;case'finish':state.finished=true;save();result();break;default:next();}}
-function visual(b){sceneShell(b,'<div class="silent-scene-actions"><button class="btn small" data-view-art>看完整圖・放大</button><button class="btn primary" id="visual-next">繼續</button></div>');$('#visual-next').onclick=next;}
+function visual(b){sceneShell(b,'<div class="silent-scene-actions"><button class="btn primary" id="visual-next">繼續</button></div>');$('#visual-next').onclick=next;}
 function line(b){speechDialogue(b,b.speaker,b.text,()=>{if(b.followup?.length){state.reply={lines:b.followup,index:0};save();reply(b);}else next();},{footer:preview&&!alternateEnding?'章節展示':''});}
 function readingHTML(r){return`<div class="reference-body">${r.paragraphs.map(p=>`<p>${esc(p)}</p>`).join('')}${r.image?`<img src="${r.image}" alt="${esc(r.imageAlt)}">`:''}${r.credit?`<p class="small-credit">${esc(r.credit)}</p>`:''}${r.note?`<p class="reading-note">${esc(r.note)}</p>`:''}</div>`;}
 function reading(b){const r=C.exam.readings[b.reading],a=r.activity;app.innerHTML=`<main class="reading-shell" data-screen="reading">${hud()}<article class="reading-card"><div class="eyebrow">${esc(a?.label||'閱讀資料')}・閱讀不限時</div><h1>${esc(r.title)}</h1>${readingHTML(r)}<p class="reading-note">請先看完資料。進入判讀後，每題倒數20秒；作答時仍能回看原文與圖片。</p><div class="actions"><button class="btn primary" id="reading-next">${esc(a?.readingButton||'讀完，繼續')}</button></div></article></main>`;bindHud();$('#reading-next').onclick=next;presentImages(app.querySelector('main'));window.scrollTo(0,0);}

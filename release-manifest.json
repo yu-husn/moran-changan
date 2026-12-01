@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796119574973",
+  "versionTag": "dialogue-editor-1796128482419",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "efb255bc426ec02196e3aeb1dd5424bcb13955bc58c282eec2bf58e5c10ef4e4",
+  "gameSha256": "8f293b28c2d3cee07e527f605e11cf62d5f0356b23053bb451b831ff5072feab",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
-  "pngImages": 75,
+  "pngImages": 76,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 490929,
-      "sha256": "efb255bc426ec02196e3aeb1dd5424bcb13955bc58c282eec2bf58e5c10ef4e4"
+      "bytes": 498447,
+      "sha256": "8f293b28c2d3cee07e527f605e11cf62d5f0356b23053bb451b831ff5072feab"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -521,6 +521,31 @@
       "path": "artwork-drafts/scene-touhu-arabic-numerals-soil-v1.prompt.json",
       "bytes": 4570,
       "sha256": "a913ca10cf4bf97eb32a17654ca7adc50485cae3b57e738b1eb56f2eb22a0b2a"
+    },
+    {
+      "path": "minigames/assets/changan-romance-opening-poster-v1.png",
+      "bytes": 1655060,
+      "sha256": "fe5befd6efe53e5a4e41a3d91a4d0ba7fbd8ec535296f50906b83cb4c7b41fbd"
+    },
+    {
+      "path": "minigames/assets/changan-romance-opening-mobile-v1.mp4",
+      "bytes": 8854112,
+      "sha256": "6328f1656970ee800c2a84fb8cffe694645ebc08c7d3cc451054edf9b294e772"
+    },
+    {
+      "path": "minigames/assets/changan-romance-opening-v1.mp4",
+      "bytes": 21426154,
+      "sha256": "56133f068c2e9f342248a9503b56b5a8a08022c91419ac025a370d0eda7d49bf"
+    },
+    {
+      "path": "artwork-drafts/changan-couple-interactions-gallery.html",
+      "bytes": 14677,
+      "sha256": "d06ad23415a8c02eb5688aaa20c5ceb5680edaa53f7235588612b7705c5063e5"
+    },
+    {
+      "path": "artwork-drafts/changan-couple-interactions-manifest-v1.json",
+      "bytes": 12782,
+      "sha256": "5368f0d0f10e5c72489d098c7b342c86670f6504dfda620a6525aa2440a814da"
     }
   ],
   "answerFreeGuidanceEntries": 245,
