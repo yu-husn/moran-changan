@@ -715,6 +715,9 @@ function migrateExcludedQuestions(s){const used=new Set(Object.values(s.plan).fl
  if(!excluded.has(id))continue;
  if(s.records[id])s.learned[id]=true;
  else{const old=bank.get(id);let replacement=playableBank.find(q=>!used.has(q.id)&&q.category===old.category&&q.answers.length===old.answers.length&&q.answers.every((a,i)=>a===old.answers[i])&&[...q.text.matchAll(/「([^」]+)」/g)].length===q.answers.length);
+  // A one-type question may mark several words. If its last exact match is retired,
+  // use another eligible question instead of discarding the student's saved journey.
+  if(!replacement&&chapter.targets===1){const eligible=q=>single(q)&&(chapter.game==='luban'?lubanType(q)===lubanTypes[index]:chapter.game==='touhu'?q.answers.length===1&&types.slice(0,4).includes(q.answers[0]):types.slice(0,7).includes(q.answers[0]));replacement=playableBank.find(q=>!used.has(q.id)&&eligible(q)&&q.answers[0]===old.answers[0])||playableBank.find(q=>!used.has(q.id)&&eligible(q));}
   // Keep the saved journey when every matching answer pair is already in use.
   if(!replacement&&chapter.targets===2)replacement=playableBank.find(q=>!used.has(q.id)&&q.category==='mixed'&&q.answers.length===2&&q.answers[0]!==q.answers[1]&&[...q.text.matchAll(/「([^」]+)」/g)].length===2);
   if(!replacement)return false;s.plan[chapter.game][index]=replacement.id;used.add(replacement.id);}
