@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796101283540",
+  "versionTag": "dialogue-editor-1796105098811",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "76dbe7354a0b248a4f675c8dfa19f9b094cc9579a0c6d26ceb735b39a625a957",
+  "gameSha256": "6432167ceed92eb3260a8814488371daba914e3307def586f033c2d4dca7b810",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
-  "pngImages": 72,
+  "pngImages": 73,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 487636,
-      "sha256": "76dbe7354a0b248a4f675c8dfa19f9b094cc9579a0c6d26ceb735b39a625a957"
+      "bytes": 488475,
+      "sha256": "6432167ceed92eb3260a8814488371daba914e3307def586f033c2d4dca7b810"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -446,6 +446,16 @@
       "path": "artwork-drafts/scene-ending-modern-poem-pendant-xingshu-v1.prompt.json",
       "bytes": 3315,
       "sha256": "f25ce5715503762dbc46d41dd2c0273a178934f5c1eafc0c0b9df1bbbc8d79ca"
+    },
+    {
+      "path": "minigames/assets/armillary-four-dragon-base-v2.png",
+      "bytes": 2253198,
+      "sha256": "11eebfbed84f849e541e2e9e7a13069295729804a2cd2ed2f99455e68a6f6051"
+    },
+    {
+      "path": "minigames/assets/armillary-four-dragon-base-v2.prompt.json",
+      "bytes": 2321,
+      "sha256": "99c08f1b2d7ef0010ed90becc3b28cf7d13bb524f15b486c867ba1fb00324e8c"
     }
   ],
   "answerFreeGuidanceEntries": 245,

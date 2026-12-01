@@ -572,7 +572,7 @@ function lantern(host,o){const plan=CHANGAN_CONTENT.lantern.zones,zone=new Map(p
  draw(o.progress);return{feedback(r){if(r.correct)draw(o.progress+1);},destroy(){}};
 }
 function starsBoard(host,o){let disposed=false,angle=o.angle||0,drag=null,raf=null;const current=o.ring??0,done=o.rotated||[false,false,false];
- host.innerHTML=`<div class="board-head"><span>司天臺・第${current+1}環</span><span>${o.unlocked?'三條線索已齊':'答對三道不同題目才能轉動'}</span></div><div class="clues">${['圓環','方向','位置'].map((s,i)=>`<span class="clue ${o.clues>i?'lit':''}" data-clue="${i}">${i+1}．${s}</span>`).join('')}</div><svg id="full-stars" viewBox="0 0 640 600" role="group" aria-label="雙龍承托的立體渾天儀；三道不同題目解鎖後才可操作圓環">${instrumentArt}</svg><div class="board-controls"><button class="btn small" id="full-rotate-left" ${o.unlocked?'':'disabled'}>逆轉一格</button><button class="btn small" id="full-rotate-right" ${o.unlocked?'':'disabled'}>順轉一格</button></div><p class="board-note" id="star-note"></p>`;
+ host.innerHTML=`<div class="board-head"><span>司天臺・第${current+1}環</span><span>${o.unlocked?'三條線索已齊':'答對三道不同題目才能轉動'}</span></div><div class="clues">${['圓環','方向','位置'].map((s,i)=>`<span class="clue ${o.clues>i?'lit':''}" data-clue="${i}">${i+1}．${s}</span>`).join('')}</div><svg id="full-stars" viewBox="0 0 640 600" role="group" aria-label="四隻龍分立方形底座四角，承托立體渾天儀；三道不同題目解鎖後才可操作圓環">${instrumentArt}</svg><div class="board-controls"><button class="btn small" id="full-rotate-left" ${o.unlocked?'':'disabled'}>逆轉一格</button><button class="btn small" id="full-rotate-right" ${o.unlocked?'':'disabled'}>順轉一格</button></div><p class="board-note" id="star-note"></p>`;
  const svg=host.querySelector('svg'),geo=host.querySelector('#armillary-geometry'),handle=host.querySelector('#ring-handle'),guide=host.querySelector('#star-alignment-guide');
  // Keep visible ring feedback behind the dragons, with a transparent hit area above them.
  const ringGlow=document.createElementNS(NS,'path');for(const [key,value]of Object.entries({id:'ring-visual-outline',fill:'none','aria-hidden':'true','pointer-events':'none','vector-effect':'non-scaling-stroke'}))ringGlow.setAttribute(key,value);svg.insertBefore(ringGlow,handle);
@@ -590,7 +590,7 @@ function starsBoard(host,o){let disposed=false,angle=o.angle||0,drag=null,raf=nu
  handle.onpointermove=e=>{if(drag?.id!==e.pointerId)return;e.preventDefault();angle=normal(drag.angle+(e.clientX-drag.x)*.7);render();};handle.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();turn(e.key==='ArrowLeft'?-30:30);}};
  for(const id of ['sphere-plinth','sphere-column'])host.querySelector('#'+id)?.setAttribute('display','none');
  host.querySelectorAll('use[href="#sphere-dragon"]').forEach(n=>n.parentElement.setAttribute('display','none'));
- const painted=document.createElementNS(NS,'image');for(const [k,v]of Object.entries({id:'painted-armillary-base',href:'assets/armillary-dragon-base-v1.png',x:60,y:100,width:520,height:480,preserveAspectRatio:'none','pointer-events':'none'}))painted.setAttribute(k,v);svg.insertBefore(painted,handle);
+ const painted=document.createElementNS(NS,'image');for(const [k,v]of Object.entries({id:'painted-armillary-base',href:'assets/armillary-four-dragon-base-v2.png',x:45,y:90,width:550,height:500,preserveAspectRatio:'xMidYMid meet','data-support-count':4,'pointer-events':'none'}))painted.setAttribute(k,v);svg.insertBefore(painted,handle);
  render();const resize=new ResizeObserver(()=>render());resize.observe(svg);
  return{feedback(r){if(r.correct){o.clues=Math.min(3,o.clues+1);o.unlocked=o.clues===3;host.querySelectorAll('[data-clue]').forEach(n=>n.classList.toggle('lit',Number(n.dataset.clue)<o.clues));host.querySelectorAll('.board-controls button').forEach(b=>b.disabled=!o.unlocked);render();}},destroy(){disposed=true;cancelAnimationFrame(raf);resize.disconnect();}};
 }
@@ -693,7 +693,13 @@ const heroine='assets/shen-qingshuang-fullbody-proportions-v2.png',hero='assets/
 let state=null,preview=false,alternateEnding=null,playing=false,cleanup=()=>{},clock=null,board=null,speech=null,toastTimer;
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
 function single(q){return q.category==='single'&&q.answers.length>0&&q.answers.every(a=>a===q.answers[0])&&[...q.text.matchAll(/「([^」]+)」/g)].length===q.answers.length;}
-function createPlan(){const used=new Set(),plan={};const pick=filter=>{const list=shuffle(playableBank.filter(q=>!used.has(q.id)&&filter(q)));if(!list.length)throw Error('題庫中沒有足夠的適用題目');used.add(list[0].id);return list[0].id;};
+function configuredPlan(){const slots=C.questionPlan.slots,plan=Object.fromEntries(C.chapters.map(c=>[c.game,Array(c.count).fill(null)])),pins=new Set(slots.map(s=>s.pin).filter(Boolean)),assigned=new Map();
+ for(const slot of slots.filter(s=>s.pin))assigned.set(slot.pin,slot);
+ function match(slot,seen){for(const id of shuffle(slot.ids)){if(pins.has(id)||seen.has(id))continue;seen.add(id);const prior=assigned.get(id);if(!prior||match(prior,seen)){assigned.set(id,slot);return true;}}return false;}
+ for(const slot of shuffle(slots.filter(s=>!s.pin)))if(!match(slot,new Set()))throw Error('目前的題目安排不足40題，請調整題目順序。');
+ for(const[id,slot]of assigned)plan[slot.game][slot.index]=id;return plan;
+}
+function createPlan(){if(C.questionPlan)return configuredPlan();const used=new Set(),plan={};const pick=filter=>{const list=shuffle(playableBank.filter(q=>!used.has(q.id)&&filter(q)));if(!list.length)throw Error('題庫中沒有足夠的適用題目');used.add(list[0].id);return list[0].id;};
  plan.luban=lubanTypes.map(t=>pick(q=>single(q)&&lubanType(q)===t));
  plan.touhu=Array.from({length:7},()=>pick(q=>single(q)&&q.answers.length===1&&types.slice(0,4).includes(q.answers[0])));
  plan.river=Array.from({length:8},()=>pick(q=>single(q)&&types.slice(0,7).includes(q.answers[0])));
