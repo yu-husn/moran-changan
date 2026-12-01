@@ -1,7 +1,7 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796108559110",
+  "versionTag": "dialogue-editor-1796110061037",
   "gameEntry": "minigames/index.html",
   "gameSha256": "b0ac719fe730fd0e419d91c4561a25be617df77e01879f77c71a6af4edd6d04c",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
@@ -274,8 +274,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 1660,
-      "sha256": "81a16e7e2b21f5b3e43ee8d5c85899f48992c47d0bafbbd0981789bad06a3cb8"
+      "bytes": 2739,
+      "sha256": "9556777c464c558e82c602d3e5897e5081c1daff8b218e51817cf09b5d4b7f35"
     },
     {
       "path": "artwork-drafts/scene-modern-museum-falling-peach-petals-v1.png",
@@ -456,6 +456,51 @@
       "path": "minigames/assets/armillary-four-dragon-base-v2.prompt.json",
       "bytes": 2321,
       "sha256": "99c08f1b2d7ef0010ed90becc3b28cf7d13bb524f15b486c867ba1fb00324e8c"
+    },
+    {
+      "path": "review/index.html",
+      "bytes": 280158,
+      "sha256": "cc29ee510611b385849fa2c01cc22b3cfa93b6d65f7d950bfd54741cec8e82f7"
+    },
+    {
+      "path": "review/review.js",
+      "bytes": 29131,
+      "sha256": "7b75aeaf5eb51cd22d4237ef5457be8189f50a9b1eb3b00c39411e0de0aa6644"
+    },
+    {
+      "path": "review/review.css",
+      "bytes": 9220,
+      "sha256": "6bf68901fe642e6b1a4092e5d2b7672e27d5eebb71c7f1a47636e746802795f7"
+    },
+    {
+      "path": "review/review-transfer.js",
+      "bytes": 5723,
+      "sha256": "162ad0384adb4dd9a3daa30cc1ed1fd25d97a7851dd733a8008087a4d51d93dc"
+    },
+    {
+      "path": "review/data.json",
+      "bytes": 436252,
+      "sha256": "05c3e16574d31c794b8bb8ddfc669f829023746a79f9b213c7764d94f376339e"
+    },
+    {
+      "path": "review/dialogues.txt",
+      "bytes": 35488,
+      "sha256": "6b6ba923414cb2c8c20c5b784f12200fec71406e2a50c96933004709d865fcef"
+    },
+    {
+      "path": "review/questions.json",
+      "bytes": 139837,
+      "sha256": "c0a8b38e78cdd7fb180792f176a22c8067b5258bbc0488edb9301b88663569ac"
+    },
+    {
+      "path": "review/questions.txt",
+      "bytes": 45714,
+      "sha256": "77f0078c5c3630d7c6c73bd705fd9349dfb53d85691f68c5078f6328c4f65b95"
+    },
+    {
+      "path": "review/README.md",
+      "bytes": 1000,
+      "sha256": "14be27adf51400fb9a1499216c255f2c53c1912e1511a32eb5b4209dd25d7a70"
     }
   ],
   "answerFreeGuidanceEntries": 245,
@@ -477,5 +522,11 @@
     "ALL-145"
   ],
   "storyFlowVersion": 2,
-  "updatedDate": "2026-11-30"
+  "updatedDate": "2026-12-01",
+  "reviewEntry": "review/index.html",
+  "reviewData": "review/data.json",
+  "reviewRevision": "public-20b5357dcc48bd616436bfc71a6922dd94fae0ae103e2f7a6b07df7373b91c15",
+  "reviewDataSha256": "05c3e16574d31c794b8bb8ddfc669f829023746a79f9b213c7764d94f376339e",
+  "activeReviewDialogue": 285,
+  "availableReviewPosQuestions": 236
 }

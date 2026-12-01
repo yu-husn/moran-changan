@@ -1,0 +1,4904 @@
+{
+  "title": "墨染長安：一筆相思",
+  "sourceRevision": "public-20b5357dcc48bd616436bfc71a6922dd94fae0ae103e2f7a6b07df7373b91c15",
+  "chapters": [
+    {
+      "game": "luban",
+      "name": "冤案・魯班巧鎖",
+      "count": 6,
+      "targets": 1,
+      "wordTypes": [
+        "名詞",
+        "動詞",
+        "形容詞",
+        "副詞",
+        "數量詞",
+        "代詞"
+      ]
+    },
+    {
+      "game": "touhu",
+      "name": "長安聚會・辨詞投壺",
+      "count": 7,
+      "targets": 1
+    },
+    {
+      "game": "river",
+      "name": "河邊相知・曲水流觴",
+      "count": 8,
+      "targets": 1
+    },
+    {
+      "game": "lantern",
+      "name": "上元之約・同心燈會",
+      "count": 10,
+      "targets": 2
+    },
+    {
+      "game": "stars",
+      "name": "星河歸途・渾天儀",
+      "count": 9,
+      "targets": 2
+    }
+  ],
+  "readings": {
+    "calligraphy": {
+      "title": "博物館的小挑戰：同一個字，三種模樣（舊版複習材料）",
+      "paragraphs": [
+        "接下來，看看《魏三體石經》的部分拓本。同一個字，分別刻成三種字體，其中兩種是古文與篆書。請仔細觀察另一種字體的筆畫。",
+        "古文：上古的文字。泛指甲骨文、金文、籀文和戰國時通行於六國的文字。"
+      ],
+      "image": "assets/cap115-calligraphy-question.png",
+      "imageAlt": "115會考第10題原圖，呈現三種書體的石經拓本與選項",
+      "questions": [
+        "CAP115-10"
+      ],
+      "year": 115
+    },
+    "hanlin": {
+      "title": "查案前的背景資料：翰林的工作",
+      "paragraphs": [
+        "唐玄宗時，翰林有三種：翰林待詔、翰林供奉、翰林學士。",
+        "翰林待詔這個群體很雜，有詩人，有畫家，有經學家，有書法家，有醫生，還有算命先生。這些人被唐玄宗包養起來，辦公之餘，或者出遊的時候，把他們喊過去，陪著玩耍，說穿了，就是「幫閒」。",
+        "翰林供奉是翰林待詔裡的佼佼者，譬如說，你寫文章寫得非常漂亮，遠遠超過別的翰林待詔，皇帝喊你喊得特別頻繁，今天讓你寫這個，明天讓你寫那個，甚至讓你幫他處理奏章，那麼你就成了翰林供奉。",
+        "翰林學士又是翰林供奉裡的佼佼者，不光文筆一流，還通曉政治。朝廷把這批人才從待詔和供奉裡發掘出來，讓他們單獨辦公。",
+        "不管是翰林待詔、翰林供奉，還是翰林學士，都沒有專門的品級。不過翰林學士一般兼有其他職務，既是翰林學士，又是戶部尚書、禮部尚書、兵部侍郎、吏部侍郎等等。雖然翰林學士不領薪水，但是尚書、侍郎卻有不菲的薪水。翰林待詔和翰林供奉大都不兼職，可是他們卻有薪水，其中翰林待詔的薪水參照九品京官，翰林供奉的薪水參照八品京官。"
+      ],
+      "credit": "改寫自李開周〈翰林的薪水〉",
+      "questions": [
+        "CAP115-33",
+        "CAP115-34"
+      ],
+      "year": 115,
+      "activity": {
+        "title": "理清翰林院的職務",
+        "label": "查案線索",
+        "readingButton": "整理職務線索",
+        "nextLabel": "繼續追查文稿",
+        "referenceLabel": "回看翰林職務資料"
+      }
+    },
+    "touhu": {
+      "title": "投壺聚會：規則與記分",
+      "paragraphs": [
+        "兩千多年前已有「投壺」這項活動，主要流行於先秦各國上流階層。投壺前，主客間要彼此請讓之後才開始，體現以禮數為旨的精神，而非娛樂競技。秦漢以後，投壺始普及於民間，逐漸演變為酒席宴會上的餘興節目。",
+        "正式開賽時，每人四枝箭，主人站左，客人站右，在離壺兩箭半的距離開始輪流投射。每投一箭，計分一次，未投入則得0分，由站在壺側面的司射（主持人）計分。四箭投完，司射計算總分，並宣告此局勝負，再由司正（監禮人）宣布罰酒。待三局兩勝，司正宣布贏家，並由司射宣布比賽結束。",
+        "【有初】當局第一箭就投中，得10分。",
+        "【連中】當局前一箭投中後，次一箭也投中，得5分。",
+        "【散箭】當局前一箭沒中，次一箭投中，得1分。",
+        "【有終】當局前三箭都沒中，最後一箭投中，得15分。"
+      ],
+      "image": "assets/cap115-touhu-score-table.png",
+      "imageAlt": "投壺三局的客人與主人命中紀錄，勾表示投中、叉表示未投中",
+      "questions": [
+        "CAP115-35",
+        "CAP115-36"
+      ],
+      "year": 115,
+      "activity": {
+        "title": "替朋友們記投壺分數",
+        "label": "聚會記分",
+        "readingButton": "看懂規則，開始記分",
+        "nextLabel": "陪清霜練習投箭",
+        "referenceLabel": "回看規則與記分表"
+      }
+    },
+    "seal": {
+      "title": "導覽資料：印章的陰刻與陽刻",
+      "year": 112,
+      "paragraphs": [
+        "「陰刻」是在平面上刻出凹陷的立體線條，凹陷下去的字是「陰文」。「陽刻」則是在平面上保留凸出的立體線條，將其餘部分刻除，凸出來的字是「陽文」。",
+        "先觀察四個「家安」印文的底色、字形和筆畫，再依題目條件作判斷。"
+      ],
+      "image": "assets/cap112-seal-options.png",
+      "imageAlt": "112年國中教育會考國文第8題，A、B、C、D四個「家安」印文原圖",
+      "credit": "112年國中教育會考國文科第8題",
+      "questions": [
+        "CAP112-08"
+      ],
+      "activity": {
+        "title": "觀察印章留下的字",
+        "label": "導覽觀察",
+        "readingButton": "對照印文，試著判斷",
+        "nextLabel": "回到詩作",
+        "referenceLabel": "回看印章圖與說明"
+      }
+    }
+  },
+  "questionOrder": {},
+  "questions": [
+    {
+      "id": "ALL-001",
+      "text": "將手上的薄荷軟糖「送」「我」一個。（褚士瑩〈另一個春天〉）",
+      "answers": [
+        "動詞",
+        "代詞"
+      ],
+      "explanation": "「送」表示交付物品的動作，是動詞；「我」代稱說話者，在句中是受贈對象，是人稱代詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P55～P56 應用練習一｜一、實詞判別"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "代詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-003",
+      "text": "竟別有一番古老的「滋味」在心頭。（古蒙仁〈吃冰的滋味〉）",
+      "answers": [
+        "名詞"
+      ],
+      "explanation": "「滋味」指心中的感受，是抽象事物的名稱。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P55～P56 應用練習一｜一、實詞判別"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-004",
+      "text": "以前螢多，入夜輒見此起「彼」落。（南方朔〈今夜看螢去〉）",
+      "answers": [
+        "代詞"
+      ],
+      "explanation": "「彼」與「此」相對，指另一處或另一群螢火蟲，具有指代作用。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P55～P56 應用練習一｜一、實詞判別"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "代詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-006",
+      "text": "她教導一個年輕人學會「什麼」叫做勇敢。（褚士瑩〈另一個春天〉）",
+      "answers": [
+        "代詞"
+      ],
+      "explanation": "「什麼」用於詢問或引出所指內容，屬疑問代詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P55～P56 應用練習一｜一、實詞判別"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "代詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-008",
+      "text": "牠抗拒不了，排斥不了，只有「強」忍著撕裂一般的痛苦。（杏林子〈一顆珍珠〉）",
+      "answers": [
+        "副詞"
+      ],
+      "explanation": "「強」限制「忍」的方式，表示勉強、竭力地忍受，教材列副詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P55～P56 應用練習一｜一、實詞判別"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-009",
+      "text": "路面已經被風吹洗得「相當」乾淨，她們還是照掃不誤。（張騰蛟〈那默默的一群〉）",
+      "answers": [
+        "副詞"
+      ],
+      "explanation": "「相當」修飾形容詞「乾淨」，表示程度，屬程度副詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P55～P56 應用練習一｜一、實詞判別"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-011",
+      "text": "管理時間「和」運用時間。（李偉文〈善用時間的方法〉）",
+      "answers": [
+        "連詞"
+      ],
+      "explanation": "「和」連接「管理時間」與「運用時間」兩個並列成分。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P55～P56 應用練習二｜二、虛詞判別"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "連詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-014",
+      "text": "以它那規模約莫也成不了什麼氣候「吧」！（朱天衣〈鬧元宵〉）",
+      "answers": [
+        "助詞"
+      ],
+      "explanation": "「吧」附於句末，表示推測的語氣，屬語氣助詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P55～P56 應用練習二｜二、虛詞判別"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "助詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-015",
+      "text": "要是糟蹋糧食，老天爺就不給咱們飯「了」。（陳之藩〈謝天〉）",
+      "answers": [
+        "助詞"
+      ],
+      "explanation": "「了」位於句末表情況或語氣的變化，教材列助詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P55～P56 應用練習二｜二、虛詞判別"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "助詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-018",
+      "text": "「不僅」是那閃爍著的點點星星，「而且」是一大片重新再來的童年！（南方朔〈今夜看螢去〉）",
+      "answers": [
+        "連詞"
+      ],
+      "explanation": "「不僅……而且……」連接有遞進關係的兩部分，兩者均列連詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P55～P56 應用練習二｜二、虛詞判別"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "連詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-019",
+      "text": "想要成功，「努力」很重要，遇到難關必須「努力」克服。",
+      "answers": [
+        "名詞",
+        "副詞"
+      ],
+      "explanation": "第一處「努力」指一種付出或行動概念；第二處修飾「克服」，教材按句中功能列副詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜習作P21 二、同詞異質｜同詞異質"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-020",
+      "text": "儘管我再三「道歉」，她仍然不願意接受我的「道歉」。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "第一處「道歉」是表達歉意的行為；第二處是可被接受的道歉內容或行為概念。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜習作P21 二、同詞異質｜同詞異質"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-021",
+      "text": "這份「關鍵」的紀錄，可說是打破案件僵局的「關鍵」。",
+      "answers": [
+        "形容詞",
+        "名詞"
+      ],
+      "explanation": "第一處「關鍵」描述紀錄重要而有決定作用；第二處指打破僵局的重要因素。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜習作P21 二、同詞異質｜同詞異質"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-022",
+      "text": "這家餐廳為了「方便」顧客，推出十分「方便」的外送服務。",
+      "answers": [
+        "動詞",
+        "形容詞"
+      ],
+      "explanation": "第一處「方便」表示使顧客便利，帶受益對象；第二處描述服務便利的性質。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜習作P21 二、同詞異質｜同詞異質"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-023",
+      "text": "「自由」選擇想信仰的宗教，是《憲法》賦予人民的「自由」。",
+      "answers": [
+        "副詞",
+        "名詞"
+      ],
+      "explanation": "第一處「自由」修飾「選擇」；第二處指人民享有的權利，教材依句中功能分為副詞、名詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜習作P21 二、同詞異質｜同詞異質"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "副詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-024",
+      "text": "受到暴雨的「影響」，農產地受損嚴重，也「影響」了菜價波動。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "第一處指暴雨造成的作用或後果；第二處表示對菜價產生作用。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜習作P21 二、同詞異質｜同詞異質"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-025",
+      "text": "人民展開一連串的「抗議」活動，針對政府的惡行提出嚴正的「抗議」。",
+      "answers": [
+        "形容詞",
+        "名詞"
+      ],
+      "explanation": "依本題採用的句中功能分類：第一處「抗議」修飾「活動」，本題採形容詞；第二處指提出的反對意見，作名詞。此為本題採用的教學分類口徑。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜習作P21 二、同詞異質｜同詞異質"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-031",
+      "text": "這件事我要考慮一下，「然後」再做決定。",
+      "answers": [
+        "連詞"
+      ],
+      "explanation": "「然後」連接先考慮、再決定兩件事，表示先後承接關係，依原教材列連詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜習作P21 三、詞性判讀｜詞性判讀"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "連詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-033",
+      "text": "任何質地「或」花色的衣料",
+      "answers": [
+        "連詞"
+      ],
+      "explanation": "「或」連接兩種並列可選的面向。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜習作P20 一、詞性辨識｜習作語境辨識"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "連詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-036",
+      "text": "每個人的看法或「觀點」不同",
+      "answers": [
+        "名詞"
+      ],
+      "explanation": "「觀點」指看事情的立場或見解，是抽象概念。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜習作P20 一、詞性辨識｜習作語境辨識"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-038",
+      "text": "去聆聽鳥鳴「呢」？",
+      "answers": [
+        "助詞"
+      ],
+      "explanation": "「呢」附在句末，表疑問或反問語氣。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜習作P20 一、詞性辨識｜習作語境辨識"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "助詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-041",
+      "text": "先生不知何許人「也」。",
+      "answers": [
+        "助詞"
+      ],
+      "explanation": "「也」附在判斷句句末，表示陳述、判斷語氣。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P54～P55｜應用練習一 詞性辨別"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "助詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-043",
+      "text": "「唉」！我不知何時再能與他相見！",
+      "answers": [
+        "嘆詞"
+      ],
+      "explanation": "「唉」獨立表示感嘆，與後句以標點隔開。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P54～P55｜應用練習一 詞性辨別"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "嘆詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-044",
+      "text": "又留蚊「於」素帳中。",
+      "answers": [
+        "介詞"
+      ],
+      "explanation": "「於」引進蚊子被留下的處所，相當於「在」。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P54～P55｜應用練習一 詞性辨別"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "介詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-045",
+      "text": "撒了滿天的珍珠和一「枚」又大又亮的銀幣。",
+      "answers": [
+        "量詞"
+      ],
+      "explanation": "「枚」是計算銀幣的單位，與數詞「一」連用。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P54～P55｜應用練習一 詞性辨別"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "量詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-047",
+      "text": "札札「弄」機杼。",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "「弄」表示操作、擺弄織布機的動作。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P54～P55｜應用練習一 詞性辨別"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-048",
+      "text": "可名為「惡」魔與妖巫之出世。",
+      "answers": [
+        "形容詞"
+      ],
+      "explanation": "「惡」描述魔的邪惡性質，教材列形容詞。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P54～P55｜應用練習一 詞性辨別"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-050",
+      "text": "造飲「輒」盡，期在必醉，既醉而退，曾不吝情去留。",
+      "answers": [
+        "副詞"
+      ],
+      "explanation": "「輒」表示每每、總是，限制飲盡的頻率或情形。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P54～P55｜應用練習一 詞性辨別"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-051",
+      "text": "「二十」多年來，生活的天地僅限於「六」席大的斗室之中。",
+      "answers": [
+        "數詞",
+        "數詞"
+      ],
+      "explanation": "「二十」表示年數，「六」表示席的數量，兩者均為數詞。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P54～P55｜應用練習一 詞性辨別"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "數詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-052",
+      "text": "「說明」書上的「說明」，明白地敘述新產品的使用方法。",
+      "answers": [
+        "形容詞",
+        "名詞"
+      ],
+      "explanation": "原教材將第一處修飾「書」的「說明」列形容詞；第二處指解說內容，列名詞。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P56｜應用練習二 詞性辨析"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-053",
+      "text": "他在出版社當「翻譯」，專門「翻譯」外國小說。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "第一處是職務或從業者的名稱；第二處是將外文轉成中文的行為。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P56｜應用練習二 詞性辨析"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-054",
+      "text": "「計畫」一次環島旅行，是他人生中最重要的「計畫」。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "第一處帶「一次環島旅行」這個對象，表示籌畫；第二處指方案、打算。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P56｜應用練習二 詞性辨析"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-055",
+      "text": "公司要員工在大廳「集會」，慶祝勞動節，但這次「集會」，來的員工卻很少。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "第一處表示聚集開會的行動；第二處由「這次」限定，指一次活動。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P56｜應用練習二 詞性辨析"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-056",
+      "text": "「聰明」人是把「聰明」用在對的地方。",
+      "answers": [
+        "形容詞",
+        "名詞"
+      ],
+      "explanation": "第一處描述人的資質；第二處指智慧、才智，可作「把」字句的處置對象。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P56｜應用練習二 詞性辨析"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-057",
+      "text": "她從「希臘」回來，穿著都變得很「希臘」。",
+      "answers": [
+        "名詞",
+        "形容詞"
+      ],
+      "explanation": "第一處是國名；第二處受程度副詞「很」修飾，表示有希臘風格，屬活用。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P56｜應用練習二 詞性辨析"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-062",
+      "text": "「慈」眉「善」目。",
+      "answers": [
+        "形容詞",
+        "形容詞"
+      ],
+      "explanation": "慈、善分別描述眉、目呈現的神態。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜詞類表例句"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-065",
+      "text": "老師來「自」澎湖。",
+      "answers": [
+        "介詞"
+      ],
+      "explanation": "自引進來源或出發處。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜詞類表例句"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "介詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-067",
+      "text": "「從」頭「到」腳都是新的。",
+      "answers": [
+        "介詞",
+        "介詞"
+      ],
+      "explanation": "從、到分別引進範圍起點、終點。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜詞類表例句"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "介詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-068",
+      "text": "「為」愛走天涯。",
+      "answers": [
+        "介詞"
+      ],
+      "explanation": "為引進目的或原因。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜詞類表例句"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "介詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-070",
+      "text": "生「於」斯，長「於」斯。",
+      "answers": [
+        "介詞",
+        "介詞"
+      ],
+      "explanation": "於引進生長的處所。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜詞類表例句"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "介詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-072",
+      "text": "「雖然」我的手不再美麗，「但」我希望它多學習一點付出的功課。",
+      "answers": [
+        "連詞",
+        "連詞"
+      ],
+      "explanation": "雖然、但連接轉折關係分句。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜詞類表例句"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "連詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-075",
+      "text": "「與其」坐而言，「不如」起而行。",
+      "answers": [
+        "連詞",
+        "連詞"
+      ],
+      "explanation": "與其、不如表比較與取捨。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜詞類表例句"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "連詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-077",
+      "text": "可別太快開動「啊」！",
+      "answers": [
+        "助詞"
+      ],
+      "explanation": "啊附在完整語句之後表語氣。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜詞類表例句"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "助詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-080",
+      "text": "舟已行「矣」。",
+      "answers": [
+        "助詞"
+      ],
+      "explanation": "矣附在句尾表示完成或情況改變。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜詞類表例句"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "助詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-081",
+      "text": "果然鶴「也」。",
+      "answers": [
+        "助詞"
+      ],
+      "explanation": "也附在句末表判斷。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜詞類表例句"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "助詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-085",
+      "text": "「喔」！是這樣嗎？",
+      "answers": [
+        "嘆詞"
+      ],
+      "explanation": "喔用來回應、表示領會。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜詞類表例句"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "嘆詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-090",
+      "text": "一「場」大西北雨、一「粒」粒又香又脆的炒胡豆。",
+      "answers": [
+        "量詞",
+        "量詞"
+      ],
+      "explanation": "場計算雨的場次，粒計算豆子；粒粒重疊表示每粒或很多粒。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P51｜詞類表例句"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "量詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-091",
+      "text": "「孰」大於是？",
+      "answers": [
+        "代詞"
+      ],
+      "explanation": "孰在此表示什麼，屬疑問代詞。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P50上方補充｜詞類表例句"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "代詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-092",
+      "text": "「孰」能無過？",
+      "answers": [
+        "代詞"
+      ],
+      "explanation": "孰表示誰，屬疑問代詞。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P50上方補充｜詞類表例句"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "代詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-094",
+      "text": "有楚大夫「於」此。",
+      "answers": [
+        "介詞"
+      ],
+      "explanation": "於引進處所，在這裡。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P52｜詞類表例句"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "介詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-095",
+      "text": "一口吐「而」二蟲盡為所吞。",
+      "answers": [
+        "連詞"
+      ],
+      "explanation": "而連接動作與隨後結果。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P52｜詞類表例句"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "連詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-098",
+      "text": "「雖然」下雨了，「但」還是熱得不得了。",
+      "answers": [
+        "連詞",
+        "連詞"
+      ],
+      "explanation": "雖然、但表轉折。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P52｜詞類表例句"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "連詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-101",
+      "text": "「嗚呼哀哉」！",
+      "answers": [
+        "嘆詞"
+      ],
+      "explanation": "嗚呼哀哉獨立表悲嘆。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P53｜詞類表例句"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "嘆詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-102-1",
+      "text": "你沒事就大獻「殷勤」，不得不令人懷疑你的「殷勤」是否另有居心",
+      "answers": [
+        "名詞",
+        "名詞"
+      ],
+      "explanation": "兩處「殷勤」都指熱切周到的表示，是可以被獻出或被懷疑的對象，皆為名詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P57-2～P57-3｜歷屆試題精選"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-102-2",
+      "text": "這棵「落葉」喬木，每到秋天就飄落滿地的「落葉」，總令人感覺蕭瑟",
+      "answers": [
+        "形容詞",
+        "名詞"
+      ],
+      "explanation": "第一處「落葉」修飾名詞「喬木」，依本題採用的句中功能分類列形容詞；第二處指掉落的葉子，是名詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P57-2～P57-3｜歷屆試題精選"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-102-3",
+      "text": "一次「偶然」的邂逅，成就了一樁美滿的姻緣，真是美麗的「偶然」啊",
+      "answers": [
+        "形容詞",
+        "名詞"
+      ],
+      "explanation": "第一處「偶然」修飾名詞「邂逅」，是形容詞；第二處指偶然發生的事件，是名詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P57-2～P57-3｜歷屆試題精選"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-102-4",
+      "text": "他雖處境艱困，但仍「樂觀」的過每一天，這種「樂觀」的態度令人動容",
+      "answers": [
+        "副詞",
+        "形容詞"
+      ],
+      "explanation": "第一處「樂觀」修飾動詞「過」，是副詞；第二處修飾名詞「態度」，是形容詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P57-2～P57-3｜歷屆試題精選"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "副詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-103",
+      "text": "孔子說：生，於我乎「館」／請問這兒是李公「館」嗎",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "表示住宿。；指公館、住所。",
+      "sources": [
+        "90基測一 第28題A"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-104",
+      "text": "「淑」世是孔子的理想／被愛沖昏頭的你，當心遇人不「淑」",
+      "answers": [
+        "動詞",
+        "形容詞"
+      ],
+      "explanation": "淑世指改善世道人心。；指善良、美好。",
+      "sources": [
+        "90基測一 第28題B"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-105",
+      "text": "遲到的我，只能「白」瞪著眼，看火車離開／再怎麼勸他，也是「白」費力氣",
+      "answers": [
+        "副詞",
+        "副詞"
+      ],
+      "explanation": "表示徒然，修飾瞪。；表示徒然，修飾費力氣。",
+      "sources": [
+        "90基測一 第28題C"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-106",
+      "text": "他說完了這句格言，就「絕」了氣／我「絕」不答應你的要求，別打如意算盤了",
+      "answers": [
+        "動詞",
+        "副詞"
+      ],
+      "explanation": "表示斷、停止。；表示絕對，修飾不答應。",
+      "sources": [
+        "90基測一 第28題D"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-107",
+      "text": "她很「寶貝」自己的衣服",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "表示珍愛、愛惜，後接衣服。",
+      "sources": [
+        "90基測一 第31題A"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-108",
+      "text": "班長的行為非常「商人」",
+      "answers": [
+        "形容詞"
+      ],
+      "explanation": "在此形容行為有商人特質；原為名詞，於本句轉品。",
+      "sources": [
+        "90基測一 第31題B"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-113",
+      "text": "白日依山「盡」",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "表示消失、落下。",
+      "sources": [
+        "90基測二 第14題C"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-114",
+      "text": "「但」使願無違",
+      "answers": [
+        "副詞"
+      ],
+      "explanation": "表示只，依原題詞類系統判定；勿把「但使」整組當同一詞。",
+      "sources": [
+        "90基測二 第14題D"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-116",
+      "text": "月「暗」星稀，蟲鳴雜奏",
+      "answers": [
+        "形容詞"
+      ],
+      "explanation": "描述月色昏暗。",
+      "sources": [
+        "90基測二 第41題B"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-121",
+      "text": "他「急急忙忙」的跑走了",
+      "answers": [
+        "副詞"
+      ],
+      "explanation": "修飾跑走的動作；依原題傳統詞類分類。",
+      "sources": [
+        "91基測一 第11題C"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-123",
+      "text": "讓我們盡情「享受」美麗的人生／一流的設施提供旅客最佳的「享受」",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "表示領受、體驗，後接人生。；指獲得的滿足或待遇，受最佳修飾。",
+      "sources": [
+        "91基測一 第13題A"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-124",
+      "text": "事情被揭穿後，他的「反應」很激烈／若有疑問，請向本單位「反應」",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "指表現出的態度或行為。；表示表達、反映意見；保留原題用字。",
+      "sources": [
+        "91基測一 第13題B"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-126",
+      "text": "孔 孟思想深深「影響」著我們／因為這次旱災的「影響」，蔬菜產量銳減",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "表示作用於我們。；指旱災造成的作用或結果。",
+      "sources": [
+        "91基測一 第13題D"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-127",
+      "text": "「自由」選擇工作，是憲法賦予我們每個人的「自由」",
+      "answers": [
+        "副詞",
+        "名詞"
+      ],
+      "explanation": "修飾選擇，表示不受限制地。；指憲法保障的權利。",
+      "sources": [
+        "91基測二 第16題A"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "副詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-128",
+      "text": "「規劃」一次環球旅遊，一直是他人生中最重要的「規劃」",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "表示安排旅遊。；指人生中的計畫。",
+      "sources": [
+        "91基測二 第16題B"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-131",
+      "text": "各候選人「大肆」抨擊執政黨的新政策",
+      "answers": [
+        "副詞"
+      ],
+      "explanation": "修飾抨擊，表示毫無顧忌地。",
+      "sources": [
+        "91基測二 第27題A"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-132",
+      "text": "演講時，態度宜「從容」，音量宜適中",
+      "answers": [
+        "形容詞"
+      ],
+      "explanation": "描述態度不慌不忙。",
+      "sources": [
+        "91基測二 第27題B"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-135",
+      "text": "在得「眼翳」病期間，他總用帽子將臉「翳」住，羞於被人看見，直到遇見那一群勇於面對命運挑戰的殘障孩子。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "指眼病；擴成完整詞，避免眼翳病中的切詞爭議。；表示遮蔽、遮住。",
+      "sources": [
+        "92基測一 第16題A"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-136",
+      "text": "他「尤」注意那名失去雙腿的少女，在她的臉上，總掛著不怨天不「尤」人的微笑",
+      "answers": [
+        "副詞",
+        "動詞"
+      ],
+      "explanation": "表示尤其，修飾注意。；表示責怪。",
+      "sources": [
+        "92基測一 第16題B"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "副詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-139",
+      "text": "我將他給我做的紫色毛衣「鋪」好座位／他在一個錢「鋪」裡做夥計",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "表示攤開、鋪放。；指店鋪。",
+      "sources": [
+        "92基測一 第25題A"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-140",
+      "text": "「極」其言，茲若人之儔乎／要革除一種惡習慣，便須下「極」大的決心",
+      "answers": [
+        "動詞",
+        "副詞"
+      ],
+      "explanation": "表示窮盡、詳盡說明。；修飾大，表示非常。",
+      "sources": [
+        "92基測一 第25題B"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-141",
+      "text": "再向外看時，他已抱著橘子「望」回走了／他能從這扇門「望」見日出美景",
+      "answers": [
+        "介詞",
+        "動詞"
+      ],
+      "explanation": "表示朝、向，引出移動方向。；表示看、看見。",
+      "sources": [
+        "92基測一 第25題C"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "介詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-142",
+      "text": "有人力爭上游；有人「卻」自甘墮落／這「卻」不然，責任要解除了才沒有",
+      "answers": [
+        "副詞",
+        "副詞"
+      ],
+      "explanation": "表示轉折語氣，依原題詞類系統。；表示轉折語氣，依原題詞類系統。",
+      "sources": [
+        "92基測一 第25題D"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-144",
+      "text": "招待不周，請多「見」諒",
+      "answers": [
+        "助詞"
+      ],
+      "explanation": "原題稱代詞性助詞，帶有指向說話者的作用：見諒即原諒我。",
+      "sources": [
+        "92基測一 第30題B"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "助詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-145",
+      "text": "閣下所言，何以「見」得",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "表示看出、認定。",
+      "sources": [
+        "92基測一 第30題C"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": true,
+      "deleted": true
+    },
+    {
+      "id": "ALL-147",
+      "text": "願為「市」鞍馬，從此替爺征",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "名詞轉用，表示買。",
+      "sources": [
+        "92基測二 第34題A"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-148",
+      "text": "捉蝦蟆，「鞭」數十，驅之別院",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "名詞轉用，表示用鞭子打。",
+      "sources": [
+        "92基測二 第34題B"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-149",
+      "text": "生，於我乎「館」；死，於我乎殯",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "名詞轉用，表示住宿。",
+      "sources": [
+        "92基測二 第34題C"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-150",
+      "text": "揖讓而升，下而「飲」，其爭也君子",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "表示喝；本來就是動詞，非本題所說名詞轉用。",
+      "sources": [
+        "92基測二 第34題D"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-153",
+      "text": "我「和」他是好朋友",
+      "answers": [
+        "連詞"
+      ],
+      "explanation": "連接我與他，組成並列主語。",
+      "sources": [
+        "93基測一 第25題C"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "連詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-154",
+      "text": "「為」何你要丟棄它",
+      "answers": [
+        "介詞"
+      ],
+      "explanation": "為何即為什麼，引出原因。",
+      "sources": [
+        "93基測一 第25題D"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "介詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-155",
+      "text": "多多使用再生紙，既「經濟」又環保",
+      "answers": [
+        "形容詞"
+      ],
+      "explanation": "表示節省、合算，描述使用再生紙的特點。",
+      "sources": [
+        "93基測一 第31題A"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-156",
+      "text": "「經濟」不景氣，失業人口大幅增加",
+      "answers": [
+        "名詞"
+      ],
+      "explanation": "指社會生產、消費等活動的總體情況。",
+      "sources": [
+        "93基測一 第31題B"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-157",
+      "text": "「經濟」自期是知識分子應有的抱負",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "本參考解作經世濟民；原句可有名物化分析，需教師複核。",
+      "sources": [
+        "93基測一 第31題C"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-158",
+      "text": "古聖先賢皆能以道德「經濟」為己任",
+      "answers": [
+        "名詞"
+      ],
+      "explanation": "本參考解作經世濟民之學或事業；也可將經世濟民看作動詞性成分，需教師複核。",
+      "sources": [
+        "93基測一 第31題D"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-161",
+      "text": "良馬馳騁千里後，仍然不「息」不汗",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "表示休息、停止。",
+      "sources": [
+        "93基測一 第33題C"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-162",
+      "text": "我不想再過這種仰人鼻「息」的日子",
+      "answers": [
+        "名詞"
+      ],
+      "explanation": "指氣息。",
+      "sources": [
+        "93基測一 第33題D"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-164",
+      "text": "開筵面場圃，「把」酒話桑麻",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "表示持、拿，不是現代處置句中的介詞。",
+      "sources": [
+        "93基測二 第8題B"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-165",
+      "text": "策「勳」十二轉，賞賜百千強",
+      "answers": [
+        "名詞"
+      ],
+      "explanation": "指功勞。",
+      "sources": [
+        "93基測二 第8題C"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-166",
+      "text": "隨意春芳「歇」，王孫自可留",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "表示止息、消歇。",
+      "sources": [
+        "93基測二 第8題D"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-168",
+      "text": "憲兵「直挺挺」的站在司令臺前，一動也不動",
+      "answers": [
+        "副詞"
+      ],
+      "explanation": "修飾站；依原題詞類分類。",
+      "sources": [
+        "94基測一 第5題B"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-170",
+      "text": "他「眼睜睜」的看著考試時間流逝，卻不知如何作答",
+      "answers": [
+        "副詞"
+      ],
+      "explanation": "修飾看；依原題詞類分類。",
+      "sources": [
+        "94基測一 第5題D"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-171",
+      "text": "「銀」燭朝天紫陌長，禁城春色曉蒼蒼",
+      "answers": [
+        "形容詞"
+      ],
+      "explanation": "形容燭的色澤；也有以材質名詞作修飾成分的分析，需教師複核。",
+      "sources": [
+        "94基測二 第18題A"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-172",
+      "text": "最是秋風管閒事，紅他楓葉「白」人頭",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "表示使人的頭髮變白，形容詞轉作動詞。",
+      "sources": [
+        "94基測二 第18題B"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-174",
+      "text": "連山晚照「紅」，遠岸秋沙白",
+      "answers": [
+        "形容詞"
+      ],
+      "explanation": "描述晚照的顏色、狀態。",
+      "sources": [
+        "94基測二 第18題D"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": true,
+      "deleted": true
+    },
+    {
+      "id": "ALL-176",
+      "text": "做事當惟力「是」視，不要逞強稱能",
+      "answers": [
+        "助詞"
+      ],
+      "explanation": "標示賓語提前：惟力是視。",
+      "sources": [
+        "95基測二 第29題B"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "助詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-178",
+      "text": "他所提出的計畫，被主管批評得一無「是」處",
+      "answers": [
+        "形容詞"
+      ],
+      "explanation": "表示正確、對；一無是處指沒有一點正確或可取之處。",
+      "sources": [
+        "95基測二 第29題D"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-182",
+      "text": "最後「一致」仰首搖頭",
+      "answers": [
+        "副詞"
+      ],
+      "explanation": "修飾仰首搖頭，表示一同、同樣地。",
+      "sources": [
+        "95基測二 第39題D"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-183",
+      "text": "匹「練」抹林",
+      "answers": [
+        "名詞"
+      ],
+      "explanation": "指潔白的絲織品。",
+      "sources": [
+        "96基測一 第47題A"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-184",
+      "text": "「籠」樓臺而隱隱",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "表示籠罩。",
+      "sources": [
+        "96基測一 第47題B"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-186",
+      "text": "勝概之一「助」",
+      "answers": [
+        "名詞"
+      ],
+      "explanation": "指助力。",
+      "sources": [
+        "96基測一 第47題D"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": true,
+      "deleted": true
+    },
+    {
+      "id": "ALL-187",
+      "text": "「衣」旃衣，披羊裘",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "表示穿著，讀ㄧˋ。",
+      "sources": [
+        "96基測二 第44題A"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-188",
+      "text": "虞將軍脫其身上「衣」以衣之",
+      "answers": [
+        "名詞"
+      ],
+      "explanation": "指衣服，讀ㄧ。",
+      "sources": [
+        "96基測二 第44題B"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-189",
+      "text": "敬本「衣」帛，則衣帛見",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "表示穿著，讀ㄧˋ。",
+      "sources": [
+        "96基測二 第44題C"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": true,
+      "deleted": true
+    },
+    {
+      "id": "ALL-191",
+      "text": "「否」極泰來",
+      "answers": [
+        "名詞"
+      ],
+      "explanation": "讀ㄆㄧˇ，指困厄、不順的境況；原為卦名。",
+      "sources": [
+        "97基測二 第32題A"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-192",
+      "text": "「莫」測高深",
+      "answers": [
+        "副詞"
+      ],
+      "explanation": "表示不能、不，修飾測。",
+      "sources": [
+        "97基測二 第32題B"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-193",
+      "text": "無遠「弗」屆",
+      "answers": [
+        "副詞"
+      ],
+      "explanation": "表示不，修飾屆。",
+      "sources": [
+        "97基測二 第32題C"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-195",
+      "text": "「命」器必新",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "表示要求、命令。",
+      "sources": [
+        "98基測二 第44題A"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-196",
+      "text": "請「斂」於民",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "表示徵收。",
+      "sources": [
+        "98基測二 第44題B"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-197",
+      "text": "今上「樂」其樂",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "表示以某事為樂、感到快樂。",
+      "sources": [
+        "98基測二 第44題C"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-200",
+      "text": "老師「期盼」大家能夠團結一致／上臺領獎一直是我最大的「期盼」",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "表示期待。；指期待的事或願望。",
+      "sources": [
+        "100北北基 第6題B"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-201",
+      "text": "學生應「修養」良好的品德／他的「修養」工夫到家，從不與人爭執",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "表示培養、修習。；指品德涵養；原頁另有形容詞分析，需教師複核。",
+      "sources": [
+        "100北北基 第6題C"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-202",
+      "text": "轟然的雷聲嚇得我手腳「顫抖」／他用「顫抖」的聲音訴說昨晚的遭遇",
+      "answers": [
+        "動詞",
+        "形容詞"
+      ],
+      "explanation": "表示發抖。；描述聲音的狀態；依原題傳統分類。",
+      "sources": [
+        "100北北基 第6題D"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-203",
+      "text": "侍者「為」之悚慄",
+      "answers": [
+        "介詞"
+      ],
+      "explanation": "引出原因或對象；原頁各家釋義不同，詞類同為介詞。",
+      "sources": [
+        "106會考 第45題D"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "介詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-206",
+      "text": "「原來」他有難言之隱，「難怪」總是愁眉不展。",
+      "answers": [
+        "副詞",
+        "副詞"
+      ],
+      "explanation": "表示發現原先不知道的情況。；表示了解原因後不覺奇怪。",
+      "sources": [
+        "112會考 第2題C"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-207",
+      "text": "「與其」讓你在事後落淚，「不如」事先提醒你，避免你犯錯懊悔。",
+      "answers": [
+        "連詞",
+        "連詞"
+      ],
+      "explanation": "引出取捨前項。；引出較取的後項。",
+      "sources": [
+        "112會考 第2題D"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "連詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-208",
+      "text": "她是全家的「寶貝」，她則很「寶貝」奶奶送的舊外套。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指被珍愛的人；後者表示珍愛、愛惜，後接舊外套。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-01"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-209",
+      "text": "我們先仔細「計畫」旅程，再把這份「計畫」交給老師。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "前者表示籌畫的動作；後者指寫成的方案，可受這份限定。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-02"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-210",
+      "text": "老師的一項「安排」，讓原本不熟的我們開始一起「安排」班遊。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指一項處置或規畫；後者表示規畫班遊的動作。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-03",
+        "穿越遊戲原第6題｜NEW-POS-03"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-211",
+      "text": "她每天都「練習」朗讀，今天終於完成了最後一次「練習」。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "前者表示反覆學習的動作；後者指一次訓練活動。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-04",
+        "穿越遊戲原第7題｜NEW-POS-04"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-212",
+      "text": "那項「研究」受到重視後，更多學者開始「研究」這種疾病。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指一項研究工作或成果；後者表示探究疾病。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-05",
+        "穿越遊戲原第8題｜NEW-POS-05"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-213",
+      "text": "警方正在「調查」這起案件，這次「調查」預計下週結束。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "前者表示查明案情的動作；後者指這次查訪活動。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-06",
+        "穿越遊戲原第9題｜NEW-POS-06"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-214",
+      "text": "聽完這份「報告」，主任請我再向校長「報告」處理進度。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指書面或口頭的報告內容；後者表示陳述進度。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-07",
+        "穿越遊戲原第16題｜NEW-POS-07"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-215",
+      "text": "我們先「討論」比賽規則，再把這次「討論」的結果寫下來。",
+      "answers": [
+        "動詞",
+        "形容詞"
+      ],
+      "explanation": "第一處「討論」表示討論規則的動作，列動詞；第二處「討論」修飾「結果」，依本題採用的句中修飾功能分類，列形容詞。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-08",
+        "穿越遊戲原第17題｜NEW-POS-08"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-216",
+      "text": "他提出的一項「建議」，讓老師也「建議」全班重新分工。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指意見；後者表示提出意見，後接所建議的行動。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-09"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-217",
+      "text": "老師「要求」大家準時交件，這項「要求」並不過分。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "前者表示提出必須做到的事項；後者指這項規定。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-10",
+        "穿越遊戲原第18題｜NEW-POS-10"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-218",
+      "text": "這個「決定」影響很大，因此我們不能倉促「決定」下一步。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指決定的結果；後者表示作出判斷與選定。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-11",
+        "穿越遊戲原第19題｜NEW-POS-11"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-219",
+      "text": "我不願替你「選擇」，因為這是你自己的「選擇」。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "前者表示挑選的動作；後者指由你作出的選定或抉擇。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-12",
+        "穿越遊戲原第26題｜NEW-POS-12"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-220",
+      "text": "即使只剩一線「希望」，我們仍「希望」搜救隊不要放棄。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指可能實現的機會或盼望；後者表示盼望某件事發生。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-13",
+        "穿越遊戲原第27題｜NEW-POS-13"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-221",
+      "text": "謝謝你一直「支持」我，你的「支持」讓我有勇氣繼續。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "前者表示給予幫助與肯定；後者指這種幫助與肯定。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-14",
+        "穿越遊戲原第28題｜NEW-POS-14"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-222",
+      "text": "他的「幫助」讓我度過難關，也教會我主動「幫助」別人。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指得到的援助；後者表示援助別人的動作。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-15",
+        "穿越遊戲原第29題｜NEW-POS-15"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-223",
+      "text": "老師總是「鼓勵」我，而這份「鼓勵」也讓我敢於上臺。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "前者表示給人信心；後者指得到的激勵。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-16",
+        "穿越遊戲原第36題｜NEW-POS-16"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-224",
+      "text": "她送來的一句「安慰」，讓我也學會如何「安慰」正在哭泣的弟弟。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指安慰的話；後者表示使人寬心的行為。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-17",
+        "穿越遊戲原第37題｜NEW-POS-17"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-225",
+      "text": "我真心「祝福」你，也把這份「祝福」寫進卡片裡。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "前者表示表達美好祝願；後者指這份祝願。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-18",
+        "穿越遊戲原第38題｜NEW-POS-18"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-226",
+      "text": "他記得當年的「承諾」，所以不肯輕易「承諾」自己做不到的事。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指先前答應的內容；後者表示答應、保證。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-19",
+        "穿越遊戲原第39題｜NEW-POS-19"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-227",
+      "text": "學校「邀請」作家來演講，作家欣然接受了這次「邀請」。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "前者表示請人前來；後者指一次邀約。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-20",
+        "穿越遊戲原第46題｜NEW-POS-20"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-228",
+      "text": "多虧你的「提醒」，我才記得要「提醒」弟弟帶雨傘。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指提醒的話或行動；後者表示使弟弟記起某事。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-21",
+        "穿越遊戲原第47題｜NEW-POS-21"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-229",
+      "text": "這些資料足以「證明」他的說法，但還不能當作正式的書面「證明」。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "前者表示以證據說明；後者指證明文件。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-22"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-230",
+      "text": "這份「設計」很有巧思，難怪老師請他替校慶「設計」海報。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指設計方案或成果；後者表示構思、製作海報。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-23",
+        "穿越遊戲原第48題｜NEW-POS-23"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-231",
+      "text": "孩子們輪流「表演」魔術，其中一場「表演」讓全班笑得合不攏嘴。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "前者表示演示魔術；後者指一場演出活動。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-24",
+        "穿越遊戲原第49題｜NEW-POS-24"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-232",
+      "text": "他珍惜這份「工作」，所以每天都很認真地「工作」。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指職業或職務；後者表示從事勞動。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-25"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-233",
+      "text": "睡飽後，他不但恢復了「精神」，看起來也比昨天「精神」。",
+      "answers": [
+        "名詞",
+        "形容詞"
+      ],
+      "explanation": "前者指精力、活力；後者形容神采奕奕的樣子。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-26"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-234",
+      "text": "為了振興「經濟」，市府採用了更「經濟」的宣傳方式。",
+      "answers": [
+        "名詞",
+        "形容詞"
+      ],
+      "explanation": "前者指生產、消費等活動的整體情況；後者形容節省、合算。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-27"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-235",
+      "text": "他雖然熟記每一條「規矩」，排隊時卻一點也不「規矩」。",
+      "answers": [
+        "名詞",
+        "形容詞"
+      ],
+      "explanation": "前者指應遵守的規則；後者形容行為是否端正守分。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-28"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-236",
+      "text": "她的「理想」是成為畫家，目前的學習成果也十分「理想」。",
+      "answers": [
+        "名詞",
+        "形容詞"
+      ],
+      "explanation": "前者指志向；後者形容符合期望、令人滿意。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-29"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-237",
+      "text": "依照這項「標準」，他的發音已經相當「標準」。",
+      "answers": [
+        "名詞",
+        "形容詞"
+      ],
+      "explanation": "前者指衡量準則；後者形容發音合乎規範。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-30"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-238",
+      "text": "他們渴望「光明」，也相信只要努力，前途就會「光明」。",
+      "answers": [
+        "名詞",
+        "形容詞"
+      ],
+      "explanation": "前者指光亮或美好的境界；後者描述前途充滿希望。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-31"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-239",
+      "text": "孩子的「快樂」，也「快樂」了這座原本冷清的家。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指快樂的感受；後者是刻意的文學轉品，表示使這個家充滿快樂，不是日常慣用動詞。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-32"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-240",
+      "text": "他的態度十分「認真」，也總是「認真」地完成每一項任務。",
+      "answers": [
+        "形容詞",
+        "副詞"
+      ],
+      "explanation": "前者描述態度；後者修飾完成的動作。本題依基測常用的句中功能分類。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-33"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-241",
+      "text": "這份禮物很「特別」，所以我一直「特別」珍惜它。",
+      "answers": [
+        "形容詞",
+        "副詞"
+      ],
+      "explanation": "前者形容禮物與眾不同；後者修飾珍惜，表示格外。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-34"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-242",
+      "text": "圖書館裡十分「安靜」，每個人都「安靜」地閱讀。",
+      "answers": [
+        "形容詞",
+        "副詞"
+      ],
+      "explanation": "前者描述環境狀態；後者修飾閱讀。本題依基測常用的句中功能分類。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-35"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-243",
+      "text": "現場的氣氛十分「熱烈」，觀眾也「熱烈」地鼓掌。",
+      "answers": [
+        "形容詞",
+        "副詞"
+      ],
+      "explanation": "前者描述氣氛；後者修飾鼓掌。本題依基測常用的句中功能分類。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-36"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-244",
+      "text": "我們有「共同」的目標，因此願意「共同」完成這項任務。",
+      "answers": [
+        "形容詞",
+        "副詞"
+      ],
+      "explanation": "前者修飾目標；後者修飾完成，表示一起。本題依句中功能分類。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-37"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-245",
+      "text": "他珍惜得來不易的「自由」，也尊重別人「自由」地表達意見。",
+      "answers": [
+        "名詞",
+        "副詞"
+      ],
+      "explanation": "前者指不受拘束的權利或狀態；後者修飾表達。本題依原基測題型的句中功能分類。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-38"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-246",
+      "text": "經常親近「自然」的人，「自然」更容易察覺季節的變化。",
+      "answers": [
+        "名詞",
+        "副詞"
+      ],
+      "explanation": "前者指大自然；後者表示自然而然，修飾更容易察覺。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-39"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-247",
+      "text": "爺爺與老友「把」酒言歡後，才「把」酒杯放回桌上。",
+      "answers": [
+        "動詞",
+        "介詞"
+      ],
+      "explanation": "前者表示持、拿；後者引出被處置的對象酒杯。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-40",
+        "穿越遊戲原第10題｜NEW-POS-40"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "介詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-249",
+      "text": "他一生「為」善，也常「為」陌生人伸出援手。",
+      "answers": [
+        "動詞",
+        "介詞"
+      ],
+      "explanation": "前者讀ㄨㄟˊ，表示做、行；後者讀ㄨㄟˋ，表示替，引出受益對象。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-43",
+        "穿越遊戲原第40題｜NEW-POS-43"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "介詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-251",
+      "text": "我「但」求問心無愧，「但」他仍堅持要我爭取第一。",
+      "answers": [
+        "副詞",
+        "連詞"
+      ],
+      "explanation": "前者表示只，修飾求；後者表示可是，連接轉折分句。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-46"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "副詞",
+        "連詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-252",
+      "text": "「啊」，原來你躲在這裡，真讓我好找「啊」！",
+      "answers": [
+        "嘆詞",
+        "助詞"
+      ],
+      "explanation": "前者獨立表達發現時的驚訝；後者附在句尾，加強語氣。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-47"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "嘆詞",
+        "助詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-253",
+      "text": "門口只站著「一」位客人，屋裡的人卻「一」擁而上，搶著迎接他。",
+      "answers": [
+        "數詞",
+        "副詞"
+      ],
+      "explanation": "前者表示數目；後者修飾擁而上，表示一起。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-48"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "數詞",
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-254",
+      "text": "他拿出三「張」照片，又「張」開雙臂，向我們描述拍照時的景象。",
+      "answers": [
+        "量詞",
+        "動詞"
+      ],
+      "explanation": "前者計算照片的數量；後者表示伸展、打開。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-49"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "量詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-255",
+      "text": "郵差送來兩「封」信，一封「封」得很緊，另一封卻沒有封口。",
+      "answers": [
+        "量詞",
+        "動詞"
+      ],
+      "explanation": "前者計算信件；後者表示封閉、黏合信封。",
+      "sources": [
+        "AI 原創題庫｜NEW-POS-50"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "量詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-256",
+      "text": "這卷古書是我的「寶貝」，所以我一直很「寶貝」它。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前一個「寶貝」指珍愛的物品；後一個表示珍愛、愛惜，後面接著「它」。",
+      "sources": [
+        "穿越遊戲原第2題｜NEW-POS-01"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-259",
+      "text": "這些記錄能「證明」他的身分，但我們還需要一份書面「證明」。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "前者表示以證據說明；後者指證明文件。",
+      "sources": [
+        "穿越遊戲原第22題｜NEW-POS-22"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-260",
+      "text": "她的「理想」是修復古書，如今的修復成果也十分「理想」。",
+      "answers": [
+        "名詞",
+        "形容詞"
+      ],
+      "explanation": "前者指志向；後者描述成果令人滿意。",
+      "sources": [
+        "穿越遊戲原第31題｜NEW-POS-29"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-261",
+      "text": "他的態度十分「認真」，也總是「認真」地修補每一頁書。",
+      "answers": [
+        "形容詞",
+        "副詞"
+      ],
+      "explanation": "前者描述態度；後者修飾「修補」的動作。本遊戲依基測常用的句中功能分類，後者列為副詞。",
+      "sources": [
+        "穿越遊戲原第34題｜NEW-POS-33"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-262",
+      "text": "他珍惜得來不易的「自由」，也尊重我「自由」地作出決定。",
+      "answers": [
+        "名詞",
+        "副詞"
+      ],
+      "explanation": "前者指權利或狀態；後者修飾作出決定。依本遊戲採用的句中功能分類，後者列為副詞。",
+      "sources": [
+        "穿越遊戲原第43題｜NEW-POS-38"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-265",
+      "text": "小文聽到有人喚她，臉就「紅」了起來。",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "「紅了起來」陳述臉色發生變化。",
+      "sources": [
+        "新增詞類備課完整版｜詞性運用"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-267",
+      "text": "「把」酒喝完了。",
+      "answers": [
+        "介詞"
+      ],
+      "explanation": "「把」引介被處置的對象「酒」，主要動作是喝。",
+      "sources": [
+        "新增詞類備課完整版｜詞性運用"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "介詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-268",
+      "text": "她有一張「蘋果」臉。",
+      "answers": [
+        "形容詞"
+      ],
+      "explanation": "依教材句中修飾功能分類：「蘋果」修飾名詞「臉」。",
+      "sources": [
+        "新增詞類備課完整版｜詞性運用"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-272",
+      "text": "無論快樂或悲傷，好朋友隨時都會在你的「左右」。",
+      "answers": [
+        "名詞"
+      ],
+      "explanation": "「左右」指身邊的位置，是方位名詞。",
+      "sources": [
+        "新增詞類備課完整版｜詞性運用"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-273",
+      "text": "一個有主見的人不易被他人的意見所「左右」。",
+      "answers": [
+        "動詞"
+      ],
+      "explanation": "「左右」表示影響、支配。",
+      "sources": [
+        "新增詞類備課完整版｜詞性運用"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-274",
+      "text": "他很「寶貝」自己的「寶貝」。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "前者表示珍愛；後者指珍愛的人或物。",
+      "sources": [
+        "新增詞類備課完整版｜詞性運用"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-276",
+      "text": "本文選「自」論語；公亦「以」此自矜。",
+      "answers": [
+        "介詞",
+        "介詞"
+      ],
+      "explanation": "「自」引介出處；「以」引介憑藉。",
+      "sources": [
+        "新增詞類備課完整版｜詞類介紹"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "介詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-278",
+      "text": "他們「在」夏季鳴唱。",
+      "answers": [
+        "介詞"
+      ],
+      "explanation": "「在」引介鳴唱的時間。",
+      "sources": [
+        "新增詞類備課完整版｜詞類介紹"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "介詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-282",
+      "text": "與朋友交而不信「乎」？",
+      "answers": [
+        "助詞"
+      ],
+      "explanation": "「乎」位於句末，表示疑問語氣。",
+      "sources": [
+        "新增詞類習作｜P20 詞性練習"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "助詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-284",
+      "text": "百鳥豈無母，爾「獨」哀怨深？",
+      "answers": [
+        "副詞"
+      ],
+      "explanation": "「獨」表示唯獨，修飾後面的陳述。",
+      "sources": [
+        "新增詞類習作｜P20 詞性練習"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-287",
+      "text": "羊隊「和」牛群告別了田野回家了。",
+      "answers": [
+        "連詞"
+      ],
+      "explanation": "「和」連接並列的羊隊與牛群。",
+      "sources": [
+        "新增詞類習作｜P20 詞性練習"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "連詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-288",
+      "text": "「水」「落」「石」「出」",
+      "answers": [
+        "名詞",
+        "動詞",
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "依教材詞性結構：名詞＋動詞＋名詞＋動詞；依序判讀四字的句中功能。",
+      "sources": [
+        "新增詞類習作｜P20 成語詞性配對"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-289",
+      "text": "「明」「察」「暗」「訪」",
+      "answers": [
+        "副詞",
+        "動詞",
+        "副詞",
+        "動詞"
+      ],
+      "explanation": "依教材詞性結構：副詞＋動詞＋副詞＋動詞；依序判讀四字的句中功能。",
+      "sources": [
+        "新增詞類習作｜P20 成語詞性配對"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "副詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-290",
+      "text": "「高」「談」「闊」「論」",
+      "answers": [
+        "副詞",
+        "動詞",
+        "副詞",
+        "動詞"
+      ],
+      "explanation": "依教材詞性結構：副詞＋動詞＋副詞＋動詞；依序判讀四字的句中功能。",
+      "sources": [
+        "新增詞類習作｜P20 成語詞性配對"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "副詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-291",
+      "text": "「去」「蕪」「存」「菁」",
+      "answers": [
+        "動詞",
+        "名詞",
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "依教材詞性結構：動詞＋名詞＋動詞＋名詞；依序判讀四字的句中功能。",
+      "sources": [
+        "新增詞類習作｜P20 成語詞性配對"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-292",
+      "text": "「飲」「水」「思」「源」",
+      "answers": [
+        "動詞",
+        "名詞",
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "依教材詞性結構：動詞＋名詞＋動詞＋名詞；依序判讀四字的句中功能。",
+      "sources": [
+        "新增詞類習作｜P20 成語詞性配對"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-294",
+      "text": "「碧」「海」「藍」「天」",
+      "answers": [
+        "形容詞",
+        "名詞",
+        "形容詞",
+        "名詞"
+      ],
+      "explanation": "依教材詞性結構：形容詞＋名詞＋形容詞＋名詞；依序判讀四字的句中功能。",
+      "sources": [
+        "新增詞類習作｜P20 成語詞性配對"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-295",
+      "text": "「心」「直」「口」「快」",
+      "answers": [
+        "名詞",
+        "形容詞",
+        "名詞",
+        "形容詞"
+      ],
+      "explanation": "依教材詞性結構：名詞＋形容詞＋名詞＋形容詞；依序判讀四字的句中功能。",
+      "sources": [
+        "新增詞類習作｜P20 成語詞性配對"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-296",
+      "text": "「山」「明」「水」「秀」",
+      "answers": [
+        "名詞",
+        "形容詞",
+        "名詞",
+        "形容詞"
+      ],
+      "explanation": "依教材詞性結構：名詞＋形容詞＋名詞＋形容詞；依序判讀四字的句中功能。",
+      "sources": [
+        "新增詞類習作｜P20 成語詞性配對"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-297",
+      "text": "阿奇正為數學題「傷」腦筋，一不留神撞到桌角而受「傷」。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "前者表示耗費心神；後者指受損的狀態。",
+      "sources": [
+        "新增詞類習作｜P21 選擇題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-299",
+      "text": "郭將軍率兵「平」定戰亂，天下終於太「平」，百姓可恢復過往安居樂業的生活。",
+      "answers": [
+        "動詞",
+        "形容詞"
+      ],
+      "explanation": "前者表示平定的動作；後者表示安定的狀態。",
+      "sources": [
+        "新增詞類習作｜P21 選擇題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-300",
+      "text": "病重的母親請人代筆寫「信」，要讓遠在異鄉求學的兒子放心，深「信」家中一切安好。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指書信；後者表示相信。",
+      "sources": [
+        "新增詞類習作｜P21 選擇題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-302",
+      "text": "「哭」，是不能解決問題的，請別「哭」了。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者把「哭」當成一種行為來談論；後者表示哭泣的動作，受「別」限制。",
+      "sources": [
+        "20261123123533_115學年度國中國文測驗解析卷(全).docx｜原選項改為詞性填充"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-303",
+      "text": "你今天所買的這部「新」電腦，是「新」研發的。",
+      "answers": [
+        "形容詞",
+        "副詞"
+      ],
+      "explanation": "前者修飾名詞「電腦」；後者表示新近，修飾動詞「研發」。",
+      "sources": [
+        "20261123123533_115學年度國中國文測驗解析卷(全).docx｜原選項改為詞性填充"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-304",
+      "text": "「傳說」這則「傳說」產生的年代很久遠，至少已經有一千多年了。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "前者表示人們如此傳述；後者指流傳的故事，可以用「這則」限定。",
+      "sources": [
+        "20261123123533_115學年度國中國文測驗解析卷(全).docx｜原選項改為詞性填充"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-305",
+      "text": "「蜿蜒」的山徑旁，有許多小路「蜿蜒」著。",
+      "answers": [
+        "形容詞",
+        "動詞"
+      ],
+      "explanation": "前者修飾名詞「山徑」；後者陳述小路曲折延伸的情形。",
+      "sources": [
+        "詞性-解析卷全.docx｜原選項改為詞性填充"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-306",
+      "text": "她與他「邂逅」於秋日異鄉，這樣的「邂逅」真是美麗啊。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "前者表示偶然相遇；後者指這一次相遇的事件。",
+      "sources": [
+        "詞性-解析卷全.docx｜原選項改為詞性填充"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-307",
+      "text": "所謂「時尚」的穿搭，就是要能穿出自己的獨特「時尚」。",
+      "answers": [
+        "形容詞",
+        "名詞"
+      ],
+      "explanation": "前者修飾名詞「穿搭」；後者指個人的流行風格。",
+      "sources": [
+        "詞性-解析卷全.docx｜原選項改為詞性填充"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "ALL-309",
+      "text": "「疾」風勁草／大聲「疾」呼。",
+      "answers": [
+        "形容詞",
+        "副詞"
+      ],
+      "explanation": "前者表示猛烈，修飾名詞「風」；後者表示急切，修飾動詞「呼」。",
+      "sources": [
+        "詞性-解析卷全.docx｜原選項改為詞性填充"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "A-01",
+      "text": "王建民平日「苦練」的精神令人敬佩／我們不要忽略了絢麗背後更可貴的「苦練」。",
+      "answers": [
+        "形容詞",
+        "名詞"
+      ],
+      "explanation": "前者依教材修飾功能分類，修飾「精神」；後者指刻苦練習這件事。",
+      "sources": [
+        "20261123123533_115學年度國中國文測驗解析卷(全).docx｜附件選項摘錄／配對改編"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "A-02",
+      "text": "我每天上朝都帶著「筆記」本，「筆記」大臣們所說的建議與提醒。",
+      "answers": [
+        "形容詞",
+        "動詞"
+      ],
+      "explanation": "前者依教材分類修飾「本」；後者表示用筆記錄大臣的建議。",
+      "sources": [
+        "20261123123533_115學年度國中國文測驗解析卷(全).docx｜附件選項摘錄／配對改編"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "A-03",
+      "text": "飯後一根「長壽」，生命不會因此變「長壽」。",
+      "answers": [
+        "名詞",
+        "形容詞"
+      ],
+      "explanation": "前者指香菸品牌名稱；後者形容壽命長。",
+      "sources": [
+        "20261123123533_115學年度國中國文測驗解析卷(全).docx｜附件選項摘錄／配對改編"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "A-04",
+      "text": "「寫作」文章已成他的最愛，因為他能從「寫作」的世界中獲得成就感。",
+      "answers": [
+        "動詞",
+        "形容詞"
+      ],
+      "explanation": "前者表示撰寫文章；後者依教材修飾功能分類，修飾「世界」。",
+      "sources": [
+        "20261123123533_115學年度國中國文測驗解析卷(全).docx｜附件選項摘錄／配對改編"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": true,
+      "deleted": true
+    },
+    {
+      "id": "A-05",
+      "text": "這問題很「單純」，稍加思考就能解決／我「單純」想與你做個朋友，不知道你能否接受。",
+      "answers": [
+        "形容詞",
+        "副詞"
+      ],
+      "explanation": "前者描述問題的性質；後者表示只是、僅僅，修飾「想」。",
+      "sources": [
+        "20261123_國中國文_01_題目與詳解.docx｜附件選項摘錄／配對改編"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "A-06",
+      "text": "他們依靠著彼此，「興奮」的說著未來規畫／得到大獎的他，「興奮」的心情全寫在臉上。",
+      "answers": [
+        "副詞",
+        "形容詞"
+      ],
+      "explanation": "前者修飾動詞「說」；後者修飾名詞「心情」。",
+      "sources": [
+        "20261123_國中國文_01_題目與詳解.docx｜附件選項摘錄／配對改編"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "副詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "A-08",
+      "text": "時常「批評」別人的你，最該學的是好好接受別人的「批評」。",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "前者表示評論別人的動作；後者是「接受」的對象。",
+      "sources": [
+        "詞性-解析卷全.docx｜附件選項摘錄／配對改編"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "A-09",
+      "text": "不「菸酒」的男人和「菸酒」不離手的男人有何差別？",
+      "answers": [
+        "動詞",
+        "名詞"
+      ],
+      "explanation": "前者表示抽菸、喝酒；後者指香菸與酒。",
+      "sources": [
+        "詞性-解析卷全.docx｜附件選項摘錄／配對改編"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "A-10",
+      "text": "草叢中出現流螢，「婆娑」在我們周圍／「婆娑」之洋，美麗之島。",
+      "answers": [
+        "動詞",
+        "形容詞"
+      ],
+      "explanation": "前者陳述飛舞的動態；後者依教材分類描述海洋的樣貌。",
+      "sources": [
+        "詞性-解析卷全.docx｜附件選項摘錄／配對改編"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "形容詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "A-11",
+      "text": "「白」髮吟／「白」了少年頭。",
+      "answers": [
+        "形容詞",
+        "動詞"
+      ],
+      "explanation": "前者修飾名詞「髮」；後者表示使頭髮變白。",
+      "sources": [
+        "詞性-解析卷全.docx｜附件選項摘錄／配對改編"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "A-12",
+      "text": "「火」輪子／熱情如「火」。",
+      "answers": [
+        "形容詞",
+        "名詞"
+      ],
+      "explanation": "前者依教材修飾功能分類，修飾「輪子」；後者指火焰，是比喻的對象。",
+      "sources": [
+        "詞性-解析卷全.docx｜附件選項摘錄／配對改編"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "名詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "A-17",
+      "text": "廷尉奏「當」／而廷尉乃「當」之罰金。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指判決結果，是「奏」的內容；後者表示判處罰金的動作。",
+      "sources": [
+        "20261123123533_115學年度國中國文測驗解析卷(全).docx｜附件選項摘錄／配對改編"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "A-19",
+      "text": "通風報「信」／「信」口開河。",
+      "answers": [
+        "名詞",
+        "副詞"
+      ],
+      "explanation": "前者指消息；後者表示隨意，限制後面的說話行為。",
+      "sources": [
+        "詞性-解析卷全.docx｜附件選項摘錄／配對改編"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "A-20",
+      "text": "他的技術真是登峰造「極」／要革除一種惡習慣，便須下「極」大的決心。",
+      "answers": [
+        "名詞",
+        "副詞"
+      ],
+      "explanation": "前者指最高點、極點；後者修飾形容詞「大」，表示程度。",
+      "sources": [
+        "詞性-解析卷全.docx｜附件選項摘錄／配對改編"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "A-22",
+      "text": "「哇」！這件衣服真漂亮／你今天過得好「嗎」？",
+      "answers": [
+        "嘆詞",
+        "助詞"
+      ],
+      "explanation": "「哇」獨立表達驚嘆；「嗎」附在句末表示疑問。",
+      "sources": [
+        "20261123_國中國文_01_題目與詳解.docx｜附件選項摘錄／配對改編"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "嘆詞",
+        "助詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "A-23",
+      "text": "河水十分「混濁」／他「再三」澄清自己與醜聞案無關。",
+      "answers": [
+        "形容詞",
+        "副詞"
+      ],
+      "explanation": "前者描述河水的狀態；後者表示反覆多次，修飾「澄清」。",
+      "sources": [
+        "20261123_國中國文_01_題目與詳解.docx｜附件選項摘錄／配對改編"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "副詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-01",
+      "text": "桌上的「魚肉」已經煮熟，那名惡吏卻還在「魚肉」鄉民。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指魚的肉；後者表示欺凌、宰割百姓。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-03",
+      "text": "師傅買了一桶「漆」，準備把舊木門「漆」成藍色。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指油漆材料；後者表示塗上油漆。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-04",
+      "text": "這把「鎖」已經生鏽，卻還能牢牢「鎖」住大門。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指鎖具；後者表示用鎖關住。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-05",
+      "text": "他拿起一把「鋸」，慢慢地「鋸」開木板。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指鋸子；後者表示用鋸子切割。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-06",
+      "text": "漁夫補好破掉的「網」，明早就能出海「網」魚。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指捕魚的網具；後者表示用網捕捉魚。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-07",
+      "text": "將軍放下手中的「鞭」，不忍再「鞭」打那匹受傷的馬。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指鞭子；後者表示用鞭子抽打。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-10",
+      "text": "她準備好表演用的「武裝」，再用勇氣「武裝」自己。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指裝備；後者表示裝備自己、使自己具備力量。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-11",
+      "text": "這份禮物的「包裝」很漂亮，卻不能只靠外表「包裝」自己的能力。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指包裹的形式；後者表示修飾、塑造形象。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-12",
+      "text": "衣領上的「標籤」可以剪掉，別人卻不該隨意「標籤」一個人。",
+      "answers": [
+        "名詞",
+        "動詞"
+      ],
+      "explanation": "前者指衣領上的標示物；後者表示替人貼上固定評價。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-14",
+      "text": "河岸原本不「綠」，春風一吹，便「綠」了整片原野。",
+      "answers": [
+        "形容詞",
+        "動詞"
+      ],
+      "explanation": "前者描述顏色；後者表示使原野變綠。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-15",
+      "text": "祖父的頭髮已經很「白」，歲月也「白」了他的眉。",
+      "answers": [
+        "形容詞",
+        "動詞"
+      ],
+      "explanation": "前者描述頭髮的顏色；後者表示使眉毛變白。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-16",
+      "text": "這杯茶很「暖」，也「暖」了旅人疲憊的心。",
+      "answers": [
+        "形容詞",
+        "動詞"
+      ],
+      "explanation": "前者形容茶的溫度；後者表示使旅人的心感到溫暖。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-17",
+      "text": "箱子裡已經很「空」，他仍把最後一格也「空」了出來。",
+      "answers": [
+        "形容詞",
+        "動詞"
+      ],
+      "explanation": "前者形容箱子裡沒有東西；後者讀ㄎㄨㄥˋ，表示騰出空間。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-18",
+      "text": "他的知識很「豐富」，閱讀又「豐富」了他的人生。",
+      "answers": [
+        "形容詞",
+        "動詞"
+      ],
+      "explanation": "前者形容知識的充足；後者表示使人生更有內容。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-19",
+      "text": "這一天過得很「充實」，他也用讀書「充實」自己。",
+      "answers": [
+        "形容詞",
+        "動詞"
+      ],
+      "explanation": "前者形容一天的生活狀態；後者表示增進自己的學識、能力。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-21",
+      "text": "這條路很「平」，工人又把旁邊的坑洞「平」了。",
+      "answers": [
+        "形容詞",
+        "動詞"
+      ],
+      "explanation": "前者形容路面平整；後者表示填平、使坑洞平整。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-23",
+      "text": "他的回答很「明白」，卻沒能「明白」我的苦心。",
+      "answers": [
+        "形容詞",
+        "動詞"
+      ],
+      "explanation": "前者形容回答清楚；後者表示理解苦心。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-24",
+      "text": "這個安排很「方便」，也確實「方便」了遠道而來的旅客。",
+      "answers": [
+        "形容詞",
+        "動詞"
+      ],
+      "explanation": "前者形容安排便利；後者表示使旅客得到便利。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-25",
+      "text": "他的笑容十分「溫柔」，也「溫柔」了我原本尖銳的語氣。",
+      "answers": [
+        "形容詞",
+        "動詞"
+      ],
+      "explanation": "前者形容笑容的特質；後者表示使尖銳的語氣變得溫柔。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-28",
+      "text": "山裡的空氣很「清新」，一場雨又「清新」了整座山城。",
+      "answers": [
+        "形容詞",
+        "動詞"
+      ],
+      "explanation": "前者形容空氣的特質；後者表示使山城變得清新。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "B-30",
+      "text": "這段人生並不「完美」，卻因彼此扶持而「完美」了這場相遇。",
+      "answers": [
+        "形容詞",
+        "動詞"
+      ],
+      "explanation": "前者描述人生的性質；後者表示使這場相遇變得完美。",
+      "sources": [
+        "原創比較例句｜整理者設計，非附件逐字原題"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "形容詞",
+        "動詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "G-002",
+      "text": "他有「一雙」眼，但看得不很清楚。（胡適〈差不多先生傳〉）",
+      "answers": [
+        "數量詞"
+      ],
+      "explanation": "「一」表示數目，「雙」是計算成對事物的單位；「一雙」由數詞和量詞組成，合稱數量詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P55～P56 應用練習一｜G-002（教師確認保留）"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "數量詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "CAP112-08",
+      "year": 112,
+      "number": 8,
+      "reading": "seal",
+      "text": "「陰刻」是在平面上刻出凹陷的立體線條，凹陷下去的字是「陰文」。「陽刻」則是在平面上保留凸出的立體線條，將其餘部分刻除，凸出來的字是「陽文」。據此判斷，下列何者是陽刻隸書章蓋在白紙上顯示出的樣子？",
+      "options": [
+        "印文圖A",
+        "印文圖B",
+        "印文圖C",
+        "印文圖D"
+      ],
+      "optionImages": [
+        "assets/cap112-seal-a.png",
+        "assets/cap112-seal-b.png",
+        "assets/cap112-seal-c.png",
+        "assets/cap112-seal-d.png"
+      ],
+      "optionImageAlts": [
+        "選項A：淺色底、深色字，字形較扁，橫向筆畫向兩側伸展。",
+        "選項B：深色底、淺色字，字形較扁，橫向筆畫向兩側伸展。",
+        "選項C：淺色底、深色字，字形方整，筆畫分明。",
+        "選項D：深色底、淺色字，字形方整，筆畫分明。"
+      ],
+      "answer": "A",
+      "explanation": "陽刻保留凸起的字，凸起處沾到印泥，蓋在白紙上會留下有顏色的字。還要符合隸書字形較扁、橫畫舒展的條件，因此選A。B、D的字留白，屬陰刻的印文；C雖然字有顏色，但字體是楷書。",
+      "displayText": "據此判斷，下列何者是陽刻隸書章蓋在白紙上顯示出的樣子？",
+      "kind": "exam",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "CAP115-33",
+      "number": 33,
+      "reading": "hanlin",
+      "text": "關於文中翰林供奉的敘述，下列何者最恰當？",
+      "options": [
+        "可獨立辦公",
+        "有很多兼職收入",
+        "薪水比照八品京官",
+        "不能幫皇帝處理奏章"
+      ],
+      "answer": "C",
+      "explanation": "答案是C。文章末段明確寫出翰林供奉的薪水參照八品京官。獨立辦公說的是翰林學士；翰林供奉大都不兼職，而且可以幫皇帝處理奏章。",
+      "year": 115,
+      "kind": "exam",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "CAP115-34",
+      "number": 34,
+      "reading": "hanlin",
+      "text": "根據本文，下列推論何者最恰當？",
+      "options": [
+        "尚書和侍郎通常也兼任翰林供奉",
+        "翰林學士處理政務的能力優於翰林供奉",
+        "翰林待詔是唐玄宗重要的行政幕僚之一",
+        "翰林待詔與翰林學士的差別在專門品級的高低"
+      ],
+      "answer": "B",
+      "explanation": "答案是B。本文說翰林學士不光文筆一流，還通曉政治，因此可推知其處理政務的能力優於翰林供奉。三者都沒有專門的品級，不能用專門品級的高低區分。",
+      "year": 115,
+      "kind": "exam",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "CAP115-35",
+      "number": 35,
+      "reading": "touhu",
+      "text": "根據本文，下列關於投壺的敘述何者最恰當？",
+      "options": [
+        "主人要讓分給客人",
+        "由先秦的娛樂競技演變而來",
+        "參賽者各以四箭算一局勝負",
+        "司正以三局分數的總和判定贏家"
+      ],
+      "answer": "C",
+      "explanation": "答案是C。每人四枝箭，投完才計算該局勝負。「請讓」是禮貌上的謙讓，不是讓分；先秦以禮數為旨；最終採三局兩勝，不是把三局分數相加。",
+      "year": 115,
+      "kind": "exam",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "CAP115-36",
+      "number": 36,
+      "reading": "touhu",
+      "text": "根據投壺規則及計分表，下列敘述何者正確？",
+      "options": [
+        "第一局客人勝",
+        "第二局主人勝",
+        "第三局客人勝",
+        "最終贏家是主人"
+      ],
+      "answer": "C",
+      "explanation": "答案是C。第一局：客人0＋1＋0＋1＝2分，主人10＋0＋1＋0＝11分，主人勝。第二局：客人10分，主人0＋1＋5＋0＝6分，客人勝。第三局：客人前三箭皆未中，末箭「有終」得15分；主人第一箭「有初」得10分，所以客人勝。客人以二勝一負贏得比賽。",
+      "year": 115,
+      "kind": "exam",
+      "initiallyDeleted": false,
+      "deleted": false
+    }
+  ]
+}
