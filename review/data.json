@@ -847,7 +847,7 @@
       "kind": "line",
       "at": 59,
       "speaker": "韋承嗣",
-      "text": "原稿留著，我還要照他的筆跡再偽造一封信，讓顧懷瑾無法翻身。",
+      "text": "顧懷瑾的原稿先留著，我還要照他的筆跡再偽造一封信，一定要讓顧懷瑾萬劫不復、再無翻身之日！",
       "scene": "wei-steward-conspiracy",
       "title": "窗外聽見的陰謀",
       "conditions": [],
@@ -860,7 +860,7 @@
       "kind": "line",
       "at": 60,
       "speaker": "管家",
-      "text": "是，我會鎖進桌子的暗抽屜。",
+      "text": "是，小人這就將它鎖進書案的暗屜裡，妥善收好。夜深露重，大人也該回後院歇息了。\n",
       "scene": "wei-steward-conspiracy",
       "title": "窗外聽見的陰謀",
       "conditions": [],
@@ -873,7 +873,7 @@
       "kind": "line",
       "at": 61,
       "speaker": "清霜（低聲）",
-      "text": "原稿果然還在！等他們走遠再進去。",
+      "text": "原稿居然還在！噓，等他們走遠我們再進去。",
       "scene": "luban-ear-whisper",
       "title": "書房窗外・耳邊低語",
       "conditions": [],
@@ -912,7 +912,7 @@
       "kind": "line",
       "at": 64,
       "speaker": "清霜",
-      "text": "找到了！椅子這側的桌緣下，有一道細縫。",
+      "text": "找到了！椅子這側的桌緣下有一道細縫，應該就是機關所在！",
       "scene": "luban",
       "title": "書桌裡的暗格",
       "conditions": [],
@@ -925,7 +925,7 @@
       "kind": "line",
       "at": 65,
       "speaker": "清霜",
-      "text": "是魯班鎖，也叫孔明鎖！木條交錯卡住，以六根型最常見。讓我試試！",
+      "text": "讓我看看……這木條交錯、凹凸卡合的六根型結構，這是傳統的魯班鎖，也叫孔明鎖！或許我可以試試！",
       "scene": "luban",
       "title": "書桌裡的暗格",
       "conditions": [],
@@ -956,7 +956,7 @@
       "title": "書桌裡的暗格",
       "conditions": [],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "69.hotspots.0",
@@ -970,7 +970,7 @@
       "conditions": [],
       "canDelete": true,
       "label": "確認暗格位置",
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "71",
@@ -978,7 +978,7 @@
       "kind": "line",
       "at": 71,
       "speaker": "清霜",
-      "text": "打開了！懷瑾，裡面有一卷文書！",
+      "text": "打開了！懷瑾，快看，裡面有一卷文書！\n",
       "scene": "luban-open",
       "title": "暗抽屜開啟・原稿還在",
       "conditions": [],
@@ -1004,7 +1004,7 @@
       "kind": "line",
       "at": 73,
       "speaker": "懷瑾",
-      "text": "太好了，真的是我的原稿！韋承嗣太陰險，居然還想繼續模仿我的字跡加害我！但也幸虧如此，所以這份原稿還在，沒被燒掉！",
+      "text": "太好了，真的是我的原稿！韋承嗣太陰險狡詐，居然還想繼續模仿我的字跡，要置我於死地！但也幸虧如此，所以原稿沒被燒掉！東西既已到手，此地不宜久留，我們快走！\n",
       "scene": "recognize-original-scroll",
       "title": "懷瑾辨認自己的原稿",
       "conditions": [],
@@ -1043,7 +1043,7 @@
       "kind": "line",
       "at": 76,
       "speaker": "清霜",
-      "text": "先帶去御史臺，請大人核對文書，再查問送件人和管家。",
+      "text": "事不宜遲，我們立刻把這份原稿帶去御史台！請御史大人當面核對筆跡真偽，再傳喚當日的送件人和韋府管家當堂對質——人證、物證俱全，看韋承嗣還怎麼狡辯！",
       "scene": "recognize-original-scroll",
       "title": "懷瑾辨認自己的原稿",
       "conditions": [],
@@ -1082,7 +1082,7 @@
       "kind": "line",
       "at": 83,
       "speaker": "懷瑾",
-      "text": "多虧有妳，否則我早被關進大牢了！",
+      "text": "多虧有妳，否則我堂堂翰林學士，怕是早已被當成階下囚，關進大牢裡去了。\n",
       "scene": "court",
       "title": "隔天・御史臺核對證據",
       "conditions": [],
@@ -1147,7 +1147,7 @@
       "kind": "response",
       "at": 86,
       "speaker": "常依然",
-      "text": "案子查清了，總算放心。咦，這位姑娘是？",
+      "text": "案子查清了，總算放心了。咦，這位姑娘是？",
       "scene": "friends-invitation",
       "title": "當天中午・官府外的邀約",
       "conditions": [],
@@ -1181,7 +1181,7 @@
       "kind": "response",
       "at": 86,
       "speaker": "清霜",
-      "text": "你們好！長安的聚會有什麼好玩的？",
+      "text": "你們好！長安文人聚會都玩些什麼呢？",
       "scene": "friends-invitation",
       "title": "當天中午・官府外的邀約",
       "conditions": [],
@@ -1198,7 +1198,7 @@
       "kind": "response",
       "at": 86,
       "speaker": "程千里",
-      "text": "下午來玩投壺，明天還有河邊聚會，一起來吧！",
+      "text": "今天下午有投壺遊戲，明天還有河邊聚會，一起來吧！",
       "scene": "friends-invitation",
       "title": "當天中午・官府外的邀約",
       "conditions": [],
@@ -1266,7 +1266,7 @@
       "kind": "option",
       "at": 86,
       "speaker": "清霜的選項B",
-      "text": "不用客氣，下次帶我逛逛長安就好。",
+      "text": "不用客氣，帶我逛逛長安就好。",
       "canDelete": false,
       "option": 1,
       "deleted": false
@@ -1283,7 +1283,7 @@
       "conditions": [],
       "canDelete": true,
       "option": 1,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "86.choice.options.1.response.0",
@@ -1322,7 +1322,7 @@
       "kind": "response",
       "at": 86,
       "speaker": "常依然",
-      "text": "案子查清了，總算放心。咦，這位姑娘是？",
+      "text": "案子查清了，總算放心了。咦，這位姑娘是？",
       "scene": "friends-invitation",
       "title": "當天中午・官府外的邀約",
       "conditions": [],
@@ -1356,7 +1356,7 @@
       "kind": "response",
       "at": 86,
       "speaker": "清霜",
-      "text": "你們好！長安的聚會有什麼好玩的？",
+      "text": "你們好！長安文人聚會都玩些什麼呢？",
       "scene": "friends-invitation",
       "title": "當天中午・官府外的邀約",
       "conditions": [],
@@ -1373,7 +1373,7 @@
       "kind": "response",
       "at": 86,
       "speaker": "程千里",
-      "text": "下午來玩投壺，明天還有河邊聚會，一起來吧！",
+      "text": "今天下午有投壺遊戲，明天還有河邊聚會，一起來吧！",
       "scene": "friends-invitation",
       "title": "當天中午・官府外的邀約",
       "conditions": [],
@@ -1441,7 +1441,7 @@
       "kind": "line",
       "at": 87,
       "speaker": "懷瑾",
-      "text": "朋友們正好要比一場投壺，我們先一起看。投中的順序會影響分數，妳願意幫忙記一記嗎？",
+      "text": "朋友們正好要比一場投壺，我們先在旁邊看，熟悉一下比賽規則。",
       "scene": "touhu-intro",
       "title": "當天下午・庭園投壺聚會",
       "conditions": [],
@@ -1459,7 +1459,7 @@
       "title": "當天下午・庭園投壺聚會",
       "conditions": [],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "92",
@@ -1467,7 +1467,7 @@
       "kind": "line",
       "at": 92,
       "speaker": "懷瑾",
-      "text": "看過朋友們這一場，玩法就比較清楚了。接下來，我先陪妳練幾箭。",
+      "text": "看過朋友們這一場，你應該比較清楚規則及玩法了。接下來，讓我先陪妳練幾箭。",
       "scene": "touhu-intro",
       "title": "當天下午・庭園投壺聚會",
       "conditions": [],
@@ -1480,7 +1480,7 @@
       "kind": "line",
       "at": 93,
       "speaker": "清霜",
-      "text": "箭就在旁邊的箭筒裡？我拿一支試試！",
+      "text": "好啊！我先拿一支箭試試！",
       "scene": "touhu-intro",
       "title": "當天下午・庭園投壺聚會",
       "conditions": [],
@@ -1545,7 +1545,7 @@
       "kind": "line",
       "at": 100,
       "speaker": "清霜",
-      "text": "這跟投籃差不多嘛，這球算三分！",
+      "text": "這跟投籃差不多嘛，這球算三分好球！",
       "scene": "touhu-first-hit",
       "title": "庭園・第一箭投中了",
       "conditions": [],
@@ -1558,7 +1558,7 @@
       "kind": "line",
       "at": 101,
       "speaker": "懷瑾",
-      "text": "投籃？我們剛才投的是箭。",
+      "text": "投籃？那是什麼？我們投的明明是箭。",
       "scene": "touhu-intro",
       "title": "當天下午・庭園投壺聚會",
       "conditions": [],
@@ -1571,7 +1571,7 @@
       "kind": "line",
       "at": 102,
       "speaker": "清霜",
-      "text": "投籃是我家鄉的遊戲，喊習慣了，不小心脫口而出！",
+      "text": "投籃是我家鄉的遊戲，長安城裡可沒有！",
       "scene": "touhu-intro",
       "title": "當天下午・庭園投壺聚會",
       "conditions": [],
@@ -1584,7 +1584,7 @@
       "kind": "line",
       "at": 103,
       "speaker": "清霜",
-      "text": "看，我蘸水在石板上寫「1、2、3」，記分快多了！",
+      "text": "看，我用竹片在泥地上寫數字「1、2、3」，這樣記分快多了！",
       "scene": "touhu-intro",
       "title": "當天下午・庭園投壺聚會",
       "conditions": [],
@@ -1597,7 +1597,7 @@
       "kind": "line",
       "at": 104,
       "speaker": "懷瑾",
-      "text": "這三個符號我看不太懂，是什麼神秘的符文嗎？",
+      "text": "這三個符號我看不太懂，它們是什麼意思？",
       "scene": "touhu-intro",
       "title": "當天下午・庭園投壺聚會",
       "conditions": [],
@@ -1610,7 +1610,7 @@
       "kind": "line",
       "at": 105,
       "speaker": "清霜",
-      "text": "這是阿拉伯數字，你們唐代好像稱阿拉伯為大食，有空我可以教你。",
+      "text": "這是阿拉伯數字，你們唐代好像稱阿拉伯為大食，有空我可以帶你練習。",
       "scene": "touhu-intro",
       "title": "當天下午・庭園投壺聚會",
       "conditions": [],
@@ -1623,7 +1623,7 @@
       "kind": "line",
       "at": 106,
       "speaker": "懷瑾",
-      "text": "妳看得出筆跡，卻沒玩過投壺，還會這種數字……真讓人好奇。",
+      "text": "妳能清楚辨認我的字跡，卻沒玩過投壺，還會寫這些奇怪的符號，真讓人好奇。",
       "scene": "touhu-intro",
       "title": "當天下午・庭園投壺聚會",
       "conditions": [],
@@ -1667,7 +1667,7 @@
       "title": "辨詞投壺",
       "conditions": [],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "110",
@@ -1680,7 +1680,7 @@
       "title": "辨詞投壺",
       "conditions": [],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "111",
@@ -1693,7 +1693,7 @@
       "title": "辨詞投壺",
       "conditions": [],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "112",
@@ -1732,7 +1732,7 @@
       "title": "辨詞投壺",
       "conditions": [],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "117",
@@ -1745,7 +1745,7 @@
       "title": "辨詞投壺",
       "conditions": [],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "118",
@@ -1776,7 +1776,7 @@
       "kind": "option",
       "at": 119,
       "speaker": "清霜的選項A",
-      "text": "想，下次再教我練投箭吧。",
+      "text": "想，下次再繼續吧。",
       "canDelete": false,
       "option": 0,
       "deleted": false
@@ -1787,7 +1787,7 @@
       "kind": "response",
       "at": 119,
       "speaker": "懷瑾",
-      "text": "好。現在換妳教我寫數字。",
+      "text": "上次你提到什麼阿拉伯數字？現在換妳教我寫了。",
       "scene": "garden-rest",
       "title": "當天下午・投壺後的談話",
       "conditions": [],
@@ -1804,7 +1804,7 @@
       "kind": "response",
       "at": 119,
       "speaker": "清霜",
-      "text": "毛筆借我一下。",
+      "text": "你的毛筆借我一下。",
       "scene": "garden-rest",
       "title": "當天下午・投壺後的談話",
       "conditions": [],
@@ -1855,7 +1855,7 @@
       "kind": "response",
       "at": 119,
       "speaker": "懷瑾",
-      "text": "抱歉，妳先拿。",
+      "text": "抱歉，我沒注意。",
       "scene": "brush-fingertips",
       "title": "同時拿起毛筆・指尖相觸",
       "conditions": [],
@@ -1881,7 +1881,7 @@
       "linkedKeys": [
         "119.choice.options.1.response.9"
       ],
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "119.choice.options.0.response.9",
@@ -1940,7 +1940,7 @@
       "kind": "response",
       "at": 119,
       "speaker": "清霜",
-      "text": "這是1、2、3，叫阿拉伯數字，是不是好記多了？",
+      "text": "這是數字1、2、3，是不是好寫多了？",
       "scene": "garden-rest",
       "title": "當天下午・投壺後的談話",
       "conditions": [],
@@ -1974,7 +1974,7 @@
       "kind": "response",
       "at": 119,
       "speaker": "清霜",
-      "text": "以前常和家人看球賽，也這樣記分……有點想家了。",
+      "text": "以前常和家人看球賽，打球時也這樣記分……唉，突然有點想家了。",
       "scene": "garden-rest",
       "title": "當天下午・投壺後的談話",
       "conditions": [],
@@ -2064,7 +2064,7 @@
       "kind": "response",
       "at": 119,
       "speaker": "懷瑾",
-      "text": "好。現在換妳教我寫數字。",
+      "text": "上次你提到什麼阿拉伯數字？現在換妳教我寫了。",
       "scene": "garden-rest",
       "title": "當天下午・投壺後的談話",
       "conditions": [],
@@ -2081,7 +2081,7 @@
       "kind": "response",
       "at": 119,
       "speaker": "清霜",
-      "text": "毛筆借我一下。",
+      "text": "你的毛筆借我一下。",
       "scene": "garden-rest",
       "title": "當天下午・投壺後的談話",
       "conditions": [],
@@ -2132,7 +2132,7 @@
       "kind": "response",
       "at": 119,
       "speaker": "懷瑾",
-      "text": "抱歉，妳先拿。",
+      "text": "抱歉，我沒注意。",
       "scene": "brush-fingertips",
       "title": "同時拿起毛筆・指尖相觸",
       "conditions": [],
@@ -2158,7 +2158,7 @@
       "linkedKeys": [
         "119.choice.options.0.response.8"
       ],
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "119.choice.options.1.response.10",
@@ -2217,7 +2217,7 @@
       "kind": "response",
       "at": 119,
       "speaker": "清霜",
-      "text": "這是1、2、3，叫阿拉伯數字，是不是好記多了？",
+      "text": "這是數字1、2、3，是不是好寫多了？",
       "scene": "garden-rest",
       "title": "當天下午・投壺後的談話",
       "conditions": [],
@@ -2251,7 +2251,7 @@
       "kind": "response",
       "at": 119,
       "speaker": "清霜",
-      "text": "以前常和家人看球賽，也這樣記分……有點想家了。",
+      "text": "以前常和家人看球賽，打球時也這樣記分……唉，突然有點想家了。",
       "scene": "garden-rest",
       "title": "當天下午・投壺後的談話",
       "conditions": [],
@@ -2302,7 +2302,7 @@
       "kind": "line",
       "at": 257,
       "speaker": "懷瑾",
-      "text": "想家的話，我送妳回去。妳家在哪裡？",
+      "text": "若是想家了，我送妳回去便是。妳家在哪裡？",
       "scene": "evening-confession",
       "title": "當天傍晚・庭園石桌",
       "conditions": [],
@@ -2320,7 +2320,7 @@
       "title": "當天傍晚・庭園石桌",
       "conditions": [],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "259",
@@ -2328,7 +2328,7 @@
       "kind": "line",
       "at": 259,
       "speaker": "清霜",
-      "text": "我不是從別的地方來，是從一千多年後來的。",
+      "text": "懷瑾，說出來你可能不信，其實我不是從別的地方來，是從一千多年後的未來來的。",
       "scene": "evening-confession",
       "title": "當天傍晚・庭園石桌",
       "conditions": [],
@@ -2341,7 +2341,7 @@
       "kind": "line",
       "at": 260,
       "speaker": "懷瑾",
-      "text": "一千多年後？",
+      "text": "一千多年後？此言……當真？",
       "scene": "evening-confession",
       "title": "當天傍晚・庭園石桌",
       "conditions": [],
@@ -2354,7 +2354,7 @@
       "kind": "line",
       "at": 261,
       "speaker": "清霜",
-      "text": "我在博物館當導覽員。介紹你寫的那幅〈題都城南莊〉時，落款發光，我就掉到你家門前了。",
+      "text": "當時我正在介紹你寫的那幅〈題都城南莊〉，突然你的名字晃動，桃花紛飛，我就掉到你家門前了。",
       "scene": "evening-confession",
       "title": "當天傍晚・庭園石桌",
       "conditions": [],
@@ -6156,7 +6156,7 @@
       },
       {
         "at": 67,
-        "type": "line",
+        "type": "skip",
         "chapter": 0,
         "scene": "luban",
         "title": "書桌裡的暗格",
@@ -6331,7 +6331,7 @@
       },
       {
         "at": 88,
-        "type": "line",
+        "type": "skip",
         "chapter": 1,
         "scene": "touhu-intro",
         "title": "當天下午・庭園投壺聚會",
@@ -6534,7 +6534,7 @@
       },
       {
         "at": 109,
-        "type": "line",
+        "type": "skip",
         "chapter": 1,
         "scene": "touhu-quiz",
         "title": "辨詞投壺",
@@ -6545,7 +6545,7 @@
       },
       {
         "at": 110,
-        "type": "line",
+        "type": "skip",
         "chapter": 1,
         "scene": "touhu-quiz",
         "title": "辨詞投壺",
@@ -6556,7 +6556,7 @@
       },
       {
         "at": 111,
-        "type": "line",
+        "type": "skip",
         "chapter": 1,
         "scene": "touhu-quiz",
         "title": "辨詞投壺",
@@ -6599,7 +6599,7 @@
       },
       {
         "at": 116,
-        "type": "line",
+        "type": "skip",
         "chapter": 1,
         "scene": "touhu-quiz",
         "title": "辨詞投壺",
@@ -6610,7 +6610,7 @@
       },
       {
         "at": 117,
-        "type": "line",
+        "type": "skip",
         "chapter": 1,
         "scene": "touhu-quiz",
         "title": "辨詞投壺",
@@ -6685,7 +6685,7 @@
       },
       {
         "at": 258,
-        "type": "line",
+        "type": "skip",
         "chapter": 1,
         "scene": "evening-confession",
         "title": "當天傍晚・庭園石桌",
@@ -13426,7 +13426,7 @@
         }
       },
       "touhu": {
-        "title": "投壺聚會：規則與記分",
+        "title": "115年會考第35-36題：投壺規則與記分",
         "paragraphs": [
           "兩千多年前已有「投壺」這項活動，主要流行於先秦各國上流階層。投壺前，主客間要彼此請讓之後才開始，體現以禮數為旨的精神，而非娛樂競技。秦漢以後，投壺始普及於民間，逐漸演變為酒席宴會上的餘興節目。",
           "正式開賽時，每人四枝箭，主人站左，客人站右，在離壺兩箭半的距離開始輪流投射。每投一箭，計分一次，未投入則得0分，由站在壺側面的司射（主持人）計分。四箭投完，司射計算總分，並宣告此局勝負，再由司正（監禮人）宣布罰酒。待三局兩勝，司正宣布贏家，並由司射宣布比賽結束。",
@@ -17176,13 +17176,13 @@
     "order": {},
     "requests": {},
     "counts": {
-      "activeDialogue": 282,
+      "activeDialogue": 270,
       "dialogueSlots": 376,
       "pos": 236,
       "exam": 5
     }
   },
-  "revision": "public-ed22606a6bdbae4b0bbe5dc8d3092c410bd91a6d19432be76fbe50cff92540fb",
+  "revision": "public-826a66664ac267099b78eeda3c525f2233ff3a8514a821cd21010da725714c7c",
   "publishEnabled": false,
   "busy": null
 }
