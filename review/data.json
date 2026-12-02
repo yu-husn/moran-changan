@@ -314,7 +314,7 @@
       "kind": "line",
       "at": 25,
       "speaker": "懷瑾",
-      "text": "你怎麼會不知道現在是什麼好日子？今天是大唐元和五年三月三日上巳節，最適合春遊。我是顧懷瑾，這裡是我家門前。",
+      "text": "你怎麼會不知道今天這個好日子！今天是大唐元和五年三月三日上巳節，最適合春遊。我是顧懷瑾，這裡是我家門前。",
       "scene": "arrival",
       "title": "長安・顧府門前的相遇",
       "conditions": [],
@@ -17448,7 +17448,7 @@
       "exam": 5
     }
   },
-  "revision": "public-ade1cb7e700f7969a2e8dd7b0468693f6d0cf8675fdc1fc268177574a415fe84",
+  "revision": "public-16f0e9d85a572dd0519a078865408e64faa6293fad43ea973f7986c82fbdcfa0",
   "publishEnabled": false,
   "busy": null
 }
