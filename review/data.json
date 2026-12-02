@@ -340,7 +340,7 @@
       "kind": "line",
       "at": 27,
       "speaker": "官兵",
-      "text": "顧大人，得罪了！有人參奏您所撰的文章內容，字裡行間影射聖上，有大不敬之語。卑職奉旨前來，請大人隨我們回御史台一趟吧！\n\n註：御史台，唐代負責監察、彈劾百官的官署",
+      "text": "顧大人，得罪了！有人參奏您所撰的文章內容，字裡行間影射聖上，有大不敬之語。卑職奉御史臺之命前來，請大人隨我們回御史台一趟吧！\n\n註：御史台，唐代負責監察、彈劾百官的官署",
       "scene": "arrest-guards",
       "title": "顧府門前・官兵前來抓捕",
       "conditions": [],
@@ -1533,6 +1533,19 @@
       "at": 96,
       "speaker": "懷瑾",
       "text": "我先示範給你看。肩膀放鬆，箭拿穩，專注凝神，目視壺口。等一下換你試試，別急。",
+      "scene": "touhu-embrace-lesson",
+      "title": "投壺比賽前・示範投箭",
+      "conditions": [],
+      "canDelete": true,
+      "deleted": false
+    },
+    {
+      "key": "96.followup.0",
+      "id": "X108A",
+      "kind": "followup",
+      "at": 96,
+      "speaker": "清霜",
+      "text": "我懂了，換我試試！",
       "scene": "touhu-embrace-lesson",
       "title": "投壺比賽前・示範投箭",
       "conditions": [],
@@ -5422,7 +5435,7 @@
       "deleted": false
     }
   ],
-  "spoken": 376,
+  "spoken": 377,
   "choices": 6,
   "review": {
     "version": 1,
@@ -6419,7 +6432,8 @@
         "scene": "touhu-embrace-lesson",
         "title": "投壺比賽前・示範投箭",
         "entries": [
-          "96"
+          "96",
+          "96.followup.0"
         ],
         "when": null
       },
@@ -17428,13 +17442,13 @@
     "order": {},
     "requests": {},
     "counts": {
-      "activeDialogue": 265,
-      "dialogueSlots": 376,
+      "activeDialogue": 266,
+      "dialogueSlots": 377,
       "pos": 251,
       "exam": 5
     }
   },
-  "revision": "public-5488ccdee5272d3ddbff9c312a85d05dec3ef53eb07d8813ae79d1efbddb35ff",
+  "revision": "public-1dc7a9e7406e54c30334bfb8dd63f95b7b4318da3d9b1821ee163fd9d28d8faa",
   "publishEnabled": false,
   "busy": null
 }

@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796194411874",
+  "versionTag": "dialogue-editor-1796195907720",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "8c8ffade2e5714421f46b47e37cf84db6c62c142d5a87d5aca96c720fb536fe8",
+  "gameSha256": "1156a8f85bf78a79749602158f732a7dfce3a794f03e555dd7a955c82e086377",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
   "pngImages": 92,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 574364,
-      "sha256": "8c8ffade2e5714421f46b47e37cf84db6c62c142d5a87d5aca96c720fb536fe8"
+      "bytes": 574499,
+      "sha256": "1156a8f85bf78a79749602158f732a7dfce3a794f03e555dd7a955c82e086377"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -459,8 +459,8 @@
     },
     {
       "path": "review/index.html",
-      "bytes": 293505,
-      "sha256": "31b5350f858dd261e43bf47877d3bed2351569c190f4646eb153bbf93d54eca3"
+      "bytes": 293773,
+      "sha256": "51dad6a1fbcf5eae580f286c0eeb24d3c521246bf9068000758b9fa909bc48d0"
     },
     {
       "path": "review/review.js",
@@ -479,18 +479,18 @@
     },
     {
       "path": "review/data.json",
-      "bytes": 451886,
-      "sha256": "fe1c0d6ca55f52e1a830da16d5dcb917bab02d2bd1b41028774d5dccd12da147"
+      "bytes": 452263,
+      "sha256": "bc4d1ec48b304760df8871535eea1f39a7fba851dc61bbafbf6bdc55ca21abba"
     },
     {
       "path": "review/dialogues.txt",
-      "bytes": 38268,
-      "sha256": "70cd7db7cd4326966a702c55a29657668b12822104210a6b8e79d0bd26afabb9"
+      "bytes": 38323,
+      "sha256": "6ada9cb5a98c3657739cf14fe1a33962ba522519f1e921f78510db311afecf89"
     },
     {
       "path": "review/questions.json",
       "bytes": 154745,
-      "sha256": "c3c57cbb0581f053600320d993aca8ce22e3c579a0f5339e1e248efae7aff186"
+      "sha256": "555c5e0e84a680124b964530fc418d50542653b40960173396b45dc6967542bc"
     },
     {
       "path": "review/questions.txt",
@@ -500,7 +500,7 @@
     {
       "path": "review/README.md",
       "bytes": 1000,
-      "sha256": "5b7ba98c856388eb1e259674961181405ae85f75191ec79634b1a4ec86bc7466"
+      "sha256": "fa5f35a43a4461e27902155a5fb28965041c7724ba8981f463369f7b0302f1e1"
     },
     {
       "path": "artwork-drafts/scene-study-window-whisper-approved-v6.png",
@@ -1190,8 +1190,8 @@
   ],
   "answerFreeGuidanceEntries": 245,
   "speakingCharacters": 11,
-  "checkedDialogueInstances": 265,
-  "storyDialogueInstances": 265,
+  "checkedDialogueInstances": 266,
+  "storyDialogueInstances": 266,
   "quotedClueInstances": 0,
   "skippedDialogueSlots": 81,
   "followupOnlySlots": 3,
@@ -1210,9 +1210,9 @@
   "updatedDate": "2026-12-02",
   "reviewEntry": "review/index.html",
   "reviewData": "review/data.json",
-  "reviewRevision": "public-5488ccdee5272d3ddbff9c312a85d05dec3ef53eb07d8813ae79d1efbddb35ff",
-  "reviewDataSha256": "fe1c0d6ca55f52e1a830da16d5dcb917bab02d2bd1b41028774d5dccd12da147",
-  "activeReviewDialogue": 265,
+  "reviewRevision": "public-1dc7a9e7406e54c30334bfb8dd63f95b7b4318da3d9b1821ee163fd9d28d8faa",
+  "reviewDataSha256": "bc4d1ec48b304760df8871535eea1f39a7fba851dc61bbafbf6bdc55ca21abba",
+  "activeReviewDialogue": 266,
   "availableReviewPosQuestions": 251,
   "webpImages": 84
 }
