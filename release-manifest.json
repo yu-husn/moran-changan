@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796174148049",
+  "versionTag": "dialogue-editor-1796180456856",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "af81641121a8bbb9361fd700f5636c6b7598430f5563dc3d35f08779f2948c26",
+  "gameSha256": "a9cd50d1519e3f2ce70277c5cb9b6609b2db77bcea0ecbb9b2c78e853c3532a2",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
   "pngImages": 92,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 522371,
-      "sha256": "af81641121a8bbb9361fd700f5636c6b7598430f5563dc3d35f08779f2948c26"
+      "bytes": 523537,
+      "sha256": "a9cd50d1519e3f2ce70277c5cb9b6609b2db77bcea0ecbb9b2c78e853c3532a2"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -751,6 +751,396 @@
       "path": "artwork-drafts/changan-couple-interactions-manifest-v5.json",
       "bytes": 3688,
       "sha256": "a357f07ac5c7988012c30a7c17eff9739ce42d2fdefb7a8c316f0b15f5c7d081"
+    },
+    {
+      "path": "artwork-drafts/scene-touhu-garden-empty-v3-screen-v1.webp",
+      "bytes": 352586,
+      "sha256": "698025fd6963943718f207af444aa7de0b3b08db9d4429d6f760a0ae48e7d84a"
+    },
+    {
+      "path": "minigames/assets/changan-romance-opening-poster-v5-screen-v1.webp",
+      "bytes": 248994,
+      "sha256": "881f26eb64d7f4c3c1db0b40cc7cadb66b7ce63c51a85aadd849e02bdaa27380"
+    },
+    {
+      "path": "artwork-drafts/item-tongxin-jade-pendant-v1-screen-v1.webp",
+      "bytes": 529114,
+      "sha256": "c2306f689e22a3f9b89c16fb78d215f20cc7bc61ddee9a063eca4c689ee1fb61"
+    },
+    {
+      "path": "artwork-drafts/scene-modern-museum-cuihu-xingshu-v1-screen-v1.webp",
+      "bytes": 328236,
+      "sha256": "2cd4e2f3868694f526b8d7ac3816b652d68eb3ef4eaa0d477a67936d9133e5da"
+    },
+    {
+      "path": "minigames/assets/museum-students-two-girls-one-boy-v1-screen-v1.webp",
+      "bytes": 491222,
+      "sha256": "2cb724b6696d369033247681cd7c0281c4e41ce40adb0fe3cbe717807e966ec5"
+    },
+    {
+      "path": "artwork-drafts/shen-qingshuang-gu-huaijin-peach-petal-catch-v1-screen-v1.webp",
+      "bytes": 429862,
+      "sha256": "45e895f79641a6784ea14eb79222ab2a0da1147d64dfc7d468823566f716d415"
+    },
+    {
+      "path": "artwork-drafts/scene-gu-mansion-gate-soft-v1-screen-v1.webp",
+      "bytes": 318558,
+      "sha256": "0e7ac7ce9e95d3e9dacf95dda13bc9cef3ed677926b1abf82312c4aaad5923cb"
+    },
+    {
+      "path": "artwork-drafts/scene-wei-mansion-wall-night-soft-v1-screen-v1.webp",
+      "bytes": 268466,
+      "sha256": "bbe7cf3a5aacddf7b6a437f309009e3ff623acd0ed9ce1f3f551e5ec235026d9"
+    },
+    {
+      "path": "artwork-drafts/scene-wei-chengsi-steward-study-conspiracy-v1-screen-v1.webp",
+      "bytes": 215540,
+      "sha256": "8378780366f9ef99273c7b133848568b2b00aa78149790e2dcfb54698cb3429e"
+    },
+    {
+      "path": "artwork-drafts/scene-wei-study-owner-side-v2-screen-v1.webp",
+      "bytes": 162530,
+      "sha256": "a99604921664e8e77d8a6d424389494f6b78157557e0cfa201789744f09e9bdd"
+    },
+    {
+      "path": "artwork-drafts/scene-gu-huaijin-recognizes-original-scroll-v2-screen-v1.webp",
+      "bytes": 420808,
+      "sha256": "658b082cf898773aacbe28f28758262c07973fe818447fa774e2c7242f704e2a"
+    },
+    {
+      "path": "artwork-drafts/scene-censorate-case-review-no-wei-v2-screen-v1.webp",
+      "bytes": 318874,
+      "sha256": "171a3df2d0198e7298c07285f3462c236eab9aedb56a10fee2e2ab6e34f225c2"
+    },
+    {
+      "path": "artwork-drafts/scene-touhu-garden-four-arrows-v4-screen-v1.webp",
+      "bytes": 304230,
+      "sha256": "c8d6f90897da08cc5e3535eddf08b3329d2b11d8c562723e414d3408f7fd4a6f"
+    },
+    {
+      "path": "artwork-drafts/scene-gu-study-shows-cuihu-poem-ch3-v1-screen-v1.webp",
+      "bytes": 561522,
+      "sha256": "c2a0931090e8a7cc860aa04dcbc136a9f8f744abc3d2cd9a7509fddeeda26a66"
+    },
+    {
+      "path": "artwork-drafts/scene-river-six-guests-ch3-v1-screen-v1.webp",
+      "bytes": 429314,
+      "sha256": "de0f85c6e28fbbed16eeec7aa0a586f6eaaabeadcb3428900c3f25e6978d62cc"
+    },
+    {
+      "path": "artwork-drafts/scene-lantern-festival-terrace-soft-v1-screen-v1.webp",
+      "bytes": 214490,
+      "sha256": "7e92b904b5c8d81fb3c93a60d83633a662541b85817eebee97f9be92f2931280"
+    },
+    {
+      "path": "artwork-drafts/scene-lantern-tongxin-jade-gift-ch4-v1-screen-v1.webp",
+      "bytes": 317698,
+      "sha256": "76033e4edbd9ebeacf80de9d707f87ecb14527542c630b0889b84c4f51c8ffba"
+    },
+    {
+      "path": "artwork-drafts/scene-sitiantai-armillary-soft-v1-screen-v1.webp",
+      "bytes": 288046,
+      "sha256": "79f280bc8f764a55af89d36a44ba39f1289ffb93b002b5f96d1289ec28240647"
+    },
+    {
+      "path": "artwork-drafts/scene-sitiantai-museum-portal-soft-v1-screen-v1.webp",
+      "bytes": 495204,
+      "sha256": "ad33945967f295d5f13025821e6f07f033277029f9372dd5c8e0c0a24fb1ff56"
+    },
+    {
+      "path": "artwork-drafts/scene-ending-tang-calligraphy-together-soft-v1-screen-v1.webp",
+      "bytes": 387930,
+      "sha256": "ff36c79c5b6c9e69cdbe0441bd3d83ee74e8b125e138b07e82e128ce293f74cf"
+    },
+    {
+      "path": "artwork-drafts/scene-ending-modern-museum-together-soft-v1-screen-v1.webp",
+      "bytes": 430720,
+      "sha256": "bfdcd92fce4dd6fa75ecf05bd6d691ae30232567cd192938d05b3e75463c82e4"
+    },
+    {
+      "path": "artwork-drafts/scene-government-hearing-hall-soft-v1-screen-v1.webp",
+      "bytes": 196102,
+      "sha256": "d5c608baa2b36e71bb8cd2138265240a84cdbaf1c9cb611a4986e333eb2d8683"
+    },
+    {
+      "path": "minigames/assets/censorate-official-no-tablet-v2-screen-v1.webp",
+      "bytes": 419346,
+      "sha256": "c2c7b1258f265391a5aba28b952307b3a00755e5af6d1593d0cda6c74507b3e8"
+    },
+    {
+      "path": "artwork-drafts/scene-wei-wall-shoulder-boost-v1-screen-v1.webp",
+      "bytes": 353260,
+      "sha256": "0933983f01d806cdf68811904bd15308f906cd264051ba6f5ea5cdf420963262"
+    },
+    {
+      "path": "artwork-drafts/scene-wei-wall-huaijin-vault-v1-screen-v1.webp",
+      "bytes": 313594,
+      "sha256": "199b25c917ca05df79f4839ce1fa859cafa2703b39d4ba3607e26ac3d70f2172"
+    },
+    {
+      "path": "artwork-drafts/scene-study-window-whisper-approved-v6-screen-v1.webp",
+      "bytes": 348060,
+      "sha256": "39772e7fff25882e0ac48fda683fb16a3f536b96d117a3783489134d802bb2d7"
+    },
+    {
+      "path": "artwork-drafts/scene-study-window-after-departure-v1-screen-v1.webp",
+      "bytes": 347412,
+      "sha256": "4404d166ed3a3e1557c22a487130746ae2c9bc3ed2df2e91aa2df0dca98b9fbe"
+    },
+    {
+      "path": "artwork-drafts/scene-friends-invitation-v1-screen-v1.webp",
+      "bytes": 499770,
+      "sha256": "e0e1bf04e6ab72bf1ec4f4dba1c2de215edbc5c53090e519b7f6a9b80663a087"
+    },
+    {
+      "path": "artwork-drafts/scene-gu-study-conversation-ch2-v1-screen-v1.webp",
+      "bytes": 307284,
+      "sha256": "cbed7411bcfeff2952202723928b7e03c799d1fd89c7bdfe734e6982a02f4b1d"
+    },
+    {
+      "path": "artwork-drafts/scene-study-brush-fingertips-ch2-v2-screen-v1.webp",
+      "bytes": 331848,
+      "sha256": "0375d3040ff6a464e5883a4ed57a84967234fdd69c2186a90fac93553582700a"
+    },
+    {
+      "path": "artwork-drafts/scene-river-handkerchief-ch3-v1-screen-v1.webp",
+      "bytes": 399694,
+      "sha256": "4604a2724ca9b86ce05739ddb68f955b4de0fb5f9fdabcd54e72b0eb09fb8c66"
+    },
+    {
+      "path": "artwork-drafts/scene-carriage-drowsy-ch4-v1-screen-v1.webp",
+      "bytes": 382252,
+      "sha256": "b7f09ae108d76d3d6e4c6cecaac6093097cde0cfc4636e151ed53383ab11ec8a"
+    },
+    {
+      "path": "artwork-drafts/scene-carriage-shoulder-sleep-ch4-v1-screen-v1.webp",
+      "bytes": 370252,
+      "sha256": "70564fadf60f069a5486adc96f32cc8ae0e657911bb0edefaf8a05db802277fd"
+    },
+    {
+      "path": "artwork-drafts/scene-observatory-good-news-hands-ch5-v1-screen-v1.webp",
+      "bytes": 333098,
+      "sha256": "05360da2cf8d98beed03bfabc1f46f97a018e20722178b03ad61023823baf6f8"
+    },
+    {
+      "path": "artwork-drafts/scene-gu-huaijin-arrest-guards-v1-screen-v1.webp",
+      "bytes": 481386,
+      "sha256": "4f8ec2a9a659aacc55266df64f532234f7cae9d584eb187f0bc5482ce4169e58"
+    },
+    {
+      "path": "artwork-drafts/scene-wei-desk-owner-side-open-v2-screen-v1.webp",
+      "bytes": 150222,
+      "sha256": "012c36003798c4703a1c474bf30118490f4255914167bf6c5328f01691fbcc93"
+    },
+    {
+      "path": "artwork-drafts/scene-modern-museum-falling-peach-petals-xingshu-v1-screen-v1.webp",
+      "bytes": 401576,
+      "sha256": "41971626b7412bc3bacf5114e8719ce54be5b0f93873afd07dce5fcd624093e1"
+    },
+    {
+      "path": "artwork-drafts/scene-shen-qingshuang-sky-fall-distant-v1-screen-v1.webp",
+      "bytes": 288340,
+      "sha256": "e56bcdc046f8c57f7559c8687569243486fcc702e37d8c5253d0252333c8aaf9"
+    },
+    {
+      "path": "artwork-drafts/tongxin-symmetric-20x20-approved-v1-screen-v1.webp",
+      "bytes": 85394,
+      "sha256": "f21325fe41bf44d6674f793d5a924ae54781f7267031ca1a3ba36f288d624040"
+    },
+    {
+      "path": "artwork-drafts/scene-summer-teaching-children-v2-screen-v1.webp",
+      "bytes": 350348,
+      "sha256": "633911f366bc49958b6130c17fe40d8c43a90c50fade357d9f23dda8c4ca062e"
+    },
+    {
+      "path": "artwork-drafts/scene-autumn-accounting-together-v1-screen-v1.webp",
+      "bytes": 310492,
+      "sha256": "0a906f604eb64d694d898a2e077887fd69710475e81d3bae5c0bc0042e18c3af"
+    },
+    {
+      "path": "artwork-drafts/scene-winter-observatory-letter-v1-screen-v1.webp",
+      "bytes": 337542,
+      "sha256": "da41abbaa740e93139112abf8e3c59bace41d9250d3255d38dfafe66674cb3e0"
+    },
+    {
+      "path": "artwork-drafts/scene-ending-tang-lantern-pendant-v1-screen-v1.webp",
+      "bytes": 370462,
+      "sha256": "d1af5c9470ef7e3a3d4b769dd252d93276be64f6fff05827c181acb39e175c92"
+    },
+    {
+      "path": "artwork-drafts/scene-ending-modern-poem-pendant-xingshu-v1-screen-v1.webp",
+      "bytes": 340302,
+      "sha256": "b37335abf9180f80317ca9d2dacce8d55fe37a1ecfc72b2e7d79c86b68917bfd"
+    },
+    {
+      "path": "artwork-drafts/scene-touhu-arabic-numerals-soil-v1-screen-v1.webp",
+      "bytes": 635326,
+      "sha256": "d2adb743602688d4c72080c10ba172783bd366ff947269859853f18276b2009c"
+    },
+    {
+      "path": "artwork-drafts/scene-shen-requests-manuscript-v1-screen-v1.webp",
+      "bytes": 518720,
+      "sha256": "59994b09bf6ead7cd704a779f5c541df85c73776c95e5cafa8e8fa97a93102b9"
+    },
+    {
+      "path": "artwork-drafts/scene-shen-inspects-forged-manuscript-v1-screen-v1.webp",
+      "bytes": 469614,
+      "sha256": "1246abfd1b9c50e041f037a9ba97fbfdc37baa1398acacc377bb2b167e7cf7cb"
+    },
+    {
+      "path": "artwork-drafts/scene-study-arabic-numerals-teaching-v2-screen-v1.webp",
+      "bytes": 452998,
+      "sha256": "f342b092f17c7d6b19aeb7a6e539a69bf978d317299e7dabbd797784cfe49c72"
+    },
+    {
+      "path": "artwork-drafts/scene-touhu-side-by-side-lesson-v3-screen-v1.webp",
+      "bytes": 383458,
+      "sha256": "7f2cba12fc41ac8909d7a4850680df500012885d479f6f8c1e937a1c78e5d30a"
+    },
+    {
+      "path": "artwork-drafts/scene-touhu-first-hit-four-arrows-v2-screen-v1.webp",
+      "bytes": 364890,
+      "sha256": "dd0186fafd0b0ac82e76919c5b331b8b99a986f5279ae490966d09b9bb716699"
+    },
+    {
+      "path": "minigames/assets/cap115-calligraphy-question-screen-v1.webp",
+      "bytes": 94088,
+      "sha256": "0f6064ab13e906fc6e14f094bff68f8be7175cf37e5c64d3b1cec2e10abff472"
+    },
+    {
+      "path": "minigames/assets/cap115-touhu-score-table-screen-v1.webp",
+      "bytes": 8766,
+      "sha256": "7dd9c918b904972766dfa18ceaf27a1a44ab23990b018aa51a37e8b400f7fbbc"
+    },
+    {
+      "path": "minigames/assets/cap112-seal-options-screen-v1.webp",
+      "bytes": 15254,
+      "sha256": "79ed68474f94dbda39a7e4409b6cf318835a65ccb997fa6a674471fa8006bd2b"
+    },
+    {
+      "path": "minigames/assets/cap112-seal-a-screen-v1.webp",
+      "bytes": 3846,
+      "sha256": "aa0881a93109021cc2ae9ac51d10afcf92a58519c7aef9494de56bcdfe5104d0"
+    },
+    {
+      "path": "minigames/assets/cap112-seal-b-screen-v1.webp",
+      "bytes": 3166,
+      "sha256": "339fb1f0c92dc83e57cd3b34cc2f66e67caf9efcc2546a4f86ee1dfb955c3011"
+    },
+    {
+      "path": "minigames/assets/cap112-seal-c-screen-v1.webp",
+      "bytes": 3546,
+      "sha256": "16a434b1f4d5d66e74c5953f5b7b837ed9494622996a0cb783d02db74ad6d472"
+    },
+    {
+      "path": "minigames/assets/cap112-seal-d-screen-v1.webp",
+      "bytes": 2832,
+      "sha256": "c564d3e99af01e69cae5485dc33992228398db4a878684415766db0ca3c8758a"
+    },
+    {
+      "path": "minigames/assets/gu-fullbody-cutout-complete-v1-screen-v1.webp",
+      "bytes": 853528,
+      "sha256": "ab9c99d6a35a3a5ab63f6010f54f9f72633debd534ab6360e87c1573c1a8a199"
+    },
+    {
+      "path": "minigames/assets/shen-qingshuang-fullbody-proportions-v2-screen-v1.webp",
+      "bytes": 780670,
+      "sha256": "c00734cdd626a6dd37e7e9b0bb18c4a3fc6678595b3e189d42ec24009f8106d6"
+    },
+    {
+      "path": "minigames/assets/gu-ch2-jade-silver-v1-screen-v1.webp",
+      "bytes": 662690,
+      "sha256": "7413ac22335bd6d784f28504ffdfe65a1b770cc864b772273a8890228b84cfed"
+    },
+    {
+      "path": "minigames/assets/shen-ch2-apricot-ivory-v1-screen-v1.webp",
+      "bytes": 694078,
+      "sha256": "9c89523a1cac0056ae40cda6f412623ed1fbefed925d3dfd8d97bf4f7e9c9362"
+    },
+    {
+      "path": "minigames/assets/gu-ch3-moonwhite-aqua-v1-screen-v1.webp",
+      "bytes": 637248,
+      "sha256": "5a585fb223ec9286b1ceb3819653117de78823c9106d32791a81dcc812f658af"
+    },
+    {
+      "path": "minigames/assets/shen-ch3-lakeblue-silver-v1-screen-v1.webp",
+      "bytes": 738414,
+      "sha256": "150f29ff405922811dfc3d54ed9c917f0e1b45d8b747b91f869f3f7aa7725522"
+    },
+    {
+      "path": "minigames/assets/gu-ch4-black-winered-gold-v1-screen-v1.webp",
+      "bytes": 769670,
+      "sha256": "5f0c4a12ec2ac3b896e0a37a4bdc6f08c5fc00f404b76589ae73428497bbee2c"
+    },
+    {
+      "path": "minigames/assets/shen-ch4-rougered-gold-v1-screen-v1.webp",
+      "bytes": 827776,
+      "sha256": "64c01db89a70fbc2df99c79d7e4164f966df4c251b6d71d95322989631f71f8e"
+    },
+    {
+      "path": "minigames/assets/gu-ch5-indigo-violet-silver-v1-screen-v1.webp",
+      "bytes": 731576,
+      "sha256": "31cf380086a41c253917d5e67c5457a95002848de50bc8d877f0103ec2c9b5ea"
+    },
+    {
+      "path": "minigames/assets/shen-ch5-lavender-moonwhite-v1-screen-v1.webp",
+      "bytes": 699182,
+      "sha256": "1df7853edad5228c60254a41f8ec1d0a0972f0a5f9e1205bc33b90bd57ef9d1c"
+    },
+    {
+      "path": "artwork-drafts/scene-brush-fingertips-ch2-v1-screen-v1.webp",
+      "bytes": 325252,
+      "sha256": "4ddd50017fc0c5e81315a49f06bbf151662b67aaf28c9be04a608bf6ab7fbd8e"
+    },
+    {
+      "path": "minigames/assets/river-seated-guests-ch3-v1-screen-v1.webp",
+      "bytes": 1807162,
+      "sha256": "de8db0635c891484554e3810852c5d2b0f97e07acc3ba155681e1a74007a4274"
+    },
+    {
+      "path": "minigames/assets/guard-captain-fullbody-v1-screen-v1.webp",
+      "bytes": 707034,
+      "sha256": "6e326cad834a56fdcccab3007f3a694ae7d7dd624cc492f0e7785e66d581aaca"
+    },
+    {
+      "path": "artwork-drafts/wei-chengsi-fullbody-v1-screen-v1.webp",
+      "bytes": 566418,
+      "sha256": "70d23363cb2a4379dba78a3a6236af60182c0348ddf6570900dcfb2fe0f9733e"
+    },
+    {
+      "path": "minigames/assets/chang-yiran-fullbody-v1-screen-v1.webp",
+      "bytes": 668846,
+      "sha256": "0b466eed65ace3a7202870fc72d28d9401cf1ea5d1ca626d4be79d51ac889c15"
+    },
+    {
+      "path": "minigames/assets/four-mouth-bronze-all-upward-v3-screen-v1.webp",
+      "bytes": 1026376,
+      "sha256": "bb5e564de5039bdc1e99d3a3e9ebca5eea4fae55ead00c3a8990715589912b10"
+    },
+    {
+      "path": "minigames/assets/touhu-wood-quiver-empty-v2-screen-v1.webp",
+      "bytes": 304008,
+      "sha256": "729aa20d8e3f569f924feaa9b2f0a014869b57c5bb5f3dd9ec7bf5430e86fc8f"
+    },
+    {
+      "path": "minigames/assets/river-seated-guests-v1-screen-v1.webp",
+      "bytes": 1854830,
+      "sha256": "1beb39178775045712600c8e9e926c8e79efe9fcf662ad9e4e15aec41ded1605"
+    },
+    {
+      "path": "minigames/assets/armillary-four-dragon-base-v2-screen-v1.webp",
+      "bytes": 1352994,
+      "sha256": "c0731dab24304978a557a054a53431e6de602105c91a0d3a7f0f9fb06497ef4b"
+    },
+    {
+      "path": "minigames/assets/changan-title-xingshu-art-v1-screen-v1.webp",
+      "bytes": 511656,
+      "sha256": "2172a150b67b43d5bef3a159322735d875360a9d51861cb3bb22e94dcdc49ff5"
+    },
+    {
+      "path": "artwork-drafts/changan-couple-interactions-gallery-v3.html",
+      "bytes": 17643,
+      "sha256": "84b482feaeca2459378b7203ce20c4291bdbfda1a583b5ed393c9d54cf383c57"
     }
   ],
   "answerFreeGuidanceEntries": 245,
@@ -778,5 +1168,6 @@
   "reviewRevision": "public-1184bf1639ee5dcb390d1f617d9e97323a5a99e681bda0c71327325c440d97f1",
   "reviewDataSha256": "d57b25c4b14dedd821f58e0147d6882385b2ee9ee556400918b38da0c2f76b09",
   "activeReviewDialogue": 266,
-  "availableReviewPosQuestions": 234
+  "availableReviewPosQuestions": 234,
+  "webpImages": 77
 }
