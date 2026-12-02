@@ -184,7 +184,7 @@
       "kind": "line",
       "at": 15,
       "speaker": "清霜",
-      "text": "是我的錯覺嗎？「顧懷瑾」三個字怎麼突然晃動起來？",
+      "text": "有嗎？一行小字在哪裡？等等，是我的錯覺嗎？「顧懷瑾」三個字怎麼突然晃動起來？",
       "scene": "museum-guide",
       "title": "歷代書法展・唐代展區",
       "conditions": [],
@@ -236,7 +236,7 @@
       "kind": "line",
       "at": 19,
       "speaker": "懷瑾",
-      "text": "姑娘，你是誰？怎麼突然從天而降？幸好我接住你了！",
+      "text": "姑娘，你是誰？怎麼突然從天上掉下來？幸好我接住你了！",
       "scene": "arrival",
       "title": "長安・顧府門前的相遇",
       "conditions": [],
@@ -17448,7 +17448,7 @@
       "exam": 5
     }
   },
-  "revision": "public-1dc7a9e7406e54c30334bfb8dd63f95b7b4318da3d9b1821ee163fd9d28d8faa",
+  "revision": "public-3da9184a821c732da01c736981bf6c76c02d2bb2fd98dc94b19c4001b668f4e7",
   "publishEnabled": false,
   "busy": null
 }
