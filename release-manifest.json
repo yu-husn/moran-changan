@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796189145448",
+  "versionTag": "dialogue-editor-1796194411874",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "dcc3f0886e57e6aaa6d8b1ba0248f7903d8643aa97ae5cb19dab76da641af3c1",
+  "gameSha256": "8c8ffade2e5714421f46b47e37cf84db6c62c142d5a87d5aca96c720fb536fe8",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
   "pngImages": 92,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 574319,
-      "sha256": "dcc3f0886e57e6aaa6d8b1ba0248f7903d8643aa97ae5cb19dab76da641af3c1"
+      "bytes": 574364,
+      "sha256": "8c8ffade2e5714421f46b47e37cf84db6c62c142d5a87d5aca96c720fb536fe8"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -1176,6 +1176,16 @@
       "path": "artwork-drafts/changan-couple-interactions-gallery-v4.html",
       "bytes": 17699,
       "sha256": "398e59bf4c0f09ff8712dc4ae38430ff7ee126c1f384a952a1ce8f2a472e0cec"
+    },
+    {
+      "path": "artwork-drafts/scene-autumn-accounting-vertical-ledger-season-v5-screen-v1.webp",
+      "bytes": 422718,
+      "sha256": "b5a72d6874c269460ec2865cad9c15bd7e661940d3d95efa84aada45c51ecc23"
+    },
+    {
+      "path": "artwork-drafts/changan-couple-interactions-gallery-v5.html",
+      "bytes": 17735,
+      "sha256": "2232e55de56ccb000f900deee37cb2d1ab53487ab1b75236846d5a82511e4a94"
     }
   ],
   "answerFreeGuidanceEntries": 245,
@@ -1204,5 +1214,5 @@
   "reviewDataSha256": "fe1c0d6ca55f52e1a830da16d5dcb917bab02d2bd1b41028774d5dccd12da147",
   "activeReviewDialogue": 265,
   "availableReviewPosQuestions": 251,
-  "webpImages": 83
+  "webpImages": 84
 }
