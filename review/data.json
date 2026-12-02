@@ -2414,6 +2414,133 @@
       "deleted": false
     },
     {
+      "key": "147",
+      "id": "D195",
+      "kind": "line",
+      "at": 147,
+      "speaker": "懷瑾",
+      "text": "聽妳說起未來，好像又更認識妳了。",
+      "scene": "evening-confession",
+      "title": "當天傍晚・顧府書房",
+      "conditions": [],
+      "canDelete": true,
+      "deleted": false
+    },
+    {
+      "key": "148",
+      "id": "D196",
+      "kind": "line",
+      "at": 148,
+      "speaker": "清霜",
+      "text": "你聽完這些，真的不覺得我在亂說？",
+      "scene": "evening-confession",
+      "title": "當天傍晚・顧府書房",
+      "conditions": [],
+      "canDelete": true,
+      "deleted": true
+    },
+    {
+      "key": "149",
+      "id": "D197",
+      "kind": "line",
+      "at": 149,
+      "speaker": "懷瑾",
+      "text": "妳願意把心事告訴我，我會認真聽。",
+      "scene": "evening-confession",
+      "title": "當天傍晚・顧府書房",
+      "conditions": [],
+      "canDelete": true,
+      "deleted": true
+    },
+    {
+      "key": "150.choice.prompt",
+      "id": "C3P",
+      "kind": "prompt",
+      "at": 150,
+      "speaker": "選擇提示",
+      "text": "清霜怎麼回答？",
+      "canDelete": false,
+      "deleted": false
+    },
+    {
+      "key": "150.choice.options.0.label",
+      "id": "C3A",
+      "kind": "option",
+      "at": 150,
+      "speaker": "清霜的選項A",
+      "text": "你相信我，讓我覺得有人可以依靠。",
+      "canDelete": false,
+      "option": 0,
+      "deleted": false
+    },
+    {
+      "key": "150.choice.options.0.response.0",
+      "id": "D198",
+      "kind": "response",
+      "at": 150,
+      "speaker": "懷瑾",
+      "text": "妳在這裡也有人陪。",
+      "scene": "evening-confession",
+      "title": "當天傍晚・顧府書房",
+      "conditions": [],
+      "canDelete": true,
+      "option": 0,
+      "deleted": false
+    },
+    {
+      "key": "150.choice.options.0.response.1",
+      "id": "D199",
+      "kind": "response",
+      "at": 150,
+      "speaker": "清霜",
+      "text": "好。你的事，也可以告訴我。",
+      "scene": "evening-confession",
+      "title": "當天傍晚・顧府書房",
+      "conditions": [],
+      "canDelete": true,
+      "option": 0,
+      "deleted": false
+    },
+    {
+      "key": "150.choice.options.1.label",
+      "id": "C3B",
+      "kind": "option",
+      "at": 150,
+      "speaker": "清霜的選項B",
+      "text": "謝謝你。換你說個小時候的故事吧？",
+      "canDelete": false,
+      "option": 1,
+      "deleted": false
+    },
+    {
+      "key": "150.choice.options.1.response.0",
+      "id": "D200",
+      "kind": "response",
+      "at": 150,
+      "speaker": "懷瑾",
+      "text": "第一次練字，字沒寫好，兩手先沾滿了墨。",
+      "scene": "evening-confession",
+      "title": "當天傍晚・顧府書房",
+      "conditions": [],
+      "canDelete": true,
+      "option": 1,
+      "deleted": false
+    },
+    {
+      "key": "150.choice.options.1.response.1",
+      "id": "D201",
+      "kind": "response",
+      "at": 150,
+      "speaker": "清霜",
+      "text": "原來翰林學士也有這種時候。",
+      "scene": "evening-confession",
+      "title": "當天傍晚・顧府書房",
+      "conditions": [],
+      "canDelete": true,
+      "option": 1,
+      "deleted": false
+    },
+    {
       "key": "265",
       "id": "X209",
       "kind": "line",
@@ -2919,133 +3046,6 @@
       "conditions": [],
       "canDelete": true,
       "deleted": true
-    },
-    {
-      "key": "147",
-      "id": "D195",
-      "kind": "line",
-      "at": 147,
-      "speaker": "懷瑾",
-      "text": "聽妳說起未來，好像又更認識妳了。",
-      "scene": "river-quiz",
-      "title": "曲水流觴・辨詞接杯",
-      "conditions": [],
-      "canDelete": true,
-      "deleted": false
-    },
-    {
-      "key": "148",
-      "id": "D196",
-      "kind": "line",
-      "at": 148,
-      "speaker": "清霜",
-      "text": "你聽完這些，真的不覺得我在亂說？",
-      "scene": "river-quiz",
-      "title": "曲水流觴・辨詞接杯",
-      "conditions": [],
-      "canDelete": true,
-      "deleted": true
-    },
-    {
-      "key": "149",
-      "id": "D197",
-      "kind": "line",
-      "at": 149,
-      "speaker": "懷瑾",
-      "text": "妳願意把心事告訴我，我會認真聽。",
-      "scene": "river-quiz",
-      "title": "曲水流觴・辨詞接杯",
-      "conditions": [],
-      "canDelete": true,
-      "deleted": true
-    },
-    {
-      "key": "150.choice.prompt",
-      "id": "C3P",
-      "kind": "prompt",
-      "at": 150,
-      "speaker": "選擇提示",
-      "text": "清霜怎麼回答？",
-      "canDelete": false,
-      "deleted": false
-    },
-    {
-      "key": "150.choice.options.0.label",
-      "id": "C3A",
-      "kind": "option",
-      "at": 150,
-      "speaker": "清霜的選項A",
-      "text": "你相信我，讓我覺得有人可以依靠。",
-      "canDelete": false,
-      "option": 0,
-      "deleted": false
-    },
-    {
-      "key": "150.choice.options.0.response.0",
-      "id": "D198",
-      "kind": "response",
-      "at": 150,
-      "speaker": "懷瑾",
-      "text": "妳在這裡也有人陪。",
-      "scene": "river-quiz",
-      "title": "曲水流觴・辨詞接杯",
-      "conditions": [],
-      "canDelete": true,
-      "option": 0,
-      "deleted": false
-    },
-    {
-      "key": "150.choice.options.0.response.1",
-      "id": "D199",
-      "kind": "response",
-      "at": 150,
-      "speaker": "清霜",
-      "text": "好。你的事，也可以告訴我。",
-      "scene": "river-quiz",
-      "title": "曲水流觴・辨詞接杯",
-      "conditions": [],
-      "canDelete": true,
-      "option": 0,
-      "deleted": false
-    },
-    {
-      "key": "150.choice.options.1.label",
-      "id": "C3B",
-      "kind": "option",
-      "at": 150,
-      "speaker": "清霜的選項B",
-      "text": "謝謝你。換你說個小時候的故事吧？",
-      "canDelete": false,
-      "option": 1,
-      "deleted": false
-    },
-    {
-      "key": "150.choice.options.1.response.0",
-      "id": "D200",
-      "kind": "response",
-      "at": 150,
-      "speaker": "懷瑾",
-      "text": "第一次練字，字沒寫好，兩手先沾滿了墨。",
-      "scene": "river-quiz",
-      "title": "曲水流觴・辨詞接杯",
-      "conditions": [],
-      "canDelete": true,
-      "option": 1,
-      "deleted": false
-    },
-    {
-      "key": "150.choice.options.1.response.1",
-      "id": "D201",
-      "kind": "response",
-      "at": 150,
-      "speaker": "清霜",
-      "text": "原來翰林學士也有這種時候。",
-      "scene": "river-quiz",
-      "title": "曲水流觴・辨詞接杯",
-      "conditions": [],
-      "canDelete": true,
-      "option": 1,
-      "deleted": false
     },
     {
       "key": "266",
@@ -4348,7 +4348,7 @@
       "kind": "line",
       "at": 296,
       "speaker": "清霜",
-      "text": "原來詩帖連著兩個時空，圓環能把出口對準！光門還浮出了幾行字。",
+      "text": "原來詩帖連著兩個時空，圓環能把出口對準！",
       "scene": "portal-open",
       "title": "三環對準・通往現代的光門",
       "conditions": [],
@@ -4481,19 +4481,6 @@
       "deleted": false
     },
     {
-      "key": "297",
-      "id": "P02",
-      "kind": "line",
-      "at": 297,
-      "speaker": "懷瑾",
-      "text": "上面寫著「牽手同行，詩帖留在原處」；還說門關上後，不知何時才能再開。",
-      "scene": "portal-choice",
-      "title": "選擇要生活的世界",
-      "conditions": [],
-      "canDelete": true,
-      "deleted": false
-    },
-    {
       "key": "214",
       "id": "D287",
       "kind": "line",
@@ -4525,7 +4512,7 @@
       "kind": "line",
       "at": 216,
       "speaker": "懷瑾",
-      "text": "詩帖我會託人收好。回去後能否再回來，我們都不知道，妳先想清楚。",
+      "text": "詩帖我會託給程千里收好。回去後能否再回來，我們都不知道，妳先想清楚。",
       "scene": "portal-choice",
       "title": "選擇要生活的世界",
       "conditions": [],
@@ -4713,7 +4700,7 @@
       "kind": "response",
       "at": 220,
       "speaker": "懷瑾",
-      "text": "我留了家書，也安排好公事。把詩帖託給臺下的程千里，我就陪妳走。",
+      "text": "我留了家書，也安排好公事。把詩帖託給程千里，我就陪妳走。",
       "scene": "portal-choice",
       "title": "選擇要生活的世界",
       "conditions": [],
@@ -5435,7 +5422,7 @@
       "deleted": false
     }
   ],
-  "spoken": 377,
+  "spoken": 376,
   "choices": 6,
   "review": {
     "version": 1,
@@ -6768,6 +6755,56 @@
         ]
       },
       {
+        "at": 147,
+        "type": "line",
+        "chapter": 1,
+        "scene": "evening-confession",
+        "title": "當天傍晚・顧府書房",
+        "entries": [
+          "147"
+        ],
+        "when": null
+      },
+      {
+        "at": 148,
+        "type": "skip",
+        "chapter": 1,
+        "scene": "evening-confession",
+        "title": "當天傍晚・顧府書房",
+        "entries": [
+          "148"
+        ],
+        "when": null
+      },
+      {
+        "at": 149,
+        "type": "skip",
+        "chapter": 1,
+        "scene": "evening-confession",
+        "title": "當天傍晚・顧府書房",
+        "entries": [
+          "149"
+        ],
+        "when": null
+      },
+      {
+        "at": 150,
+        "type": "choice",
+        "chapter": 1,
+        "scene": "evening-confession",
+        "title": "當天傍晚・顧府書房",
+        "entries": [
+          "150.choice.prompt",
+          "150.choice.options.0.label",
+          "150.choice.options.0.response.0",
+          "150.choice.options.0.response.1",
+          "150.choice.options.1.label",
+          "150.choice.options.1.response.0",
+          "150.choice.options.1.response.1"
+        ],
+        "when": null
+      },
+      {
         "at": 265,
         "type": "line",
         "chapter": 1,
@@ -7062,56 +7099,6 @@
           "146.followup.5",
           "146.followup.6",
           "146.followup.7"
-        ],
-        "when": null
-      },
-      {
-        "at": 147,
-        "type": "line",
-        "chapter": 2,
-        "scene": "river-quiz",
-        "title": "曲水流觴・辨詞接杯",
-        "entries": [
-          "147"
-        ],
-        "when": null
-      },
-      {
-        "at": 148,
-        "type": "skip",
-        "chapter": 2,
-        "scene": "river-quiz",
-        "title": "曲水流觴・辨詞接杯",
-        "entries": [
-          "148"
-        ],
-        "when": null
-      },
-      {
-        "at": 149,
-        "type": "skip",
-        "chapter": 2,
-        "scene": "river-quiz",
-        "title": "曲水流觴・辨詞接杯",
-        "entries": [
-          "149"
-        ],
-        "when": null
-      },
-      {
-        "at": 150,
-        "type": "choice",
-        "chapter": 2,
-        "scene": "river-quiz",
-        "title": "曲水流觴・辨詞接杯",
-        "entries": [
-          "150.choice.prompt",
-          "150.choice.options.0.label",
-          "150.choice.options.0.response.0",
-          "150.choice.options.0.response.1",
-          "150.choice.options.1.label",
-          "150.choice.options.1.response.0",
-          "150.choice.options.1.response.1"
         ],
         "when": null
       },
@@ -8004,16 +7991,6 @@
           "213"
         ],
         "when": null
-      },
-      {
-        "at": 297,
-        "type": "line",
-        "chapter": 4,
-        "scene": "portal-choice",
-        "title": "選擇要生活的世界",
-        "entries": [
-          "297"
-        ]
       },
       {
         "at": 214,
@@ -10802,8 +10779,8 @@
           "動詞"
         ],
         "kind": "pos",
-        "initiallyDeleted": false,
-        "deleted": false
+        "initiallyDeleted": true,
+        "deleted": true
       },
       {
         "id": "ALL-200",
@@ -13299,6 +13276,410 @@
         "deleted": false
       },
       {
+        "id": "G-042",
+        "text": "「他」看他的日出",
+        "answers": [
+          "代詞"
+        ],
+        "explanation": "「他」代稱某個人，屬人稱代詞。",
+        "sources": [
+          "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜習作P20 一、詞性辨識｜G-042（教師確認保留）"
+        ],
+        "category": "single",
+        "partOfSpeechTypes": [
+          "代詞"
+        ],
+        "sourceQuestionId": "G-042",
+        "originalText": "「他」看他的日出",
+        "adaptation": "沿用原題",
+        "kind": "pos",
+        "initiallyDeleted": false,
+        "deleted": false
+      },
+      {
+        "id": "SUP-G001-P",
+        "text": "將手上的薄荷軟糖送「我」一個。（褚士瑩〈另一個春天〉）",
+        "answers": [
+          "代詞"
+        ],
+        "explanation": "「我」代稱說話者，是人稱代詞。",
+        "sources": [
+          "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P55～P56 應用練習一｜G-001（依已上傳教材原句調整標示）"
+        ],
+        "category": "single",
+        "partOfSpeechTypes": [
+          "代詞"
+        ],
+        "sourceQuestionId": "G-001",
+        "originalText": "將手上的薄荷軟糖「送」「我」一個。（褚士瑩〈另一個春天〉）",
+        "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+        "kind": "pos",
+        "initiallyDeleted": false,
+        "deleted": false
+      },
+      {
+        "id": "SUP-G006-P",
+        "text": "「她」教導一個年輕人學會什麼叫做勇敢。（褚士瑩〈另一個春天〉）",
+        "answers": [
+          "代詞"
+        ],
+        "explanation": "「她」代稱女性，是人稱代詞。",
+        "sources": [
+          "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P55～P56 應用練習一｜G-006（依已上傳教材原句調整標示）"
+        ],
+        "category": "single",
+        "partOfSpeechTypes": [
+          "代詞"
+        ],
+        "sourceQuestionId": "G-006",
+        "originalText": "她教導一個年輕人學會「什麼」叫做勇敢。（褚士瑩〈另一個春天〉）",
+        "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+        "kind": "pos",
+        "initiallyDeleted": false,
+        "deleted": false
+      },
+      {
+        "id": "G-035",
+        "text": "「一匹」布",
+        "answers": [
+          "數量詞"
+        ],
+        "explanation": "「一」表示數目，「匹」是計算布料的單位；完整的「一匹」合稱數量詞。",
+        "sources": [
+          "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜習作P20 一、詞性辨識｜G-035（教師確認保留）"
+        ],
+        "category": "single",
+        "partOfSpeechTypes": [
+          "數量詞"
+        ],
+        "sourceQuestionId": "G-035",
+        "originalText": "「一匹」布",
+        "adaptation": "沿用原題",
+        "kind": "pos",
+        "initiallyDeleted": false,
+        "deleted": false
+      },
+      {
+        "id": "SUP-G101-Q",
+        "text": "「一本」書。",
+        "answers": [
+          "數量詞"
+        ],
+        "explanation": "「一」是數詞，「本」是計算書的量詞，完整的「一本」合稱數量詞。",
+        "sources": [
+          "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜G-101（依已上傳教材原句調整標示）"
+        ],
+        "category": "single",
+        "partOfSpeechTypes": [
+          "數量詞"
+        ],
+        "sourceQuestionId": "G-101",
+        "originalText": "「一」「本」書。",
+        "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+        "kind": "pos",
+        "initiallyDeleted": false,
+        "deleted": false
+      },
+      {
+        "id": "SUP-G048-Q",
+        "text": "撒了滿天的珍珠和「一枚」又大又亮的銀幣。",
+        "answers": [
+          "數量詞"
+        ],
+        "explanation": "「一」表示數目，「枚」是計算銀幣的單位；「一枚」合稱數量詞。",
+        "sources": [
+          "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P54～P55｜G-048（依已上傳教材原句調整標示）"
+        ],
+        "category": "single",
+        "partOfSpeechTypes": [
+          "數量詞"
+        ],
+        "sourceQuestionId": "G-048",
+        "originalText": "撒了滿天的珍珠和一「枚」又大又亮的銀幣。",
+        "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+        "kind": "pos",
+        "initiallyDeleted": false,
+        "deleted": false
+      },
+      {
+        "id": "SUP-G144-Q",
+        "text": "「一場」大西北雨。",
+        "answers": [
+          "數量詞"
+        ],
+        "explanation": "「一」表示數目，「場」是計算雨的單位；「一場」合稱數量詞。",
+        "sources": [
+          "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P51｜G-144（依已上傳教材原句調整標示）"
+        ],
+        "category": "single",
+        "partOfSpeechTypes": [
+          "數量詞"
+        ],
+        "sourceQuestionId": "G-144",
+        "originalText": "一「場」大西北雨、一「粒」粒又香又脆的炒胡豆。",
+        "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+        "kind": "pos",
+        "initiallyDeleted": false,
+        "deleted": false
+      },
+      {
+        "id": "SUP-G142-Q",
+        "text": "「三斤」肉。",
+        "answers": [
+          "數量詞"
+        ],
+        "explanation": "「三」表示數目，「斤」是重量單位；「三斤」合稱數量詞。",
+        "sources": [
+          "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P51｜G-142（依已上傳教材原句調整標示）"
+        ],
+        "category": "single",
+        "partOfSpeechTypes": [
+          "數量詞"
+        ],
+        "sourceQuestionId": "G-142",
+        "originalText": "「三」斤肉。",
+        "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+        "kind": "pos",
+        "initiallyDeleted": false,
+        "deleted": false
+      },
+      {
+        "id": "SUP-G028-M",
+        "text": "「咦」！怎麼會是「他」呢？",
+        "answers": [
+          "嘆詞",
+          "代詞"
+        ],
+        "explanation": "「咦」獨立表示驚訝，是嘆詞；「他」代稱某個人，是代詞。",
+        "sources": [
+          "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜習作P21 三、詞性判讀｜G-028（依已上傳教材原句調整標示）"
+        ],
+        "category": "mixed",
+        "partOfSpeechTypes": [
+          "嘆詞",
+          "代詞"
+        ],
+        "sourceQuestionId": "G-028",
+        "originalText": "「咦」！怎麼會是他呢？",
+        "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+        "kind": "pos",
+        "initiallyDeleted": false,
+        "deleted": false
+      },
+      {
+        "id": "SUP-G132-M",
+        "text": "「哇」！水好「冷」！",
+        "answers": [
+          "嘆詞",
+          "形容詞"
+        ],
+        "explanation": "「哇」獨立表示感嘆，是嘆詞；「冷」描述水的狀態，是形容詞。",
+        "sources": [
+          "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜G-132（依已上傳教材原句調整標示）"
+        ],
+        "category": "mixed",
+        "partOfSpeechTypes": [
+          "嘆詞",
+          "形容詞"
+        ],
+        "sourceQuestionId": "G-132",
+        "originalText": "「哇」！水好冷！",
+        "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+        "kind": "pos",
+        "initiallyDeleted": false,
+        "deleted": false
+      },
+      {
+        "id": "SUP-G123-M",
+        "text": "有「什麼」關係「呢」？",
+        "answers": [
+          "代詞",
+          "助詞"
+        ],
+        "explanation": "「什麼」用來詢問所指內容，是疑問代詞；「呢」附在句末表語氣，是助詞。",
+        "sources": [
+          "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜G-123（依已上傳教材原句調整標示）"
+        ],
+        "category": "mixed",
+        "partOfSpeechTypes": [
+          "代詞",
+          "助詞"
+        ],
+        "sourceQuestionId": "G-123",
+        "originalText": "有什麼關係「呢」？",
+        "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+        "kind": "pos",
+        "initiallyDeleted": false,
+        "deleted": false
+      },
+      {
+        "id": "SUP-G124-M",
+        "text": "「你」好「嗎」？",
+        "answers": [
+          "代詞",
+          "助詞"
+        ],
+        "explanation": "「你」代稱對話的對象，是代詞；「嗎」附在句末表示疑問，是助詞。",
+        "sources": [
+          "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜G-124（依已上傳教材原句調整標示）"
+        ],
+        "category": "mixed",
+        "partOfSpeechTypes": [
+          "代詞",
+          "助詞"
+        ],
+        "sourceQuestionId": "G-124",
+        "originalText": "你好「嗎」？",
+        "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+        "kind": "pos",
+        "initiallyDeleted": false,
+        "deleted": false
+      },
+      {
+        "id": "SUP-G014-M",
+        "text": "小時候，我「住」「在」臺糖宿舍裡。（古蒙仁〈吃冰的滋味〉）",
+        "answers": [
+          "動詞",
+          "介詞"
+        ],
+        "explanation": "「住」表示居住的動作，是動詞；「在」引進居住的處所，是介詞。",
+        "sources": [
+          "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P55～P56 應用練習二｜G-014（依已上傳教材原句調整標示）"
+        ],
+        "category": "mixed",
+        "partOfSpeechTypes": [
+          "動詞",
+          "介詞"
+        ],
+        "sourceQuestionId": "G-014",
+        "originalText": "小時候，我住「在」臺糖宿舍裡。（古蒙仁〈吃冰的滋味〉）",
+        "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+        "kind": "pos",
+        "initiallyDeleted": false,
+        "deleted": false
+      },
+      {
+        "id": "SUP-G104-M",
+        "text": "他「坐」「在」椅子上。",
+        "answers": [
+          "動詞",
+          "介詞"
+        ],
+        "explanation": "「坐」表示動作，是動詞；「在」引進動作發生的位置，是介詞。",
+        "sources": [
+          "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜G-104（依已上傳教材原句調整標示）"
+        ],
+        "category": "mixed",
+        "partOfSpeechTypes": [
+          "動詞",
+          "介詞"
+        ],
+        "sourceQuestionId": "G-104",
+        "originalText": "他坐「在」椅子上。",
+        "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+        "kind": "pos",
+        "initiallyDeleted": false,
+        "deleted": false
+      },
+      {
+        "id": "SUP-G011-M",
+        "text": "「管理」時間「和」運用時間。（李偉文〈善用時間的方法〉）",
+        "answers": [
+          "動詞",
+          "連詞"
+        ],
+        "explanation": "「管理」表示安排、處理的動作，是動詞；「和」連接兩個並列成分，是連詞。",
+        "sources": [
+          "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P55～P56 應用練習二｜G-011（依已上傳教材原句調整標示）"
+        ],
+        "category": "mixed",
+        "partOfSpeechTypes": [
+          "動詞",
+          "連詞"
+        ],
+        "sourceQuestionId": "G-011",
+        "originalText": "管理時間「和」運用時間。（李偉文〈善用時間的方法〉）",
+        "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+        "kind": "pos",
+        "initiallyDeleted": false,
+        "deleted": false
+      },
+      {
+        "id": "SUP-G112-M",
+        "text": "「愛情」「和」友情。",
+        "answers": [
+          "名詞",
+          "連詞"
+        ],
+        "explanation": "「愛情」是情感的名稱，是名詞；「和」連接兩個並列名詞，是連詞。",
+        "sources": [
+          "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜G-112（依已上傳教材原句調整標示）"
+        ],
+        "category": "mixed",
+        "partOfSpeechTypes": [
+          "名詞",
+          "連詞"
+        ],
+        "sourceQuestionId": "G-112",
+        "originalText": "愛情「和」友情。",
+        "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+        "kind": "pos",
+        "initiallyDeleted": false,
+        "deleted": false
+      },
+      {
+        "id": "SUP-G035-M",
+        "text": "「一匹」「布」",
+        "answers": [
+          "數量詞",
+          "名詞"
+        ],
+        "explanation": "「一匹」由數詞和量詞組成，是數量詞；「布」是物品名稱，是名詞。",
+        "sources": [
+          "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜習作P20 一、詞性辨識｜G-035（依已上傳教材原句調整標示）"
+        ],
+        "category": "mixed",
+        "partOfSpeechTypes": [
+          "數量詞",
+          "名詞"
+        ],
+        "sourceQuestionId": "G-035",
+        "originalText": "「一匹」布",
+        "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+        "games": [
+          "lantern"
+        ],
+        "kind": "pos",
+        "initiallyDeleted": false,
+        "deleted": false
+      },
+      {
+        "id": "SUP-G101-M",
+        "text": "「一本」「書」。",
+        "answers": [
+          "數量詞",
+          "名詞"
+        ],
+        "explanation": "「一本」由數詞和量詞組成，是數量詞；「書」是物品名稱，是名詞。",
+        "sources": [
+          "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜G-101（依已上傳教材原句調整標示）"
+        ],
+        "category": "mixed",
+        "partOfSpeechTypes": [
+          "數量詞",
+          "名詞"
+        ],
+        "sourceQuestionId": "G-101",
+        "originalText": "「一」「本」書。",
+        "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+        "games": [
+          "lantern"
+        ],
+        "kind": "pos",
+        "initiallyDeleted": false,
+        "deleted": false
+      },
+      {
         "id": "CAP112-08",
         "year": 112,
         "number": 8,
@@ -13511,19 +13892,41 @@
         "game": "river",
         "name": "河邊相知・曲水流觴",
         "count": 6,
-        "targets": 1
+        "targets": 1,
+        "requiredTypes": [
+          "名詞",
+          "動詞",
+          "形容詞",
+          "副詞",
+          "數量詞",
+          "代詞"
+        ]
       },
       {
         "game": "lantern",
         "name": "上元之約・同心燈會",
         "count": 10,
-        "targets": 2
+        "targets": 2,
+        "requiredCoverage": [
+          "嘆詞",
+          "助詞",
+          "介詞",
+          "連詞",
+          "數量詞",
+          "代詞"
+        ]
       },
       {
         "game": "stars",
         "name": "星河歸途・渾天儀",
         "count": 6,
-        "targets": 2
+        "targets": 2,
+        "requiredCoverage": [
+          "嘆詞",
+          "助詞",
+          "介詞",
+          "連詞"
+        ]
       }
     ],
     "slots": [
@@ -13563,7 +13966,6 @@
           "ALL-172",
           "ALL-184",
           "ALL-187",
-          "ALL-197",
           "ALL-265",
           "ALL-273"
         ],
@@ -13611,7 +14013,12 @@
         "game": "luban",
         "index": 4,
         "ids": [
-          "G-002"
+          "G-002",
+          "G-035",
+          "SUP-G101-Q",
+          "SUP-G048-Q",
+          "SUP-G144-Q",
+          "SUP-G142-Q"
         ],
         "pin": null
       },
@@ -13622,7 +14029,10 @@
           "ALL-004",
           "ALL-006",
           "ALL-091",
-          "ALL-092"
+          "ALL-092",
+          "G-042",
+          "SUP-G001-P",
+          "SUP-G006-P"
         ],
         "pin": null
       },
@@ -13671,7 +14081,6 @@
           "ALL-191",
           "ALL-192",
           "ALL-193",
-          "ALL-197",
           "ALL-265",
           "ALL-268",
           "ALL-272",
@@ -13725,7 +14134,6 @@
           "ALL-191",
           "ALL-192",
           "ALL-193",
-          "ALL-197",
           "ALL-265",
           "ALL-268",
           "ALL-272",
@@ -13779,7 +14187,6 @@
           "ALL-191",
           "ALL-192",
           "ALL-193",
-          "ALL-197",
           "ALL-265",
           "ALL-268",
           "ALL-272",
@@ -13833,7 +14240,6 @@
           "ALL-191",
           "ALL-192",
           "ALL-193",
-          "ALL-197",
           "ALL-265",
           "ALL-268",
           "ALL-272",
@@ -13887,7 +14293,6 @@
           "ALL-191",
           "ALL-192",
           "ALL-193",
-          "ALL-197",
           "ALL-265",
           "ALL-268",
           "ALL-272",
@@ -13941,7 +14346,6 @@
           "ALL-191",
           "ALL-192",
           "ALL-193",
-          "ALL-197",
           "ALL-265",
           "ALL-268",
           "ALL-272",
@@ -13995,7 +14399,6 @@
           "ALL-191",
           "ALL-192",
           "ALL-193",
-          "ALL-197",
           "ALL-265",
           "ALL-268",
           "ALL-272",
@@ -14049,7 +14452,6 @@
           "ALL-191",
           "ALL-192",
           "ALL-193",
-          "ALL-197",
           "ALL-265",
           "ALL-268",
           "ALL-272",
@@ -14103,7 +14505,6 @@
           "ALL-191",
           "ALL-192",
           "ALL-193",
-          "ALL-197",
           "ALL-265",
           "ALL-268",
           "ALL-272",
@@ -14157,7 +14558,6 @@
           "ALL-191",
           "ALL-192",
           "ALL-193",
-          "ALL-197",
           "ALL-265",
           "ALL-268",
           "ALL-272",
@@ -14211,7 +14611,6 @@
           "ALL-191",
           "ALL-192",
           "ALL-193",
-          "ALL-197",
           "ALL-265",
           "ALL-268",
           "ALL-272",
@@ -14265,7 +14664,6 @@
           "ALL-191",
           "ALL-192",
           "ALL-193",
-          "ALL-197",
           "ALL-265",
           "ALL-268",
           "ALL-272",
@@ -14284,17 +14682,11 @@
           "ALL-008",
           "ALL-009",
           "ALL-036",
-          "ALL-045",
           "ALL-047",
           "ALL-048",
           "ALL-050",
-          "ALL-051",
-          "ALL-062",
-          "ALL-090",
           "ALL-091",
           "ALL-092",
-          "ALL-102-1",
-          "ALL-105",
           "ALL-107",
           "ALL-108",
           "ALL-113",
@@ -14303,7 +14695,6 @@
           "ALL-121",
           "ALL-131",
           "ALL-132",
-          "ALL-142",
           "ALL-147",
           "ALL-148",
           "ALL-149",
@@ -14330,13 +14721,20 @@
           "ALL-191",
           "ALL-192",
           "ALL-193",
-          "ALL-197",
-          "ALL-206",
           "ALL-265",
           "ALL-268",
           "ALL-272",
           "ALL-273",
-          "ALL-284"
+          "ALL-284",
+          "G-002",
+          "G-042",
+          "SUP-G001-P",
+          "SUP-G006-P",
+          "G-035",
+          "SUP-G101-Q",
+          "SUP-G048-Q",
+          "SUP-G144-Q",
+          "SUP-G142-Q"
         ],
         "pin": null
       },
@@ -14350,17 +14748,11 @@
           "ALL-008",
           "ALL-009",
           "ALL-036",
-          "ALL-045",
           "ALL-047",
           "ALL-048",
           "ALL-050",
-          "ALL-051",
-          "ALL-062",
-          "ALL-090",
           "ALL-091",
           "ALL-092",
-          "ALL-102-1",
-          "ALL-105",
           "ALL-107",
           "ALL-108",
           "ALL-113",
@@ -14369,7 +14761,6 @@
           "ALL-121",
           "ALL-131",
           "ALL-132",
-          "ALL-142",
           "ALL-147",
           "ALL-148",
           "ALL-149",
@@ -14396,13 +14787,20 @@
           "ALL-191",
           "ALL-192",
           "ALL-193",
-          "ALL-197",
-          "ALL-206",
           "ALL-265",
           "ALL-268",
           "ALL-272",
           "ALL-273",
-          "ALL-284"
+          "ALL-284",
+          "G-002",
+          "G-042",
+          "SUP-G001-P",
+          "SUP-G006-P",
+          "G-035",
+          "SUP-G101-Q",
+          "SUP-G048-Q",
+          "SUP-G144-Q",
+          "SUP-G142-Q"
         ],
         "pin": null
       },
@@ -14416,17 +14814,11 @@
           "ALL-008",
           "ALL-009",
           "ALL-036",
-          "ALL-045",
           "ALL-047",
           "ALL-048",
           "ALL-050",
-          "ALL-051",
-          "ALL-062",
-          "ALL-090",
           "ALL-091",
           "ALL-092",
-          "ALL-102-1",
-          "ALL-105",
           "ALL-107",
           "ALL-108",
           "ALL-113",
@@ -14435,7 +14827,6 @@
           "ALL-121",
           "ALL-131",
           "ALL-132",
-          "ALL-142",
           "ALL-147",
           "ALL-148",
           "ALL-149",
@@ -14462,13 +14853,20 @@
           "ALL-191",
           "ALL-192",
           "ALL-193",
-          "ALL-197",
-          "ALL-206",
           "ALL-265",
           "ALL-268",
           "ALL-272",
           "ALL-273",
-          "ALL-284"
+          "ALL-284",
+          "G-002",
+          "G-042",
+          "SUP-G001-P",
+          "SUP-G006-P",
+          "G-035",
+          "SUP-G101-Q",
+          "SUP-G048-Q",
+          "SUP-G144-Q",
+          "SUP-G142-Q"
         ],
         "pin": null
       },
@@ -14482,17 +14880,11 @@
           "ALL-008",
           "ALL-009",
           "ALL-036",
-          "ALL-045",
           "ALL-047",
           "ALL-048",
           "ALL-050",
-          "ALL-051",
-          "ALL-062",
-          "ALL-090",
           "ALL-091",
           "ALL-092",
-          "ALL-102-1",
-          "ALL-105",
           "ALL-107",
           "ALL-108",
           "ALL-113",
@@ -14501,7 +14893,6 @@
           "ALL-121",
           "ALL-131",
           "ALL-132",
-          "ALL-142",
           "ALL-147",
           "ALL-148",
           "ALL-149",
@@ -14528,13 +14919,20 @@
           "ALL-191",
           "ALL-192",
           "ALL-193",
-          "ALL-197",
-          "ALL-206",
           "ALL-265",
           "ALL-268",
           "ALL-272",
           "ALL-273",
-          "ALL-284"
+          "ALL-284",
+          "G-002",
+          "G-042",
+          "SUP-G001-P",
+          "SUP-G006-P",
+          "G-035",
+          "SUP-G101-Q",
+          "SUP-G048-Q",
+          "SUP-G144-Q",
+          "SUP-G142-Q"
         ],
         "pin": null
       },
@@ -14548,17 +14946,11 @@
           "ALL-008",
           "ALL-009",
           "ALL-036",
-          "ALL-045",
           "ALL-047",
           "ALL-048",
           "ALL-050",
-          "ALL-051",
-          "ALL-062",
-          "ALL-090",
           "ALL-091",
           "ALL-092",
-          "ALL-102-1",
-          "ALL-105",
           "ALL-107",
           "ALL-108",
           "ALL-113",
@@ -14567,7 +14959,6 @@
           "ALL-121",
           "ALL-131",
           "ALL-132",
-          "ALL-142",
           "ALL-147",
           "ALL-148",
           "ALL-149",
@@ -14594,13 +14985,20 @@
           "ALL-191",
           "ALL-192",
           "ALL-193",
-          "ALL-197",
-          "ALL-206",
           "ALL-265",
           "ALL-268",
           "ALL-272",
           "ALL-273",
-          "ALL-284"
+          "ALL-284",
+          "G-002",
+          "G-042",
+          "SUP-G001-P",
+          "SUP-G006-P",
+          "G-035",
+          "SUP-G101-Q",
+          "SUP-G048-Q",
+          "SUP-G144-Q",
+          "SUP-G142-Q"
         ],
         "pin": null
       },
@@ -14614,17 +15012,11 @@
           "ALL-008",
           "ALL-009",
           "ALL-036",
-          "ALL-045",
           "ALL-047",
           "ALL-048",
           "ALL-050",
-          "ALL-051",
-          "ALL-062",
-          "ALL-090",
           "ALL-091",
           "ALL-092",
-          "ALL-102-1",
-          "ALL-105",
           "ALL-107",
           "ALL-108",
           "ALL-113",
@@ -14633,7 +15025,6 @@
           "ALL-121",
           "ALL-131",
           "ALL-132",
-          "ALL-142",
           "ALL-147",
           "ALL-148",
           "ALL-149",
@@ -14660,13 +15051,20 @@
           "ALL-191",
           "ALL-192",
           "ALL-193",
-          "ALL-197",
-          "ALL-206",
           "ALL-265",
           "ALL-268",
           "ALL-272",
           "ALL-273",
-          "ALL-284"
+          "ALL-284",
+          "G-002",
+          "G-042",
+          "SUP-G001-P",
+          "SUP-G006-P",
+          "G-035",
+          "SUP-G101-Q",
+          "SUP-G048-Q",
+          "SUP-G144-Q",
+          "SUP-G142-Q"
         ],
         "pin": null
       },
@@ -14804,7 +15202,17 @@
           "B-24",
           "B-25",
           "B-28",
-          "B-30"
+          "B-30",
+          "SUP-G028-M",
+          "SUP-G132-M",
+          "SUP-G123-M",
+          "SUP-G124-M",
+          "SUP-G014-M",
+          "SUP-G104-M",
+          "SUP-G011-M",
+          "SUP-G112-M",
+          "SUP-G035-M",
+          "SUP-G101-M"
         ],
         "pin": null
       },
@@ -14942,7 +15350,17 @@
           "B-24",
           "B-25",
           "B-28",
-          "B-30"
+          "B-30",
+          "SUP-G028-M",
+          "SUP-G132-M",
+          "SUP-G123-M",
+          "SUP-G124-M",
+          "SUP-G014-M",
+          "SUP-G104-M",
+          "SUP-G011-M",
+          "SUP-G112-M",
+          "SUP-G035-M",
+          "SUP-G101-M"
         ],
         "pin": null
       },
@@ -15080,7 +15498,17 @@
           "B-24",
           "B-25",
           "B-28",
-          "B-30"
+          "B-30",
+          "SUP-G028-M",
+          "SUP-G132-M",
+          "SUP-G123-M",
+          "SUP-G124-M",
+          "SUP-G014-M",
+          "SUP-G104-M",
+          "SUP-G011-M",
+          "SUP-G112-M",
+          "SUP-G035-M",
+          "SUP-G101-M"
         ],
         "pin": null
       },
@@ -15218,7 +15646,17 @@
           "B-24",
           "B-25",
           "B-28",
-          "B-30"
+          "B-30",
+          "SUP-G028-M",
+          "SUP-G132-M",
+          "SUP-G123-M",
+          "SUP-G124-M",
+          "SUP-G014-M",
+          "SUP-G104-M",
+          "SUP-G011-M",
+          "SUP-G112-M",
+          "SUP-G035-M",
+          "SUP-G101-M"
         ],
         "pin": null
       },
@@ -15356,7 +15794,17 @@
           "B-24",
           "B-25",
           "B-28",
-          "B-30"
+          "B-30",
+          "SUP-G028-M",
+          "SUP-G132-M",
+          "SUP-G123-M",
+          "SUP-G124-M",
+          "SUP-G014-M",
+          "SUP-G104-M",
+          "SUP-G011-M",
+          "SUP-G112-M",
+          "SUP-G035-M",
+          "SUP-G101-M"
         ],
         "pin": null
       },
@@ -15494,7 +15942,17 @@
           "B-24",
           "B-25",
           "B-28",
-          "B-30"
+          "B-30",
+          "SUP-G028-M",
+          "SUP-G132-M",
+          "SUP-G123-M",
+          "SUP-G124-M",
+          "SUP-G014-M",
+          "SUP-G104-M",
+          "SUP-G011-M",
+          "SUP-G112-M",
+          "SUP-G035-M",
+          "SUP-G101-M"
         ],
         "pin": null
       },
@@ -15632,7 +16090,17 @@
           "B-24",
           "B-25",
           "B-28",
-          "B-30"
+          "B-30",
+          "SUP-G028-M",
+          "SUP-G132-M",
+          "SUP-G123-M",
+          "SUP-G124-M",
+          "SUP-G014-M",
+          "SUP-G104-M",
+          "SUP-G011-M",
+          "SUP-G112-M",
+          "SUP-G035-M",
+          "SUP-G101-M"
         ],
         "pin": null
       },
@@ -15770,7 +16238,17 @@
           "B-24",
           "B-25",
           "B-28",
-          "B-30"
+          "B-30",
+          "SUP-G028-M",
+          "SUP-G132-M",
+          "SUP-G123-M",
+          "SUP-G124-M",
+          "SUP-G014-M",
+          "SUP-G104-M",
+          "SUP-G011-M",
+          "SUP-G112-M",
+          "SUP-G035-M",
+          "SUP-G101-M"
         ],
         "pin": null
       },
@@ -15908,7 +16386,17 @@
           "B-24",
           "B-25",
           "B-28",
-          "B-30"
+          "B-30",
+          "SUP-G028-M",
+          "SUP-G132-M",
+          "SUP-G123-M",
+          "SUP-G124-M",
+          "SUP-G014-M",
+          "SUP-G104-M",
+          "SUP-G011-M",
+          "SUP-G112-M",
+          "SUP-G035-M",
+          "SUP-G101-M"
         ],
         "pin": null
       },
@@ -16046,7 +16534,17 @@
           "B-24",
           "B-25",
           "B-28",
-          "B-30"
+          "B-30",
+          "SUP-G028-M",
+          "SUP-G132-M",
+          "SUP-G123-M",
+          "SUP-G124-M",
+          "SUP-G014-M",
+          "SUP-G104-M",
+          "SUP-G011-M",
+          "SUP-G112-M",
+          "SUP-G035-M",
+          "SUP-G101-M"
         ],
         "pin": null
       },
@@ -16184,7 +16682,15 @@
           "B-24",
           "B-25",
           "B-28",
-          "B-30"
+          "B-30",
+          "SUP-G028-M",
+          "SUP-G132-M",
+          "SUP-G123-M",
+          "SUP-G124-M",
+          "SUP-G014-M",
+          "SUP-G104-M",
+          "SUP-G011-M",
+          "SUP-G112-M"
         ],
         "pin": null
       },
@@ -16322,7 +16828,15 @@
           "B-24",
           "B-25",
           "B-28",
-          "B-30"
+          "B-30",
+          "SUP-G028-M",
+          "SUP-G132-M",
+          "SUP-G123-M",
+          "SUP-G124-M",
+          "SUP-G014-M",
+          "SUP-G104-M",
+          "SUP-G011-M",
+          "SUP-G112-M"
         ],
         "pin": null
       },
@@ -16460,7 +16974,15 @@
           "B-24",
           "B-25",
           "B-28",
-          "B-30"
+          "B-30",
+          "SUP-G028-M",
+          "SUP-G132-M",
+          "SUP-G123-M",
+          "SUP-G124-M",
+          "SUP-G014-M",
+          "SUP-G104-M",
+          "SUP-G011-M",
+          "SUP-G112-M"
         ],
         "pin": null
       },
@@ -16598,7 +17120,15 @@
           "B-24",
           "B-25",
           "B-28",
-          "B-30"
+          "B-30",
+          "SUP-G028-M",
+          "SUP-G132-M",
+          "SUP-G123-M",
+          "SUP-G124-M",
+          "SUP-G014-M",
+          "SUP-G104-M",
+          "SUP-G011-M",
+          "SUP-G112-M"
         ],
         "pin": null
       },
@@ -16736,7 +17266,15 @@
           "B-24",
           "B-25",
           "B-28",
-          "B-30"
+          "B-30",
+          "SUP-G028-M",
+          "SUP-G132-M",
+          "SUP-G123-M",
+          "SUP-G124-M",
+          "SUP-G014-M",
+          "SUP-G104-M",
+          "SUP-G011-M",
+          "SUP-G112-M"
         ],
         "pin": null
       },
@@ -16874,7 +17412,15 @@
           "B-24",
           "B-25",
           "B-28",
-          "B-30"
+          "B-30",
+          "SUP-G028-M",
+          "SUP-G132-M",
+          "SUP-G123-M",
+          "SUP-G124-M",
+          "SUP-G014-M",
+          "SUP-G104-M",
+          "SUP-G011-M",
+          "SUP-G112-M"
         ],
         "pin": null
       }
@@ -16882,13 +17428,13 @@
     "order": {},
     "requests": {},
     "counts": {
-      "activeDialogue": 266,
-      "dialogueSlots": 377,
-      "pos": 234,
+      "activeDialogue": 265,
+      "dialogueSlots": 376,
+      "pos": 251,
       "exam": 5
     }
   },
-  "revision": "public-1184bf1639ee5dcb390d1f617d9e97323a5a99e681bda0c71327325c440d97f1",
+  "revision": "public-5488ccdee5272d3ddbff9c312a85d05dec3ef53eb07d8813ae79d1efbddb35ff",
   "publishEnabled": false,
   "busy": null
 }

@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796185592679",
+  "versionTag": "dialogue-editor-1796189145448",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "d9f22fd9a77d554316995335fe97890b43b3800032560e01a244174576d43ef0",
+  "gameSha256": "dcc3f0886e57e6aaa6d8b1ba0248f7903d8643aa97ae5cb19dab76da641af3c1",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
   "pngImages": 92,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 525381,
-      "sha256": "d9f22fd9a77d554316995335fe97890b43b3800032560e01a244174576d43ef0"
+      "bytes": 574319,
+      "sha256": "dcc3f0886e57e6aaa6d8b1ba0248f7903d8643aa97ae5cb19dab76da641af3c1"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -459,8 +459,8 @@
     },
     {
       "path": "review/index.html",
-      "bytes": 280351,
-      "sha256": "95636dd8648c3ffe03b31f5f26781e2052e97ff3c513d0229df6951adf33340a"
+      "bytes": 293505,
+      "sha256": "31b5350f858dd261e43bf47877d3bed2351569c190f4646eb153bbf93d54eca3"
     },
     {
       "path": "review/review.js",
@@ -479,28 +479,28 @@
     },
     {
       "path": "review/data.json",
-      "bytes": 433166,
-      "sha256": "d57b25c4b14dedd821f58e0147d6882385b2ee9ee556400918b38da0c2f76b09"
+      "bytes": 451886,
+      "sha256": "fe1c0d6ca55f52e1a830da16d5dcb917bab02d2bd1b41028774d5dccd12da147"
     },
     {
       "path": "review/dialogues.txt",
-      "bytes": 38414,
-      "sha256": "f7a0279b7479e71518e9a243f5b4f84e7b4a6dcadbd6577747b055aa914fa56b"
+      "bytes": 38268,
+      "sha256": "70cd7db7cd4326966a702c55a29657668b12822104210a6b8e79d0bd26afabb9"
     },
     {
       "path": "review/questions.json",
-      "bytes": 139863,
-      "sha256": "6e1695278f450ba708718a3f93104159f4b56e708d0f2ce864a67e1357d356ad"
+      "bytes": 154745,
+      "sha256": "c3c57cbb0581f053600320d993aca8ce22e3c579a0f5339e1e248efae7aff186"
     },
     {
       "path": "review/questions.txt",
-      "bytes": 45738,
-      "sha256": "f886f534628da0aef821ab94fe77a8677dc3fed41755e75742737650a37bd947"
+      "bytes": 48911,
+      "sha256": "985a9734e24bbd4064d3bd427db819b2351305489b27e4d3dd1ee507e6a65464"
     },
     {
       "path": "review/README.md",
       "bytes": 1000,
-      "sha256": "e324941659e0ae4193238ddadbbe40b78c76ac80b8f3c15efd4d1c8fb568261e"
+      "sha256": "5b7ba98c856388eb1e259674961181405ae85f75191ec79634b1a4ec86bc7466"
     },
     {
       "path": "artwork-drafts/scene-study-window-whisper-approved-v6.png",
@@ -1141,16 +1141,51 @@
       "path": "artwork-drafts/changan-couple-interactions-gallery-v3.html",
       "bytes": 17643,
       "sha256": "84b482feaeca2459378b7203ce20c4291bdbfda1a583b5ed393c9d54cf383c57"
+    },
+    {
+      "path": "artwork-drafts/scene-sitiantai-armillary-four-dragons-v2-screen-v1.webp",
+      "bytes": 297526,
+      "sha256": "654477db6f2512d4c59ea26c61a61673774b448cfb4ea0ae7750935ff88691cc"
+    },
+    {
+      "path": "artwork-drafts/scene-sitiantai-museum-portal-four-dragons-v2-screen-v1.webp",
+      "bytes": 466064,
+      "sha256": "5543640d2458783da811f31a884deaf2c2127a7f4476a396fdbeb57c59e69006"
+    },
+    {
+      "path": "artwork-drafts/scene-river-handkerchief-shy-ch3-v2-screen-v1.webp",
+      "bytes": 354086,
+      "sha256": "a26cd8eacc4cee2e4fbe92008e33b701adf4413f12daf43b8552cdc12597e22f"
+    },
+    {
+      "path": "artwork-drafts/scene-summer-teaching-kaishu-season-v6-screen-v1.webp",
+      "bytes": 499388,
+      "sha256": "b8e2d2edffe587d6f2fe7b27a9393c10b4b9aa9093092e11a531487880df65d8"
+    },
+    {
+      "path": "artwork-drafts/scene-autumn-accounting-ledger-season-v4-screen-v1.webp",
+      "bytes": 409802,
+      "sha256": "f8902a387665c51a8e71892e0c7ebde2e43adbf1cf1c062b3ee58a59448b79d1"
+    },
+    {
+      "path": "artwork-drafts/scene-winter-observatory-season-v2-screen-v1.webp",
+      "bytes": 335556,
+      "sha256": "8833d79a4b93546f657ab24b79d431a778a204683938e1bc8cf853f517854b5b"
+    },
+    {
+      "path": "artwork-drafts/changan-couple-interactions-gallery-v4.html",
+      "bytes": 17699,
+      "sha256": "398e59bf4c0f09ff8712dc4ae38430ff7ee126c1f384a952a1ce8f2a472e0cec"
     }
   ],
   "answerFreeGuidanceEntries": 245,
   "speakingCharacters": 11,
-  "checkedDialogueInstances": 266,
-  "storyDialogueInstances": 266,
+  "checkedDialogueInstances": 265,
+  "storyDialogueInstances": 265,
   "quotedClueInstances": 0,
-  "skippedDialogueSlots": 80,
+  "skippedDialogueSlots": 81,
   "followupOnlySlots": 3,
-  "removedDialogueSlots": 84,
+  "removedDialogueSlots": 85,
   "removedReplySlots": 55,
   "visualAssets": {
     "touhuBackground": "artwork-drafts/scene-touhu-garden-empty-v3.png",
@@ -1161,13 +1196,13 @@
   "excludedQuestionIds": [
     "ALL-145"
   ],
-  "storyFlowVersion": 2,
+  "storyFlowVersion": 3,
   "updatedDate": "2026-12-02",
   "reviewEntry": "review/index.html",
   "reviewData": "review/data.json",
-  "reviewRevision": "public-1184bf1639ee5dcb390d1f617d9e97323a5a99e681bda0c71327325c440d97f1",
-  "reviewDataSha256": "d57b25c4b14dedd821f58e0147d6882385b2ee9ee556400918b38da0c2f76b09",
-  "activeReviewDialogue": 266,
-  "availableReviewPosQuestions": 234,
-  "webpImages": 77
+  "reviewRevision": "public-5488ccdee5272d3ddbff9c312a85d05dec3ef53eb07d8813ae79d1efbddb35ff",
+  "reviewDataSha256": "fe1c0d6ca55f52e1a830da16d5dcb917bab02d2bd1b41028774d5dccd12da147",
+  "activeReviewDialogue": 265,
+  "availableReviewPosQuestions": 251,
+  "webpImages": 83
 }

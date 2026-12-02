@@ -1,6 +1,6 @@
 {
   "title": "墨染長安：一筆相思",
-  "sourceRevision": "public-1184bf1639ee5dcb390d1f617d9e97323a5a99e681bda0c71327325c440d97f1",
+  "sourceRevision": "public-5488ccdee5272d3ddbff9c312a85d05dec3ef53eb07d8813ae79d1efbddb35ff",
   "chapters": [
     {
       "game": "luban",
@@ -26,19 +26,41 @@
       "game": "river",
       "name": "河邊相知・曲水流觴",
       "count": 6,
-      "targets": 1
+      "targets": 1,
+      "requiredTypes": [
+        "名詞",
+        "動詞",
+        "形容詞",
+        "副詞",
+        "數量詞",
+        "代詞"
+      ]
     },
     {
       "game": "lantern",
       "name": "上元之約・同心燈會",
       "count": 10,
-      "targets": 2
+      "targets": 2,
+      "requiredCoverage": [
+        "嘆詞",
+        "助詞",
+        "介詞",
+        "連詞",
+        "數量詞",
+        "代詞"
+      ]
     },
     {
       "game": "stars",
       "name": "星河歸途・渾天儀",
       "count": 6,
-      "targets": 2
+      "targets": 2,
+      "requiredCoverage": [
+        "嘆詞",
+        "助詞",
+        "介詞",
+        "連詞"
+      ]
     }
   ],
   "readings": {
@@ -2301,8 +2323,8 @@
         "動詞"
       ],
       "kind": "pos",
-      "initiallyDeleted": false,
-      "deleted": false
+      "initiallyDeleted": true,
+      "deleted": true
     },
     {
       "id": "ALL-200",
@@ -4792,6 +4814,410 @@
       "category": "single",
       "partOfSpeechTypes": [
         "數量詞"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "G-042",
+      "text": "「他」看他的日出",
+      "answers": [
+        "代詞"
+      ],
+      "explanation": "「他」代稱某個人，屬人稱代詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜習作P20 一、詞性辨識｜G-042（教師確認保留）"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "代詞"
+      ],
+      "sourceQuestionId": "G-042",
+      "originalText": "「他」看他的日出",
+      "adaptation": "沿用原題",
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "SUP-G001-P",
+      "text": "將手上的薄荷軟糖送「我」一個。（褚士瑩〈另一個春天〉）",
+      "answers": [
+        "代詞"
+      ],
+      "explanation": "「我」代稱說話者，是人稱代詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P55～P56 應用練習一｜G-001（依已上傳教材原句調整標示）"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "代詞"
+      ],
+      "sourceQuestionId": "G-001",
+      "originalText": "將手上的薄荷軟糖「送」「我」一個。（褚士瑩〈另一個春天〉）",
+      "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "SUP-G006-P",
+      "text": "「她」教導一個年輕人學會什麼叫做勇敢。（褚士瑩〈另一個春天〉）",
+      "answers": [
+        "代詞"
+      ],
+      "explanation": "「她」代稱女性，是人稱代詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P55～P56 應用練習一｜G-006（依已上傳教材原句調整標示）"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "代詞"
+      ],
+      "sourceQuestionId": "G-006",
+      "originalText": "她教導一個年輕人學會「什麼」叫做勇敢。（褚士瑩〈另一個春天〉）",
+      "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "G-035",
+      "text": "「一匹」布",
+      "answers": [
+        "數量詞"
+      ],
+      "explanation": "「一」表示數目，「匹」是計算布料的單位；完整的「一匹」合稱數量詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜習作P20 一、詞性辨識｜G-035（教師確認保留）"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "數量詞"
+      ],
+      "sourceQuestionId": "G-035",
+      "originalText": "「一匹」布",
+      "adaptation": "沿用原題",
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "SUP-G101-Q",
+      "text": "「一本」書。",
+      "answers": [
+        "數量詞"
+      ],
+      "explanation": "「一」是數詞，「本」是計算書的量詞，完整的「一本」合稱數量詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜G-101（依已上傳教材原句調整標示）"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "數量詞"
+      ],
+      "sourceQuestionId": "G-101",
+      "originalText": "「一」「本」書。",
+      "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "SUP-G048-Q",
+      "text": "撒了滿天的珍珠和「一枚」又大又亮的銀幣。",
+      "answers": [
+        "數量詞"
+      ],
+      "explanation": "「一」表示數目，「枚」是計算銀幣的單位；「一枚」合稱數量詞。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P54～P55｜G-048（依已上傳教材原句調整標示）"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "數量詞"
+      ],
+      "sourceQuestionId": "G-048",
+      "originalText": "撒了滿天的珍珠和一「枚」又大又亮的銀幣。",
+      "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "SUP-G144-Q",
+      "text": "「一場」大西北雨。",
+      "answers": [
+        "數量詞"
+      ],
+      "explanation": "「一」表示數目，「場」是計算雨的單位；「一場」合稱數量詞。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P51｜G-144（依已上傳教材原句調整標示）"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "數量詞"
+      ],
+      "sourceQuestionId": "G-144",
+      "originalText": "一「場」大西北雨、一「粒」粒又香又脆的炒胡豆。",
+      "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "SUP-G142-Q",
+      "text": "「三斤」肉。",
+      "answers": [
+        "數量詞"
+      ],
+      "explanation": "「三」表示數目，「斤」是重量單位；「三斤」合稱數量詞。",
+      "sources": [
+        "04-國中國文2上備課-語文常識一-語法(上)詞類(直式對頁)(115f296500).doc｜P51｜G-142（依已上傳教材原句調整標示）"
+      ],
+      "category": "single",
+      "partOfSpeechTypes": [
+        "數量詞"
+      ],
+      "sourceQuestionId": "G-142",
+      "originalText": "「三」斤肉。",
+      "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "SUP-G028-M",
+      "text": "「咦」！怎麼會是「他」呢？",
+      "answers": [
+        "嘆詞",
+        "代詞"
+      ],
+      "explanation": "「咦」獨立表示驚訝，是嘆詞；「他」代稱某個人，是代詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜習作P21 三、詞性判讀｜G-028（依已上傳教材原句調整標示）"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "嘆詞",
+        "代詞"
+      ],
+      "sourceQuestionId": "G-028",
+      "originalText": "「咦」！怎麼會是他呢？",
+      "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "SUP-G132-M",
+      "text": "「哇」！水好「冷」！",
+      "answers": [
+        "嘆詞",
+        "形容詞"
+      ],
+      "explanation": "「哇」獨立表示感嘆，是嘆詞；「冷」描述水的狀態，是形容詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜G-132（依已上傳教材原句調整標示）"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "嘆詞",
+        "形容詞"
+      ],
+      "sourceQuestionId": "G-132",
+      "originalText": "「哇」！水好冷！",
+      "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "SUP-G123-M",
+      "text": "有「什麼」關係「呢」？",
+      "answers": [
+        "代詞",
+        "助詞"
+      ],
+      "explanation": "「什麼」用來詢問所指內容，是疑問代詞；「呢」附在句末表語氣，是助詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜G-123（依已上傳教材原句調整標示）"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "代詞",
+        "助詞"
+      ],
+      "sourceQuestionId": "G-123",
+      "originalText": "有什麼關係「呢」？",
+      "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "SUP-G124-M",
+      "text": "「你」好「嗎」？",
+      "answers": [
+        "代詞",
+        "助詞"
+      ],
+      "explanation": "「你」代稱對話的對象，是代詞；「嗎」附在句末表示疑問，是助詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜G-124（依已上傳教材原句調整標示）"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "代詞",
+        "助詞"
+      ],
+      "sourceQuestionId": "G-124",
+      "originalText": "你好「嗎」？",
+      "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "SUP-G014-M",
+      "text": "小時候，我「住」「在」臺糖宿舍裡。（古蒙仁〈吃冰的滋味〉）",
+      "answers": [
+        "動詞",
+        "介詞"
+      ],
+      "explanation": "「住」表示居住的動作，是動詞；「在」引進居住的處所，是介詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P55～P56 應用練習二｜G-014（依已上傳教材原句調整標示）"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "介詞"
+      ],
+      "sourceQuestionId": "G-014",
+      "originalText": "小時候，我住「在」臺糖宿舍裡。（古蒙仁〈吃冰的滋味〉）",
+      "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "SUP-G104-M",
+      "text": "他「坐」「在」椅子上。",
+      "answers": [
+        "動詞",
+        "介詞"
+      ],
+      "explanation": "「坐」表示動作，是動詞；「在」引進動作發生的位置，是介詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜G-104（依已上傳教材原句調整標示）"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "介詞"
+      ],
+      "sourceQuestionId": "G-104",
+      "originalText": "他坐「在」椅子上。",
+      "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "SUP-G011-M",
+      "text": "「管理」時間「和」運用時間。（李偉文〈善用時間的方法〉）",
+      "answers": [
+        "動詞",
+        "連詞"
+      ],
+      "explanation": "「管理」表示安排、處理的動作，是動詞；「和」連接兩個並列成分，是連詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P55～P56 應用練習二｜G-011（依已上傳教材原句調整標示）"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "動詞",
+        "連詞"
+      ],
+      "sourceQuestionId": "G-011",
+      "originalText": "管理時間「和」運用時間。（李偉文〈善用時間的方法〉）",
+      "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "SUP-G112-M",
+      "text": "「愛情」「和」友情。",
+      "answers": [
+        "名詞",
+        "連詞"
+      ],
+      "explanation": "「愛情」是情感的名稱，是名詞；「和」連接兩個並列名詞，是連詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜G-112（依已上傳教材原句調整標示）"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "名詞",
+        "連詞"
+      ],
+      "sourceQuestionId": "G-112",
+      "originalText": "愛情「和」友情。",
+      "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "SUP-G035-M",
+      "text": "「一匹」「布」",
+      "answers": [
+        "數量詞",
+        "名詞"
+      ],
+      "explanation": "「一匹」由數詞和量詞組成，是數量詞；「布」是物品名稱，是名詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜習作P20 一、詞性辨識｜G-035（依已上傳教材原句調整標示）"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "數量詞",
+        "名詞"
+      ],
+      "sourceQuestionId": "G-035",
+      "originalText": "「一匹」布",
+      "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+      "games": [
+        "lantern"
+      ],
+      "kind": "pos",
+      "initiallyDeleted": false,
+      "deleted": false
+    },
+    {
+      "id": "SUP-G101-M",
+      "text": "「一本」「書」。",
+      "answers": [
+        "數量詞",
+        "名詞"
+      ],
+      "explanation": "「一本」由數詞和量詞組成，是數量詞；「書」是物品名稱，是名詞。",
+      "sources": [
+        "04_115國中國文2上備課(橫式)_語一_語法(上)詞類介紹.doc｜P50～P54｜G-101（依已上傳教材原句調整標示）"
+      ],
+      "category": "mixed",
+      "partOfSpeechTypes": [
+        "數量詞",
+        "名詞"
+      ],
+      "sourceQuestionId": "G-101",
+      "originalText": "「一」「本」書。",
+      "adaptation": "保留教材原句／片語，依本遊戲題型調整標示範圍",
+      "games": [
+        "lantern"
       ],
       "kind": "pos",
       "initiallyDeleted": false,
