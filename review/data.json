@@ -275,7 +275,7 @@
       "kind": "line",
       "at": 22,
       "speaker": "清霜",
-      "text": "我也不知道……我叫沈清霜。謝謝你！請問這裡是哪裡？",
+      "text": "我也不知道為什麼我會掉下來啊！我叫沈清霜，謝謝你！請問這裡是哪裡？",
       "scene": "arrival",
       "title": "長安・顧府門前的相遇",
       "conditions": [],
@@ -301,7 +301,7 @@
       "kind": "line",
       "at": 24,
       "speaker": "清霜",
-      "text": "什麼！居然是長安！我居然穿回到1000多年前的唐代？那你是誰？",
+      "text": "什麼！居然是長安！難道我穿越了？那你是誰？現在又是什麼時代？",
       "scene": "arrival",
       "title": "長安・顧府門前的相遇",
       "conditions": [],
@@ -17448,7 +17448,7 @@
       "exam": 5
     }
   },
-  "revision": "public-3da9184a821c732da01c736981bf6c76c02d2bb2fd98dc94b19c4001b668f4e7",
+  "revision": "public-5989953798baf6c78c24af1aa3474997f0487ce7ea5e173dc98bad089ca79862",
   "publishEnabled": false,
   "busy": null
 }
