@@ -327,7 +327,7 @@
       "kind": "line",
       "at": 26,
       "speaker": "清霜心聲",
-      "text": "顧懷瑾？不就是寫那幅書法的人？長得也太好看了吧！",
+      "text": "顧懷瑾？不就是寫那幅書法的人？長得也太好看了吧！大唐元和五年，我想想，所以是中唐的唐憲宗在位時！",
       "scene": "arrival",
       "title": "長安・顧府門前的相遇",
       "conditions": [],
@@ -17448,7 +17448,7 @@
       "exam": 5
     }
   },
-  "revision": "public-16f0e9d85a572dd0519a078865408e64faa6293fad43ea973f7986c82fbdcfa0",
+  "revision": "public-6bb101495dd7715d32c9948dfdcbc013fd7265f57418aa00422b68277d849624",
   "publishEnabled": false,
   "busy": null
 }
