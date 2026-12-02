@@ -652,7 +652,7 @@
       "kind": "line",
       "at": 54,
       "speaker": "懷瑾",
-      "text": "那裡正是他的書房。看來今晚我得破一回例，做壞事了——走，我們找個偏僻處翻牆過去。",
+      "text": "那裡正是他的書房。看來今晚我得破例一回，做壞事了——走，我們找個偏僻無人處，翻牆過去。",
       "scene": "wei-wall",
       "title": "當晚・夜探韋府",
       "conditions": [],
@@ -17448,7 +17448,7 @@
       "exam": 5
     }
   },
-  "revision": "public-2374391e4187df3e723e7e948058bde4f3fd0eedb323e3ebf275d4d421564e43",
+  "revision": "public-42611815b0563c9104837444b7c5d85490f4559ce6e959d13e544dcfb867ab63",
   "publishEnabled": false,
   "busy": null
 }
