@@ -1,0 +1,5 @@
+{
+  "method": "Built-in imagegen",
+  "prompt": "Edit this transparent wooden arrow-quiver asset. REMOVE ALL ARROWS, shafts, feathers and arrow nocks from the upper half and from inside the opening, leaving a completely EMPTY quiver. Keep the exact same honey-brown wood cylinder, two stitched brown leather bands, bronze rivets, round bronze base, perspective, opening, fine textures, shading and position on the original tall canvas. The empty interior should be visible. Preserve the original bottom position, object scale and original canvas framing so the game can place separate interactive arrows into it. Transparent alpha background everywhere outside the quiver. Do not add any arrows, text, floor, labels, scenery or props.",
+  "transparent_background": true
+}

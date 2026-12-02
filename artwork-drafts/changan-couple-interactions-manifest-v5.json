@@ -1,0 +1,100 @@
+{
+  "version": 5,
+  "date": "2026-12-02",
+  "title": "墨染長安・四幕互動短片",
+  "selection": "依使用者指定保留四幕：無人的書房窗外、箭已投進壺、兩人寫書法、馬車靠肩睡覺。影片及播放介面不顯示情景名稱或結局標籤。完整22張圖庫另行保留。",
+  "count": 4,
+  "images": [
+    {
+      "index": 1,
+      "id": "study-outside-clear",
+      "title": "書房裡的人離開了",
+      "file": "scene-study-window-after-departure-v1.png",
+      "source": "output/artwork-drafts/scene-study-window-after-departure-v1.png",
+      "sha256": "54b5a6565ad0ccd68620206a322cf4cac82f67cff7be0bf595fc46cdbec05242",
+      "branch": null,
+      "caption": null,
+      "startSeconds": 0.0,
+      "holdSeconds": 5.0,
+      "transitionSeconds": 0.75
+    },
+    {
+      "index": 2,
+      "id": "touhu-first-hit",
+      "title": "庭園・第一箭投中了",
+      "file": "scene-touhu-first-hit-four-arrows-v2.png",
+      "source": "output/artwork-drafts/scene-touhu-first-hit-four-arrows-v2.png",
+      "sha256": "be51d1c5dc4989dae17136353d726708620a1476a482ab73464bbce1f08deaf1",
+      "branch": null,
+      "caption": null,
+      "startSeconds": 5.75,
+      "holdSeconds": 5.0,
+      "transitionSeconds": 0.75
+    },
+    {
+      "index": 3,
+      "id": "ending-tang",
+      "title": "翌年上元節・顧府書房",
+      "file": "scene-ending-tang-calligraphy-together-soft-v1.png",
+      "source": "output/artwork-drafts/scene-ending-tang-calligraphy-together-soft-v1.png",
+      "sha256": "a028242167dc9e3b72d7a2af6b1588c5a16dbbefd61b9acd44df0e9e8f96913d",
+      "branch": null,
+      "caption": null,
+      "startSeconds": 11.5,
+      "holdSeconds": 5.0,
+      "transitionSeconds": 0.75
+    },
+    {
+      "index": 4,
+      "id": "carriage-shoulder",
+      "title": "不小心靠上肩膀",
+      "file": "scene-carriage-shoulder-sleep-ch4-v1.png",
+      "source": "output/artwork-drafts/scene-carriage-shoulder-sleep-ch4-v1.png",
+      "sha256": "aa35d97c2f0b2109d33581e20a6c3932c85363523449658b05817db98869e75f",
+      "branch": null,
+      "caption": null,
+      "startSeconds": 17.25,
+      "holdSeconds": 5.0,
+      "transitionSeconds": 0.75
+    }
+  ],
+  "film": {
+    "main": "assets/changan-romance-opening-v5.mp4",
+    "mobile": "assets/changan-romance-opening-mobile-v5.mp4",
+    "poster": "assets/changan-romance-opening-poster-v5.png",
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "durationSeconds": 23.0,
+    "loopTransition": true,
+    "sound": false,
+    "images": 4,
+    "cameraMotion": false,
+    "captions": false,
+    "holdFrames": 120,
+    "transitionFrames": 18,
+    "motion": "固定畫面，無推拉或平移；換幕0.75秒柔和淡入淡出",
+    "files": [
+      {
+        "path": "output/minigames/assets/changan-romance-opening-v5.mp4",
+        "bytes": 5110813,
+        "sha256": "ae3bb36b6fcc019c959dc73a8d21382299d0a2b268f74b40140ab3d260a64050"
+      },
+      {
+        "path": "output/minigames/assets/changan-romance-opening-mobile-v5.mp4",
+        "bytes": 2254669,
+        "sha256": "edc72737c3af7fa4a4fc017aca948cd8f93de87acb85a8fcd9103419fe5b79a1"
+      },
+      {
+        "path": "output/minigames/assets/changan-romance-opening-poster-v5.png",
+        "bytes": 1761338,
+        "sha256": "321ae5880bf9b8b71b594901ce9006253b26d4713631c0d0c3b0b741345c3f8f"
+      },
+      {
+        "path": "output/minigames/assets/changan-title-xingshu-art-v1.png",
+        "bytes": 849723,
+        "sha256": "bcc15e061e0114ad20c8fedac6d0926a1c9080f407bb284998e87a3e30bfe2e0"
+      }
+    ]
+  }
+}

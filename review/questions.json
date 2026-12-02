@@ -1,6 +1,6 @@
 {
   "title": "墨染長安：一筆相思",
-  "sourceRevision": "public-eb19bde50e37d42dd00dcd47386596dc997e8d175f1ccbb1187c4f6642a0fd9a",
+  "sourceRevision": "public-1184bf1639ee5dcb390d1f617d9e97323a5a99e681bda0c71327325c440d97f1",
   "chapters": [
     {
       "game": "luban",
@@ -19,13 +19,13 @@
     {
       "game": "touhu",
       "name": "長安聚會・辨詞投壺",
-      "count": 7,
+      "count": 12,
       "targets": 1
     },
     {
       "game": "river",
       "name": "河邊相知・曲水流觴",
-      "count": 8,
+      "count": 6,
       "targets": 1
     },
     {
@@ -37,7 +37,7 @@
     {
       "game": "stars",
       "name": "星河歸途・渾天儀",
-      "count": 9,
+      "count": 6,
       "targets": 2
     }
   ],
@@ -2265,8 +2265,8 @@
         "動詞"
       ],
       "kind": "pos",
-      "initiallyDeleted": false,
-      "deleted": false
+      "initiallyDeleted": true,
+      "deleted": true
     },
     {
       "id": "ALL-196",
@@ -2283,8 +2283,8 @@
         "動詞"
       ],
       "kind": "pos",
-      "initiallyDeleted": false,
-      "deleted": false
+      "initiallyDeleted": true,
+      "deleted": true
     },
     {
       "id": "ALL-197",

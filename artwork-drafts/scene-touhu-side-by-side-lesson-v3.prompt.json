@@ -1,0 +1,9 @@
+{
+  "mode": "built-in image_gen edit",
+  "date": "2026-12-02",
+  "prompt": "Use case: historical-scene / identity-preserve edit.\nAsset type: wide 16:9 narrative CG for a Tang dynasty educational romance game.\nEdit target: supplied image. Preserve the two adult characters' exact faces, hairstyles, clothing, full detailed rendering, warm daylight, and identical garden courtyard, pond, pavilion, ornate bronze throwing vessel on the ground and wooden arrow quiver.\nMain change: remove the back-hug completely. Gu Huaijin, adult man in dark jade-green embroidered bamboo robe, now stands beside Shen Qingshuang on her left with a clear half-step gap and separate silhouettes. He demonstrates correct arrow-holding using his OWN right hand and his OWN arrow aimed gently toward the pot. His other hand rests naturally at his side. Shen, adult woman in pale golden yellow and ivory floral robes, stands independently beside him, watches his demonstration with focused interest and a small shy smile, holding her OWN arrow near her waist, ready to practice next. Nobody touches the other's body or hand. Neither arm wraps behind or around the other. Respectful, restrained, attentive interaction; this is their early acquaintance before later shy fingertip contact in the story.\nComposition: both characters visibly separated, three-quarter full-body on left and center, quiver and bronze pot clearly visible on right, cohesive camera perspective. Exactly FOUR arrows inside the quiver, four distinct feather tips and four shafts; the two demonstration arrows are outside the quiver. The pot is empty for this pre-competition teaching moment. Remove duplicate/merged arms and hands. Keep the same faces and green/gold clothing. No written text, no UI, no watermark. Create one complete polished illustration.",
+  "referenced_image_paths": [
+    "scene-touhu-embrace-lesson-four-arrows-v2.png"
+  ],
+  "transparent_background": false
+}

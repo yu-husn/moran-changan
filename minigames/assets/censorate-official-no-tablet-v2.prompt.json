@@ -1,0 +1,6 @@
+{
+  "title": "御史立繪・移除手中板子",
+  "method": "Built-in imagegen",
+  "transparent_background": true,
+  "prompt": "Edit the supplied full-body transparent character cutout. Change ONLY the hands/central held object: completely REMOVE the narrow ivory ceremonial tablet/board held upright at the center of the official's chest. Replace that area naturally with the same red silk robe and the man's two empty hands resting comfortably overlapped at his lower abdomen, one relaxed hand over the other. No object in or between his hands. Anatomically natural fingers, only two hands. Preserve EXACTLY the recognizable middle-aged East Asian official's face, serious expression, mustache and pointed goatee, black Tang official hat, head orientation, deep muted red patterned long robe, ivory collar and sleeve lining, brown belt and gold rectangular buckle, black boots, full head-to-feet framing, body proportions, center placement, illustration style, color and lighting. Keep all garment details outside the small hand/tablet edit area unchanged. Keep the same vertical cutout composition and a GENUINELY TRANSPARENT background with clean alpha edges; no backdrop, no floor, no text, no watermark, no crop."
+}

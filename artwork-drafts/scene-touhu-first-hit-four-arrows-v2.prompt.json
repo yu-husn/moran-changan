@@ -1,0 +1,5 @@
+{
+  "method": "Built-in imagegen",
+  "prompt": "Precise edit of this existing game scene: change ONLY the number of arrows standing inside the wooden arrow quiver. There must be EXACTLY FOUR individual arrows INSIDE THE QUIVER, with exactly four separate shafts and four separate feathered tail ends clearly countable, gently fanned and not heavily overlapping. Remove all excess arrows and naturally restore only the tiny affected background areas behind them. Keep the wooden quiver itself, its fine texture, position and size exactly unchanged. Preserve everything else as closely as possible: all characters' faces, pose, clothing and hands, any separate arrow in a person's hands or already IN THE BRONZE POT, the ornate four-mouth bronze pot, courtyard, pavilion, water, trees, lighting, composition, colors, aspect ratio and detailed illustration style. Important: the count of FOUR refers ONLY to arrows standing in the wooden quiver; do not remove a separate practice arrow being held or a successful arrow sticking from the pot. No text, no captions, no new props.",
+  "transparent_background": false
+}
