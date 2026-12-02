@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796202738076",
+  "versionTag": "dialogue-editor-1796203477420",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "c030b08f6b39cf4509f8c416e3dd38cbbe972367db05355ef310d5c65136622e",
+  "gameSha256": "9d3ad7ad37dacdb8637d3463e794a91bb9d402bf9388a70d98fa66740e461613",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
   "pngImages": 92,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 574576,
-      "sha256": "c030b08f6b39cf4509f8c416e3dd38cbbe972367db05355ef310d5c65136622e"
+      "bytes": 574690,
+      "sha256": "9d3ad7ad37dacdb8637d3463e794a91bb9d402bf9388a70d98fa66740e461613"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -459,8 +459,8 @@
     },
     {
       "path": "review/index.html",
-      "bytes": 293850,
-      "sha256": "90b44aae80f58dca7ac66a3c66e4d043a03d3843c30db015648e3b07909c3754"
+      "bytes": 293964,
+      "sha256": "0f8ccd7b67d9aeb295befe8de8d3ee5efb88efda63589bdcd200de5b53fc1b41"
     },
     {
       "path": "review/review.js",
@@ -479,18 +479,18 @@
     },
     {
       "path": "review/data.json",
-      "bytes": 452340,
-      "sha256": "a176b676996223bd1b570f3524bfa938dc81675602fece4123483aa7dc07afb1"
+      "bytes": 452454,
+      "sha256": "4ef73e0f86d25f0139b4d167310d06b70935fac9f9275c54798e35825b8f25b5"
     },
     {
       "path": "review/dialogues.txt",
-      "bytes": 38400,
-      "sha256": "e49bc5c82ffe6918d93670b6f7b5b913b4793dc971a2924621cd3155a5df8c7c"
+      "bytes": 38514,
+      "sha256": "91cf2328bc32cfdf64a22101a29573275b0088256842aaf44c539b05198331d7"
     },
     {
       "path": "review/questions.json",
       "bytes": 154745,
-      "sha256": "60c82f0a69708325df9374a17ce0c52175460e0423ef5896b38e618ccf3b453c"
+      "sha256": "a3fdf3791e2d3c25993b3ed5dc76de3de89c90e131bbc4d4165f817a76446690"
     },
     {
       "path": "review/questions.txt",
@@ -1210,8 +1210,8 @@
   "updatedDate": "2026-12-02",
   "reviewEntry": "review/index.html",
   "reviewData": "review/data.json",
-  "reviewRevision": "public-5989953798baf6c78c24af1aa3474997f0487ce7ea5e173dc98bad089ca79862",
-  "reviewDataSha256": "a176b676996223bd1b570f3524bfa938dc81675602fece4123483aa7dc07afb1",
+  "reviewRevision": "public-ade1cb7e700f7969a2e8dd7b0468693f6d0cf8675fdc1fc268177574a415fe84",
+  "reviewDataSha256": "4ef73e0f86d25f0139b4d167310d06b70935fac9f9275c54798e35825b8f25b5",
   "activeReviewDialogue": 266,
   "availableReviewPosQuestions": 251,
   "webpImages": 84
