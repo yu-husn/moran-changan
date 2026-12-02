@@ -1,0 +1,133 @@
+{
+  "version": 6,
+  "date": "2026-12-03",
+  "title": "墨染長安・九幕互動片頭",
+  "production": "Canva影片編輯器",
+  "selection": "依使用者指定的九張原圖與情節順序製作。保留原圖、固定鏡頭、柔和轉場，不顯示情景說明。",
+  "count": 9,
+  "images": [
+    {
+      "index": 1,
+      "id": "arrival",
+      "name": "相遇",
+      "sourceAttachment": "01-changan-opening.png",
+      "sourceSha256": "5857943dd89a1193fc71b03a3570d78a81e529feffa5512f38a6454adc96baa4",
+      "startSeconds": 0,
+      "holdSeconds": 3.5
+    },
+    {
+      "index": 2,
+      "id": "touhu",
+      "name": "投壺",
+      "sourceAttachment": "02-changan-opening.png",
+      "sourceSha256": "941f10461a6936a2043c21e17754f277f52b0e25b1adaa28c0d6dba536270c74",
+      "startSeconds": 3.5,
+      "holdSeconds": 3.5
+    },
+    {
+      "index": 3,
+      "id": "arabic-numbers",
+      "name": "寫數字",
+      "sourceAttachment": "03-changan-opening.png",
+      "sourceSha256": "8127f29084df4628d5689db9b679b52aa95619074685433ffa58e8f26e03e7a2",
+      "startSeconds": 7,
+      "holdSeconds": 3.5
+    },
+    {
+      "index": 4,
+      "id": "calligraphy-scroll",
+      "name": "看詩帖",
+      "sourceAttachment": "04-changan-opening.png",
+      "sourceSha256": "fe4903e9a7b18017b9735bdf1b64459c99414326a364d24ae527a6d0013b4919",
+      "startSeconds": 10.5,
+      "holdSeconds": 3.5
+    },
+    {
+      "index": 5,
+      "id": "river-gathering",
+      "name": "曲水流觴",
+      "sourceAttachment": "05-changan-opening.png",
+      "sourceSha256": "b58f098d6c5eef9a99c790a7ebbd09df6ee72896f2d31e45899bb9570b9c7f4e",
+      "startSeconds": 14,
+      "holdSeconds": 3.5
+    },
+    {
+      "index": 6,
+      "id": "winter-letter",
+      "name": "冬夜讀信",
+      "sourceAttachment": "06-changan-opening.png",
+      "sourceSha256": "dc6e9ed2f1cd1652446a4f2c5f856006b121a1ca5a8105849b0933c7006cc180",
+      "startSeconds": 17.5,
+      "holdSeconds": 3.5
+    },
+    {
+      "index": 7,
+      "id": "tongxin-pendant",
+      "name": "同心結",
+      "sourceAttachment": "07-changan-opening.png",
+      "sourceSha256": "f380bb5c5897ab4211217fce1ab483a8c47124008acdd8646f2d6d54b46d3560",
+      "startSeconds": 21,
+      "holdSeconds": 3.5
+    },
+    {
+      "index": 8,
+      "id": "carriage-shoulder",
+      "name": "馬車依肩",
+      "sourceAttachment": "08-changan-opening.png",
+      "sourceSha256": "3941ec88f89e0cec3bf8769bedeee285baa0b41f7b913cce36ae08c852914b57",
+      "startSeconds": 24.5,
+      "holdSeconds": 4.5
+    },
+    {
+      "index": 9,
+      "id": "observatory-news",
+      "name": "握手報喜",
+      "sourceAttachment": "09-changan-opening.png",
+      "sourceSha256": "50116d52e50a6d41879096d63fa9d3d7133c908a1971e3d19048bb8014ea9241",
+      "startSeconds": 29,
+      "holdSeconds": 3.5
+    }
+  ],
+  "film": {
+    "main": "assets/changan-romance-opening-v6.mp4",
+    "mobile": "assets/changan-romance-opening-mobile-v6.mp4",
+    "poster": "assets/changan-romance-opening-poster-v6.webp",
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "durationSeconds": 32.51,
+    "loopTransition": false,
+    "sound": true,
+    "images": 9,
+    "cameraMotion": false,
+    "captions": false,
+    "transitionSeconds": 0.6,
+    "audio": {
+      "title": "Mystical Guzheng Journey",
+      "artist": "VPRODMUSIC Asia BGM",
+      "source": "Canva 音訊素材庫",
+      "volumePercent": 35,
+      "fadeInSeconds": 1.5,
+      "fadeOutSeconds": 2.5
+    },
+    "defaultMuted": true,
+    "soundControl": true,
+    "files": [
+      {
+        "path": "output/minigames/assets/changan-romance-opening-v6.mp4",
+        "bytes": 5174350,
+        "sha256": "00f480895a1eca1a8fba706c6db193efd909247a421ac161cd32388d4360acf5"
+      },
+      {
+        "path": "output/minigames/assets/changan-romance-opening-mobile-v6.mp4",
+        "bytes": 2971930,
+        "sha256": "8d5f25720973a92c0d83274ac8a73cf0f1de2facefe32e286a1b07c9738c1a77"
+      },
+      {
+        "path": "output/minigames/assets/changan-romance-opening-poster-v6.webp",
+        "bytes": 234054,
+        "sha256": "b04f14136ace7f3252061c259d32b7c0c98a0ff935495d6c8006f0b0b3c5ded8"
+      }
+    ]
+  }
+}

@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796203688409",
+  "versionTag": "dialogue-editor-1796227758594",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "15e4352d54791ae63ccb06c1380e8d63703b08b712dbce23c104299e42c22a52",
+  "gameSha256": "2df88e473383105fdcb235c19e991410b94e55fd178b3e1b35ad5509fdbb4877",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
   "pngImages": 92,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 574687,
-      "sha256": "15e4352d54791ae63ccb06c1380e8d63703b08b712dbce23c104299e42c22a52"
+      "bytes": 575288,
+      "sha256": "2df88e473383105fdcb235c19e991410b94e55fd178b3e1b35ad5509fdbb4877"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -1186,6 +1186,26 @@
       "path": "artwork-drafts/changan-couple-interactions-gallery-v5.html",
       "bytes": 17735,
       "sha256": "2232e55de56ccb000f900deee37cb2d1ab53487ab1b75236846d5a82511e4a94"
+    },
+    {
+      "path": "minigames/assets/changan-romance-opening-poster-v6.webp",
+      "bytes": 234054,
+      "sha256": "b04f14136ace7f3252061c259d32b7c0c98a0ff935495d6c8006f0b0b3c5ded8"
+    },
+    {
+      "path": "minigames/assets/changan-romance-opening-mobile-v6.mp4",
+      "bytes": 2971930,
+      "sha256": "8d5f25720973a92c0d83274ac8a73cf0f1de2facefe32e286a1b07c9738c1a77"
+    },
+    {
+      "path": "minigames/assets/changan-romance-opening-v6.mp4",
+      "bytes": 5174350,
+      "sha256": "00f480895a1eca1a8fba706c6db193efd909247a421ac161cd32388d4360acf5"
+    },
+    {
+      "path": "artwork-drafts/changan-couple-interactions-manifest-v6.json",
+      "bytes": 4185,
+      "sha256": "75456597f515b27c473a0925d7f896d1d2ae80fdf60c7da18d4ad2abfde135e3"
     }
   ],
   "answerFreeGuidanceEntries": 245,
@@ -1207,12 +1227,12 @@
     "ALL-145"
   ],
   "storyFlowVersion": 3,
-  "updatedDate": "2026-12-02",
+  "updatedDate": "2026-12-03",
   "reviewEntry": "review/index.html",
   "reviewData": "review/data.json",
   "reviewRevision": "public-16f0e9d85a572dd0519a078865408e64faa6293fad43ea973f7986c82fbdcfa0",
   "reviewDataSha256": "44b2563ef2f0c7048784f2d50b58b2ded97a3d5a7bd6fbaf7fcdd725bd783997",
   "activeReviewDialogue": 266,
   "availableReviewPosQuestions": 251,
-  "webpImages": 84
+  "webpImages": 85
 }

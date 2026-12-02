@@ -355,7 +355,7 @@ dialog.art-viewer[open]{display:flex;flex-direction:column}.art-viewer::backdrop
 /* A story title, with the film as its setting rather than a separate player card. */
 .scene.opening-title.cinematic-title{--cover-gold:#efd7a1;--cover-ink:#0c2429;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;gap:0;position:relative;height:100svh;min-height:100svh;padding:24px max(28px,4.5vw) max(24px,env(safe-area-inset-bottom));overflow:hidden;background:#163038;isolation:isolate;color:#fff4d7}
 .cinematic-title:before,.cinematic-title:after{display:none}
-.cinematic-title .opening-ambient{position:absolute;inset:-3%;z-index:0;background:url('assets/changan-romance-opening-poster-v5-screen-v1.webp') center/cover;filter:blur(22px) saturate(.7);opacity:.65;pointer-events:none}
+.cinematic-title .opening-ambient{position:absolute;inset:-3%;z-index:0;background:url('assets/changan-romance-opening-poster-v6.webp') center/cover;filter:blur(22px) saturate(.7);opacity:.65;pointer-events:none}
 .cinematic-title .opening-film-panel{position:absolute;inset:0;z-index:1;width:100%;height:100%;pointer-events:none}
 .cinematic-title .opening-film{display:block;width:100%;height:100%;aspect-ratio:auto;object-fit:contain;object-position:center;border:0;border-radius:0;background:transparent;box-shadow:none}
 .cinematic-title .opening-veil{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,#081d28b8,transparent 57%),linear-gradient(0deg,#071e28ed,transparent 35%),linear-gradient(180deg,#081d287a,transparent 27%)}
@@ -382,7 +382,7 @@ dialog.art-viewer[open]{display:flex;flex-direction:column}.art-viewer::backdrop
 .cinematic-title .opening-start .title-credit{font-size:.66rem!important;letter-spacing:.03em;margin:14px 0 0;color:#d9d2bc;text-shadow:0 2px 6px #08202a}
 .cinematic-title .opening-film-tools{display:block;width:min(265px,30vw);flex:none;margin:0;padding:0;color:#eddfc4;text-shadow:0 1px 6px #001625}
 .opening-film-progress{height:1px;background:#efddba3b;margin:9px 0 4px;overflow:hidden}.opening-film-progress i{display:block;width:100%;height:100%;background:#f3d499;transform:scaleX(0);transform-origin:left}
-.opening-film-actions{display:flex;align-items:center;justify-content:flex-end;gap:16px}
+.opening-film-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:4px 16px}
 .cinematic-title .opening-film-actions .btn,.cinematic-title .opening-film-actions a{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:6px 0;border:0;border-radius:0;background:transparent;box-shadow:none;color:#eadcc0;font-size:.7rem;line-height:1.6;letter-spacing:.06em;text-decoration:none}
 .cinematic-title .opening-film-actions a:hover,.cinematic-title .opening-film-actions .btn:hover{color:#fff3cc;text-decoration:underline;text-underline-offset:6px;transform:none}
 .opening-petals{position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden}
@@ -419,7 +419,7 @@ dialog.art-viewer[open]{display:flex;flex-direction:column}.art-viewer::backdrop
 .cinematic-title .title-copy h1{line-height:1}
 .cinematic-title .title-copy .title-calligraphy{display:block;width:4.1em;max-width:100%;height:auto;aspect-ratio:2/1;object-fit:contain;filter:drop-shadow(0 2px 3px #041c1d) drop-shadow(0 8px 22px #00131f80)}
 .ending-film-screen{position:relative;isolation:isolate;min-height:100svh;height:100svh;overflow:hidden;background:#0c2429;color:#fff4d7}
-.ending-film-ambient{position:absolute;inset:-3%;z-index:0;background:url('assets/changan-romance-opening-poster-v5-screen-v1.webp') center/cover;filter:blur(22px) saturate(.7);opacity:.6}
+.ending-film-ambient{position:absolute;inset:-3%;z-index:0;background:url('assets/changan-romance-opening-poster-v6.webp') center/cover;filter:blur(22px) saturate(.7);opacity:.6}
 .ending-film-screen .opening-film{position:absolute;inset:0;z-index:1;display:block;width:100%;height:100%;object-fit:contain;background:transparent;transform:none}
 .ending-film-controls{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:45px max(20px,4vw) max(20px,env(safe-area-inset-bottom));background:linear-gradient(transparent,#081e2aec)}
 .ending-film-controls .actions{justify-content:flex-end;gap:12px;margin:0}.ending-film-controls .btn{min-height:48px}.ending-film-controls p{margin:0 0 15px;text-align:right}
@@ -1062,28 +1062,29 @@ function speechDialogue(b,speaker,text,onNext,options={}){
 }
 function romanceVideoHTML(id,{loop=false,reduced=false}={}){
  const small=window.matchMedia('(max-width: 650px)').matches;
- return '<video id="'+id+'" class="opening-film" '+(reduced?'':'autoplay ')+(loop?'loop ':'')+'muted playsinline preload="metadata" poster="assets/changan-romance-opening-poster-v5-screen-v1.webp" aria-label="兩人互動短片"><source src="'+(small?'assets/changan-romance-opening-mobile-v5.mp4':'assets/changan-romance-opening-v5.mp4')+'" type="video/mp4"></video>';
+ return '<video id="'+id+'" class="opening-film" '+(reduced?'':'autoplay ')+(loop?'loop ':'')+'muted playsinline preload="metadata" poster="assets/changan-romance-opening-poster-v6.webp" aria-label="清霜與懷瑾的開場影片"><source src="'+(small?'assets/changan-romance-opening-mobile-v6.mp4':'assets/changan-romance-opening-v6.mp4')+'" type="video/mp4"></video>';
 }
-function bindRomanceVideo(film,{toggle,restart,progress,reduced=false,onEnded=null,message=null}={}){
+function bindRomanceVideo(film,{toggle,restart,soundToggle,progress,reduced=false,onEnded=null,message=null}={}){
  let disposed=false,resumeOnVisible=false;
- const update=()=>{if(!disposed&&toggle){toggle.textContent=film.paused?'播放影片':'暫停影片';toggle.setAttribute('aria-label',film.paused?'播放影片':'暫停影片');}};
+ const update=()=>{if(disposed)return;if(toggle){toggle.textContent=film.paused?'播放影片':'暫停影片';toggle.setAttribute('aria-label',film.paused?'播放影片':'暫停影片');}if(soundToggle){const label=film.muted?'開啟聲音':'關閉聲音';soundToggle.textContent=label;soundToggle.setAttribute('aria-label',label);soundToggle.setAttribute('aria-pressed',String(!film.muted));}};
  const timeline=()=>{if(!disposed&&progress)progress.style.transform='scaleX('+(film.duration?Math.min(1,film.currentTime/film.duration):0)+')';};
  const play=()=>{const pending=film.play();pending?.catch(()=>{update();});};
  const error=()=>{if(disposed)return;update();if(message)message.hidden=false;};
  const ended=()=>{if(!disposed&&onEnded)onEnded();};
- film.muted=true;film.addEventListener('play',update);film.addEventListener('pause',update);film.addEventListener('error',error);film.addEventListener('timeupdate',timeline);film.addEventListener('ended',ended);
+ film.muted=true;film.addEventListener('play',update);film.addEventListener('pause',update);film.addEventListener('volumechange',update);film.addEventListener('error',error);film.addEventListener('timeupdate',timeline);film.addEventListener('ended',ended);
  if(toggle)toggle.onclick=()=>{if(film.paused)play();else film.pause();};
  if(restart)restart.onclick=()=>{film.currentTime=0;timeline();play();};
+ if(soundToggle)soundToggle.onclick=()=>{film.muted=!film.muted;update();if(!film.muted&&film.paused)play();};
  const visibility=()=>{if(document.hidden){resumeOnVisible=!film.paused;film.pause();}else if(resumeOnVisible){resumeOnVisible=false;play();}};
  document.addEventListener('visibilitychange',visibility);
- cleanup=()=>{disposed=true;document.removeEventListener('visibilitychange',visibility);film.removeEventListener('ended',ended);film.pause();film.removeAttribute('src');film.querySelectorAll('source').forEach(s=>s.removeAttribute('src'));film.load();};
- if(reduced)film.pause();else play();
+ cleanup=()=>{disposed=true;document.removeEventListener('visibilitychange',visibility);film.removeEventListener('volumechange',update);film.removeEventListener('ended',ended);film.pause();film.removeAttribute('src');film.querySelectorAll('source').forEach(s=>s.removeAttribute('src'));film.load();};
+ if(reduced)film.pause();else play();update();
 }
 function title(){
  stop();restoreOriginalEnding();playing=false;const saved=load();state=saved||fresh();
  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
- app.innerHTML=`<main class="scene title-screen opening-title cinematic-title" data-screen="title"><div class="opening-ambient" aria-hidden="true"></div><section class="opening-film-panel" aria-label="清霜與懷瑾的互動短片">${romanceVideoHTML('opening-film',{loop:true,reduced})}</section><div class="opening-veil" aria-hidden="true"></div><div class="opening-petals" aria-hidden="true">${Array.from({length:8},(_,i)=>'<i style="--x:'+(9+i*12)+'%;--delay:'+(-i*3.7)+'s;--duration:'+(18+i*1.8)+'s;--drift:'+(i%2?90:-80)+'px"></i>').join('')}</div><header class="opening-topline"><div class="opening-mark"><span>墨</span><small>唐代長安・詞性與閱讀冒險</small></div><nav aria-label="遊戲導覽"><button class="btn ghost small" id="open-guide">任務說明</button><button class="btn ghost small" id="open-teacher">${teacherEnabled?'教師模式':'教師入口'}</button></nav></header><section class="title-copy"><h1 aria-label="墨染長安・一筆相思"><img class="title-calligraphy" src="assets/changan-title-xingshu-art-v1-screen-v1.webp" alt="墨染長安，一筆相思" width="1792" height="896"></h1></section><footer class="opening-bottom"><div class="opening-start"><p class="opening-tagline">一幅書法，牽起跨越千年的相遇。</p><div class="actions"><button class="btn primary" id="new-journey"><span>開始新旅程</span><i aria-hidden="true">→</i></button>${saved?'<button class="btn resume" id="resume-journey">接續旅程</button>':''}</div></div><div class="opening-film-tools"><div class="opening-film-progress" aria-hidden="true"><i id="opening-film-progress"></i></div><div class="opening-film-actions"><button class="btn ghost small" id="opening-film-toggle">${reduced?'播放影片':'暫停影片'}</button><button class="btn ghost small" id="opening-film-restart">重播</button><a href="../artwork-drafts/changan-couple-interactions-gallery-v5.html" target="_blank" rel="noopener">互動圖庫</a></div></div></footer></main>`;
- bindRomanceVideo($('#opening-film'),{toggle:$('#opening-film-toggle'),restart:$('#opening-film-restart'),progress:$('#opening-film-progress'),reduced});
+ app.innerHTML=`<main class="scene title-screen opening-title cinematic-title" data-screen="title"><div class="opening-ambient" aria-hidden="true"></div><section class="opening-film-panel" aria-label="清霜與懷瑾的互動短片">${romanceVideoHTML('opening-film',{loop:true,reduced})}</section><div class="opening-veil" aria-hidden="true"></div><div class="opening-petals" aria-hidden="true">${Array.from({length:8},(_,i)=>'<i style="--x:'+(9+i*12)+'%;--delay:'+(-i*3.7)+'s;--duration:'+(18+i*1.8)+'s;--drift:'+(i%2?90:-80)+'px"></i>').join('')}</div><header class="opening-topline"><div class="opening-mark"><span>墨</span><small>唐代長安・詞性與閱讀冒險</small></div><nav aria-label="遊戲導覽"><button class="btn ghost small" id="open-guide">任務說明</button><button class="btn ghost small" id="open-teacher">${teacherEnabled?'教師模式':'教師入口'}</button></nav></header><section class="title-copy"><h1 aria-label="墨染長安・一筆相思"><img class="title-calligraphy" src="assets/changan-title-xingshu-art-v1-screen-v1.webp" alt="墨染長安，一筆相思" width="1792" height="896"></h1></section><footer class="opening-bottom"><div class="opening-start"><p class="opening-tagline">一幅書法，牽起跨越千年的相遇。</p><div class="actions"><button class="btn primary" id="new-journey"><span>開始新旅程</span><i aria-hidden="true">→</i></button>${saved?'<button class="btn resume" id="resume-journey">接續旅程</button>':''}</div></div><div class="opening-film-tools"><div class="opening-film-progress" aria-hidden="true"><i id="opening-film-progress"></i></div><div class="opening-film-actions"><button class="btn ghost small" id="opening-film-toggle">${reduced?'播放影片':'暫停影片'}</button><button class="btn ghost small" id="opening-film-restart">重播</button><button class="btn ghost small" id="opening-film-sound" aria-label="開啟聲音" aria-pressed="false">開啟聲音</button><a href="../artwork-drafts/changan-couple-interactions-gallery-v5.html" target="_blank" rel="noopener">互動圖庫</a></div></div></footer></main>`;
+ bindRomanceVideo($('#opening-film'),{toggle:$('#opening-film-toggle'),restart:$('#opening-film-restart'),soundToggle:$('#opening-film-sound'),progress:$('#opening-film-progress'),reduced});
  $('#new-journey').onclick=()=>{if(saved)confirmAction('開始新旅程？','只會重設這個完整版的進度；舊版遊戲的存檔會保留。',()=>{state=fresh();preview=false;mission(true);});else{state=fresh();preview=false;mission(true);}};
  $('#resume-journey')?.addEventListener('click',()=>{state=saved;preview=false;playing=true;render();});$('#open-guide').onclick=()=>mission(false);$('#open-teacher').onclick=()=>chapterMenu();
 }
