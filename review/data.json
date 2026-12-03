@@ -4400,7 +4400,7 @@
       "kind": "line",
       "at": 210,
       "speaker": "懷瑾",
-      "text": "我也是。現在，妳最想說什麼？",
+      "text": "我也是。現在，妳的決定是？",
       "scene": "portal-heart",
       "title": "通道前的心意",
       "conditions": [],
@@ -17153,7 +17153,7 @@
       "exam": 5
     }
   },
-  "revision": "public-d5b7a4965d005e10aeb03a6db64c586e9d1f1fa3ca349de6c8b8bef342f8614d",
+  "revision": "public-849727fc306d7bc46b3d674a0c011fc0c6b0a6515550c22c8d4810b1f736b585",
   "publishEnabled": false,
   "busy": null
 }
