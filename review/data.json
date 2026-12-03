@@ -4153,7 +4153,7 @@
       "kind": "followup",
       "at": 191,
       "speaker": "懷瑾",
-      "text": "我先告了假，也交代好手邊公事。程千里會在臺下照應，天黑後一起去。",
+      "text": "我先告了假，也交代好手邊公事。程千里會代理我的工作，天黑後一起去。",
       "scene": "observatory-good-news",
       "title": "隔天早晨・回家的新線索",
       "conditions": [],
@@ -17153,7 +17153,7 @@
       "exam": 5
     }
   },
-  "revision": "public-9858da819b6da842d34accbad1d4f2b12653ed7eb2ac10d572c1e389f049ee6e",
+  "revision": "public-d5b7a4965d005e10aeb03a6db64c586e9d1f1fa3ca349de6c8b8bef342f8614d",
   "publishEnabled": false,
   "busy": null
 }
