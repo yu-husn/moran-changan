@@ -15,7 +15,7 @@
       "kind": "line",
       "at": 0,
       "speaker": "清霜",
-      "text": "各位同學好，我是今天「歷代書法展」的導覽員沈清霜。配合這次展覽，我今天特地穿了古裝！",
+      "text": "各位同學好！我是導覽員沈清霜。為了這次「歷代書法展」，我還特地穿了古裝！",
       "scene": "museum-guide",
       "title": "歷代書法展・唐代展區",
       "conditions": [],
@@ -54,7 +54,7 @@
       "kind": "line",
       "at": 3,
       "speaker": "清霜",
-      "text": "詩是崔護作的，但書法字是顧懷瑾寫的，可別混淆囉！",
+      "text": "詩是崔護作的，這幅書法則是顧懷瑾寫的，可別弄混囉！",
       "scene": "museum-guide",
       "title": "歷代書法展・唐代展區",
       "conditions": [],
@@ -67,7 +67,7 @@
       "kind": "line",
       "at": 7,
       "speaker": "清霜",
-      "text": "欣賞書法作品，除了看整體的「風格氣韻」跟細部的「筆畫結構」外，還可以看最後面的「落款」跟「印文」。",
+      "text": "欣賞書法，可以先看整幅字的風格，再觀察筆畫結構。最後，別忘了看落款和印文。",
       "scene": "museum-guide",
       "title": "歷代書法展・唐代展區",
       "conditions": [],
@@ -80,7 +80,7 @@
       "kind": "line",
       "at": 4,
       "speaker": "清霜",
-      "text": "印文就是左下角的紅色方印，不同的書法字體及雕刻方法，會帶來截然不同的效果，讓我們來實際感受看看。",
+      "text": "左下角紅色印章留下的文字，就是印文。字體和刻法不同，蓋出來的樣子也不同。一起看看吧！",
       "scene": "museum-guide",
       "title": "歷代書法展・唐代展區",
       "conditions": [],
@@ -145,7 +145,7 @@
       "kind": "line",
       "at": 12,
       "speaker": "清霜",
-      "text": "這首詩的意思是說：桃花今年依舊肆意綻放，去年遇見的女子卻不在了。這首詩裡藏著無盡的想念，更留下能否重逢的懸念。",
+      "text": "桃花又開了，去年遇見的女子卻不見了。詩人很想念她，也不知道還能不能再見面。",
       "scene": "museum-guide",
       "title": "歷代書法展・唐代展區",
       "conditions": [],
@@ -340,7 +340,7 @@
       "kind": "line",
       "at": 27,
       "speaker": "官兵",
-      "text": "顧大人，得罪了！有人參奏您所撰的文章內容，字裡行間影射聖上，有大不敬之語。卑職奉御史臺之命前來，請大人隨我們回御史台一趟吧！\n\n註：御史台，唐代負責監察、彈劾百官的官署",
+      "text": "顧大人，得罪了！有人告發您的文章對聖上不敬。我奉御史臺之命，請您隨我們走一趟。",
       "scene": "arrest-guards",
       "title": "顧府門前・官兵前來抓捕",
       "conditions": [],
@@ -392,7 +392,7 @@
       "kind": "line",
       "at": 31,
       "speaker": "清霜",
-      "text": "大人請看，文稿裡好幾處明顯停頓積墨，起筆與收筆更是僵硬呆板，這分明是仿寫之人刻意模仿筆鋒留下的破綻！單憑一個破綻百出的文稿就想讓人入罪，如此辦案，豈不是要讓天下人笑話御史台失察？",
+      "text": "大人請看，這幾筆停頓太久，墨都積在一起了，起筆和收筆也不自然。這可能是模仿筆跡留下的破綻。文稿既有疑點，怎能就此定罪？",
       "scene": "manuscript-inspection",
       "title": "顧府門前・辨看筆跡",
       "conditions": [],
@@ -405,7 +405,7 @@
       "kind": "line",
       "at": 32,
       "speaker": "清霜",
-      "text": "請大人寬限三日，讓我們查明真相、自證清白；三日之後若仍查不清楚，不用大人動手，我自會陪著顧學士親赴御史台，任憑發落！",
+      "text": "請給我們三天查明真相。若仍查不清楚，我會陪顧學士到御史臺，聽候處置。",
       "scene": "manuscript-inspection",
       "title": "顧府門前・辨看筆跡",
       "conditions": [],
@@ -444,7 +444,7 @@
       "kind": "line",
       "at": 35,
       "speaker": "官兵",
-      "text": "御史大人已看過文稿，認為此事確有疑點，特准予寬限三日。但顧學士這三日內你須留在長安城中，隨時聽候傳喚，不得擅自離開！",
+      "text": "御史大人認為文稿有疑點，准予寬限三日。顧學士，這三日須留在長安，隨時聽候傳喚。",
       "scene": "arrest",
       "title": "官兵來到顧府",
       "conditions": [],
@@ -509,7 +509,7 @@
       "kind": "line",
       "at": 40,
       "speaker": "懷瑾",
-      "text": "究竟是誰處心積慮要置我於死地？這份文章是幾天前我在翰林院寫的，到底是哪裡出了問題？",
+      "text": "究竟是誰想害我？文章是我幾日前在翰林院寫的，會在哪一步被人動了手腳？",
       "scene": "investigate",
       "title": "當天・從文書交接查起",
       "conditions": [],
@@ -548,7 +548,7 @@
       "kind": "line",
       "at": 46,
       "speaker": "懷瑾",
-      "text": "按照慣例，翰林學士起草文章後，會先交同僚核對潤色，再由負責傳遞的侍衛封好送出。這次文稿負責核對的人是韋承嗣，侍衛是誰則要再確認。",
+      "text": "文章寫好後，會交給同僚核對、修飾，再由侍衛封好送出。這次由韋承嗣核對。負責送稿的侍衛是誰，還得再查。",
       "scene": "investigate",
       "title": "當天・從文書交接查起",
       "conditions": [],
@@ -600,7 +600,7 @@
       "kind": "line",
       "at": 50,
       "speaker": "懷瑾",
-      "text": "等等，我方才想起：之前就有人私下告誡我，韋承嗣一直處心積慮，想爭取接替我的職位，我當時只覺得是無稽之談，未曾防備。如此想來……最有可能動手腳的，就是韋承嗣了。\n\n",
+      "text": "曾有人提醒我，韋承嗣想接替我的職位。我以為只是傳言，沒有防備。如今想來，他確實可能在文稿上動過手腳。",
       "scene": "investigate",
       "title": "當天・從文書交接查起",
       "conditions": [],
@@ -613,7 +613,7 @@
       "kind": "line",
       "at": 51,
       "speaker": "清霜",
-      "text": "既有作案的能力，又有現成的動機——看來，所有線索全指向韋承嗣了。只是我們要從哪裡查起好呢？",
+      "text": "他接觸過文稿，也想接替你的職位，確實有嫌疑。不過，還得找到證據。我們該從哪裡查起？",
       "scene": "investigate",
       "title": "當天・從文書交接查起",
       "conditions": [],
@@ -847,7 +847,7 @@
       "kind": "line",
       "at": 59,
       "speaker": "韋承嗣",
-      "text": "顧懷瑾的原稿先留著，我還要照他的筆跡再偽造一封信，一定要讓顧懷瑾萬劫不復、再無翻身之日！",
+      "text": "顧懷瑾的原稿先留著。我還要照他的筆跡偽造一封信，讓他再也翻不了身！",
       "scene": "wei-steward-conspiracy",
       "title": "窗外聽見的陰謀",
       "conditions": [],
@@ -860,7 +860,7 @@
       "kind": "line",
       "at": 60,
       "speaker": "管家",
-      "text": "是，小人這就將它鎖進書案的暗屜裡，妥善收好。夜深露重，大人也該回後院歇息了。\n",
+      "text": "是，小人這就把原稿鎖進書桌的暗格。夜深了，大人請回後院歇息吧。",
       "scene": "wei-steward-conspiracy",
       "title": "窗外聽見的陰謀",
       "conditions": [],
@@ -938,7 +938,7 @@
       "kind": "line",
       "at": 65,
       "speaker": "清霜",
-      "text": "讓我看看……這木條交錯、凹凸卡合的六根型結構，這是傳統的魯班鎖，也叫孔明鎖！或許我可以試試！",
+      "text": "六根木條靠凹凸處互相卡住……這是魯班鎖，也叫孔明鎖！我來試試。",
       "scene": "luban",
       "title": "書桌裡的暗格",
       "conditions": [],
@@ -1017,7 +1017,7 @@
       "kind": "line",
       "at": 73,
       "speaker": "懷瑾",
-      "text": "太好了，真的是我的原稿！韋承嗣太陰險狡詐，居然還想繼續模仿我的字跡，要置我於死地！但也幸虧如此，所以原稿沒被燒掉！東西既已到手，此地不宜久留，我們快走！\n",
+      "text": "是我的原稿！原來他還想模仿我的字跡，所以才留著沒燒掉。東西到手了，此地不宜久留，我們快走！",
       "scene": "recognize-original-scroll",
       "title": "懷瑾辨認自己的原稿",
       "conditions": [],
@@ -1056,7 +1056,7 @@
       "kind": "line",
       "at": 76,
       "speaker": "清霜",
-      "text": "事不宜遲，我們立刻把這份原稿帶去御史台！請御史大人當面核對筆跡真偽，再傳喚當日的送件人和韋府管家當堂對質——人證、物證俱全，看韋承嗣還怎麼狡辯！",
+      "text": "我們先把原稿送到御史臺，請大人核對兩份文書，再找送稿人和管家問清楚。",
       "scene": "recognize-original-scroll",
       "title": "懷瑾辨認自己的原稿",
       "conditions": [],
@@ -1069,7 +1069,7 @@
       "kind": "line",
       "at": 77,
       "speaker": "御史",
-      "text": "送件人確認抄本由韋承嗣交付；管家也供出韋承嗣仿寫、加上不敬字句，還藏起原稿。",
+      "text": "送稿人已證實，抄本是韋承嗣交給他的。管家也供稱，韋承嗣仿寫筆跡、加上不敬字句，還命他藏起原稿。",
       "scene": "court",
       "title": "隔天・御史臺核對證據",
       "conditions": [],
@@ -4517,7 +4517,7 @@
       "title": "選擇要生活的世界",
       "conditions": [],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "216",
@@ -4525,7 +4525,7 @@
       "kind": "line",
       "at": 216,
       "speaker": "懷瑾",
-      "text": "詩帖我會託給程千里收好。回去後能否再回來，我們都不知道，妳先想清楚。",
+      "text": "詩帖得留在長安，我會託程千里收好。只是離開後，還能不能回來，誰也不知道。",
       "scene": "portal-choice",
       "title": "選擇要生活的世界",
       "conditions": [],
@@ -4545,7 +4545,7 @@
         "solvedTogether"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "218",
@@ -4560,7 +4560,7 @@
         "believedFuture"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "219",
@@ -4568,7 +4568,7 @@
       "kind": "line",
       "at": 219,
       "speaker": "懷瑾",
-      "text": "別只顧著我，也想想妳自己。",
+      "text": "別只顧著我，也想想自己和家人。",
       "scene": "portal-choice",
       "title": "選擇要生活的世界",
       "conditions": [
@@ -4638,7 +4638,7 @@
       "conditions": [],
       "canDelete": true,
       "option": 0,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "220.choice.options.1.label",
@@ -4677,7 +4677,7 @@
       "conditions": [],
       "canDelete": true,
       "option": 1,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "220.choice.options.1.response.2",
@@ -4691,7 +4691,7 @@
       "conditions": [],
       "canDelete": true,
       "option": 1,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "220.choice.options.1.response.3",
@@ -4699,7 +4699,7 @@
       "kind": "response",
       "at": 220,
       "speaker": "懷瑾",
-      "text": "我知道會想家，也捨不得這裡。但和妳一起走，是我的選擇。",
+      "text": "我也捨不得這裡，但陪妳走，是我自己的選擇。",
       "scene": "portal-choice",
       "title": "選擇要生活的世界",
       "conditions": [],
@@ -4713,7 +4713,7 @@
       "kind": "response",
       "at": 220,
       "speaker": "懷瑾",
-      "text": "我留了家書，也安排好公事。把詩帖託給程千里，我就陪妳走。",
+      "text": "我已留了家書，也安排好公事。詩帖託程千里收好，我就陪妳走。",
       "scene": "portal-choice",
       "title": "選擇要生活的世界",
       "conditions": [],
@@ -4780,7 +4780,7 @@
         "hisFirstBrush"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "231",
@@ -4796,7 +4796,7 @@
         "hisFirstBrush"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "224",
@@ -4811,7 +4811,7 @@
         "endingTang"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "225",
@@ -4826,7 +4826,7 @@
         "endingTang"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "228",
@@ -4842,7 +4842,7 @@
         "teachNumbers"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "229",
@@ -4858,7 +4858,7 @@
         "teachNumbers"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "281",
@@ -4874,7 +4874,7 @@
         "learnAgain"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "282",
@@ -4890,7 +4890,7 @@
         "learnAgain"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "226",
@@ -4905,7 +4905,7 @@
         "endingTang"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "227",
@@ -4920,17 +4920,17 @@
         "endingTang"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "283",
       "id": "EA03",
       "kind": "line",
       "at": 283,
-      "speaker": "清霜（摸著腰間的玉佩）",
-      "text": "去年的同心結，我一直帶著。",
+      "speaker": "懷瑾",
+      "text": "那幅詩帖，我在落款旁添了一行小字。",
       "scene": "ending-tang-lantern",
-      "title": "翌年上元節・牽手看燈",
+      "title": "一年後・上元夜",
       "conditions": [
         "endingTang"
       ],
@@ -4942,13 +4942,12 @@
       "id": "D312",
       "kind": "line",
       "at": 232,
-      "speaker": "懷瑾",
-      "text": "去年說好今年還看燈，我可記著。",
+      "speaker": "清霜",
+      "text": "原來，當初看不清楚的小字，寫的就是我們的故事。",
       "scene": "ending-tang-lantern",
-      "title": "翌年上元節・牽手看燈",
+      "title": "一年後・上元夜",
       "conditions": [
-        "endingTang",
-        "nextFestival"
+        "endingTang"
       ],
       "canDelete": true,
       "deleted": false
@@ -4959,12 +4958,11 @@
       "kind": "line",
       "at": 284,
       "speaker": "懷瑾",
-      "text": "這一年，和我一起過得開心嗎？",
+      "text": "往後每個上元，我都陪妳看燈。",
       "scene": "ending-tang-lantern",
-      "title": "翌年上元節・牽手看燈",
+      "title": "一年後・上元夜",
       "conditions": [
-        "endingTang",
-        "homeAndLove"
+        "endingTang"
       ],
       "canDelete": true,
       "deleted": false
@@ -4977,13 +4975,13 @@
       "speaker": "清霜",
       "text": "很開心。我還想和你過好多年。",
       "scene": "ending-tang-lantern",
-      "title": "翌年上元節・牽手看燈",
+      "title": "一年後・上元夜",
       "conditions": [
         "endingTang",
         "homeAndLove"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "233",
@@ -4993,13 +4991,13 @@
       "speaker": "懷瑾",
       "text": "妳說過，不管哪個世界都想一起生活。",
       "scene": "ending-tang-lantern",
-      "title": "翌年上元節・牽手看燈",
+      "title": "一年後・上元夜",
       "conditions": [
         "endingTang",
         "sharedFuture"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "234",
@@ -5009,13 +5007,13 @@
       "speaker": "清霜",
       "text": "嗯，說好了就算數。",
       "scene": "ending-tang-lantern",
-      "title": "翌年上元節・牽手看燈",
+      "title": "一年後・上元夜",
       "conditions": [
         "endingTang",
         "sharedFuture"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "235",
@@ -5025,13 +5023,13 @@
       "speaker": "清霜",
       "text": "還好當時有你陪我一起找。",
       "scene": "ending-tang-lantern",
-      "title": "翌年上元節・牽手看燈",
+      "title": "一年後・上元夜",
       "conditions": [
         "endingTang",
         "portalThanks"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "236",
@@ -5041,13 +5039,13 @@
       "speaker": "懷瑾",
       "text": "以後有事，也一起想辦法。",
       "scene": "ending-tang-lantern",
-      "title": "翌年上元節・牽手看燈",
+      "title": "一年後・上元夜",
       "conditions": [
         "endingTang",
         "portalThanks"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "286",
@@ -5057,12 +5055,12 @@
       "speaker": "懷瑾",
       "text": "那幅詩帖，我在落款旁加了一行小字，記下我們相遇的那天。",
       "scene": "ending-tang-lantern",
-      "title": "翌年上元節・牽手看燈",
+      "title": "一年後・上元夜",
       "conditions": [
         "endingTang"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "287",
@@ -5072,20 +5070,20 @@
       "speaker": "清霜",
       "text": "原來當初看不清楚的那行小字，記錄的就是我們的故事。那就讓一千年後的導覽員，替我們說這個故事吧。",
       "scene": "ending-tang-lantern",
-      "title": "翌年上元節・牽手看燈",
+      "title": "一年後・上元夜",
       "conditions": [
         "endingTang"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "238",
       "id": "D317",
       "kind": "line",
       "at": 238,
-      "speaker": "清霜",
-      "text": "回來才發現，現代只過了片刻。家人都好好的，我總算放心了。",
+      "speaker": "旁白",
+      "text": "回到現代，她發現只過了片刻，家人一切安好。",
       "scene": "ending-modern",
       "title": "回到現代數月後・博物館",
       "conditions": [
@@ -5107,7 +5105,7 @@
         "endingModern"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "239",
@@ -5122,7 +5120,7 @@
         "endingModern"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "240",
@@ -5130,7 +5128,7 @@
       "kind": "line",
       "at": 240,
       "speaker": "懷瑾",
-      "text": "數字我認得，但「14：30」是什麼意思？",
+      "text": "這「14：30」，是什麼時辰？",
       "scene": "ending-modern",
       "title": "回到現代數月後・博物館",
       "conditions": [
@@ -5145,7 +5143,7 @@
       "kind": "line",
       "at": 241,
       "speaker": "清霜",
-      "text": "就是下午兩點半，這時要帶學生參觀。",
+      "text": "下午兩點半。這次換我帶你熟悉新生活。",
       "scene": "ending-modern",
       "title": "回到現代數月後・博物館",
       "conditions": [
@@ -5168,7 +5166,7 @@
         "learnAgain"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "247",
@@ -5184,7 +5182,7 @@
         "learnAgain"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "242",
@@ -5199,7 +5197,7 @@
         "endingModern"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "243",
@@ -5214,7 +5212,7 @@
         "endingModern"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "244",
@@ -5222,7 +5220,7 @@
       "kind": "line",
       "at": 244,
       "speaker": "懷瑾",
-      "text": "知道了，沈老師。",
+      "text": "那就有勞沈老師了。",
       "scene": "ending-modern",
       "title": "回到現代數月後・博物館",
       "conditions": [
@@ -5244,7 +5242,7 @@
         "endingModern"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "245",
@@ -5259,7 +5257,7 @@
         "endingModern"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "290",
@@ -5267,7 +5265,7 @@
       "kind": "line",
       "at": 290,
       "speaker": "懷瑾",
-      "text": "落款旁多了一行字……是千里的筆跡：「友人懷瑾，隨所愛遠行。」",
+      "text": "落款旁是千里的字：「友人懷瑾，隨所愛遠行。」",
       "scene": "ending-modern-poem",
       "title": "博物館・詩帖前",
       "conditions": [
@@ -5282,7 +5280,7 @@
       "kind": "line",
       "at": 291,
       "speaker": "清霜（摸著玉佩）",
-      "text": "原來當初看不清楚的那行小字，記錄的就是我們的故事。他幫你守住了這幅字。同心結，我也還帶著。",
+      "text": "原來，當初看不清楚的小字，寫的就是我們的故事。",
       "scene": "ending-modern-poem",
       "title": "博物館・詩帖前",
       "conditions": [
@@ -5305,7 +5303,7 @@
         "nextFestival"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "251",
@@ -5321,7 +5319,7 @@
         "nextFestival"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "252",
@@ -5337,7 +5335,7 @@
         "sharedFuture"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "253",
@@ -5353,7 +5351,7 @@
         "sharedFuture"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "254",
@@ -5369,7 +5367,7 @@
         "portalThanks"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "255",
@@ -5385,7 +5383,7 @@
         "portalThanks"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "248",
@@ -5401,7 +5399,7 @@
         "hisFirstBrush"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "249",
@@ -5417,7 +5415,7 @@
         "hisFirstBrush"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     },
     {
       "key": "292",
@@ -5432,7 +5430,7 @@
         "endingModern"
       ],
       "canDelete": true,
-      "deleted": false
+      "deleted": true
     }
   ],
   "spoken": 377,
@@ -8019,7 +8017,7 @@
       },
       {
         "at": 215,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "portal-choice",
         "title": "選擇要生活的世界",
@@ -8041,7 +8039,7 @@
       },
       {
         "at": 217,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "portal-choice",
         "title": "選擇要生活的世界",
@@ -8052,7 +8050,7 @@
       },
       {
         "at": 218,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "portal-choice",
         "title": "選擇要生活的世界",
@@ -8128,7 +8126,7 @@
       },
       {
         "at": 230,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-tang",
         "title": "翌年上元節・顧府書房",
@@ -8139,7 +8137,7 @@
       },
       {
         "at": 231,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-tang",
         "title": "翌年上元節・顧府書房",
@@ -8150,7 +8148,7 @@
       },
       {
         "at": 224,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-tang",
         "title": "翌年上元節・顧府書房",
@@ -8161,7 +8159,7 @@
       },
       {
         "at": 225,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-tang",
         "title": "翌年上元節・顧府書房",
@@ -8172,7 +8170,7 @@
       },
       {
         "at": 228,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-tang",
         "title": "翌年上元節・顧府書房",
@@ -8183,7 +8181,7 @@
       },
       {
         "at": 229,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-tang",
         "title": "翌年上元節・顧府書房",
@@ -8194,7 +8192,7 @@
       },
       {
         "at": 281,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-tang",
         "title": "翌年上元節・顧府書房",
@@ -8205,7 +8203,7 @@
       },
       {
         "at": 282,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-tang",
         "title": "翌年上元節・顧府書房",
@@ -8216,7 +8214,7 @@
       },
       {
         "at": 226,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-tang",
         "title": "翌年上元節・顧府書房",
@@ -8227,7 +8225,7 @@
       },
       {
         "at": 227,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-tang",
         "title": "翌年上元節・顧府書房",
@@ -8241,7 +8239,7 @@
         "type": "line",
         "chapter": 4,
         "scene": "ending-tang-lantern",
-        "title": "翌年上元節・牽手看燈",
+        "title": "一年後・上元夜",
         "entries": [
           "283"
         ],
@@ -8252,7 +8250,7 @@
         "type": "line",
         "chapter": 4,
         "scene": "ending-tang-lantern",
-        "title": "翌年上元節・牽手看燈",
+        "title": "一年後・上元夜",
         "entries": [
           "232"
         ],
@@ -8263,7 +8261,7 @@
         "type": "line",
         "chapter": 4,
         "scene": "ending-tang-lantern",
-        "title": "翌年上元節・牽手看燈",
+        "title": "一年後・上元夜",
         "entries": [
           "284"
         ],
@@ -8271,10 +8269,10 @@
       },
       {
         "at": 285,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-tang-lantern",
-        "title": "翌年上元節・牽手看燈",
+        "title": "一年後・上元夜",
         "entries": [
           "285"
         ],
@@ -8282,10 +8280,10 @@
       },
       {
         "at": 233,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-tang-lantern",
-        "title": "翌年上元節・牽手看燈",
+        "title": "一年後・上元夜",
         "entries": [
           "233"
         ],
@@ -8293,10 +8291,10 @@
       },
       {
         "at": 234,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-tang-lantern",
-        "title": "翌年上元節・牽手看燈",
+        "title": "一年後・上元夜",
         "entries": [
           "234"
         ],
@@ -8304,10 +8302,10 @@
       },
       {
         "at": 235,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-tang-lantern",
-        "title": "翌年上元節・牽手看燈",
+        "title": "一年後・上元夜",
         "entries": [
           "235"
         ],
@@ -8315,10 +8313,10 @@
       },
       {
         "at": 236,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-tang-lantern",
-        "title": "翌年上元節・牽手看燈",
+        "title": "一年後・上元夜",
         "entries": [
           "236"
         ],
@@ -8326,10 +8324,10 @@
       },
       {
         "at": 286,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-tang-lantern",
-        "title": "翌年上元節・牽手看燈",
+        "title": "一年後・上元夜",
         "entries": [
           "286"
         ],
@@ -8337,10 +8335,10 @@
       },
       {
         "at": 287,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-tang-lantern",
-        "title": "翌年上元節・牽手看燈",
+        "title": "一年後・上元夜",
         "entries": [
           "287"
         ],
@@ -8368,7 +8366,7 @@
       },
       {
         "at": 288,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-modern",
         "title": "回到現代數月後・博物館",
@@ -8379,7 +8377,7 @@
       },
       {
         "at": 239,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-modern",
         "title": "回到現代數月後・博物館",
@@ -8412,7 +8410,7 @@
       },
       {
         "at": 246,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-modern",
         "title": "回到現代數月後・博物館",
@@ -8423,7 +8421,7 @@
       },
       {
         "at": 247,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-modern",
         "title": "回到現代數月後・博物館",
@@ -8434,7 +8432,7 @@
       },
       {
         "at": 242,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-modern",
         "title": "回到現代數月後・博物館",
@@ -8445,7 +8443,7 @@
       },
       {
         "at": 243,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-modern",
         "title": "回到現代數月後・博物館",
@@ -8467,7 +8465,7 @@
       },
       {
         "at": 289,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-modern-poem",
         "title": "博物館・詩帖前",
@@ -8478,7 +8476,7 @@
       },
       {
         "at": 245,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-modern-poem",
         "title": "博物館・詩帖前",
@@ -8511,7 +8509,7 @@
       },
       {
         "at": 250,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-modern-poem",
         "title": "博物館・詩帖前",
@@ -8522,7 +8520,7 @@
       },
       {
         "at": 251,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-modern-poem",
         "title": "博物館・詩帖前",
@@ -8533,7 +8531,7 @@
       },
       {
         "at": 252,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-modern-poem",
         "title": "博物館・詩帖前",
@@ -8544,7 +8542,7 @@
       },
       {
         "at": 253,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-modern-poem",
         "title": "博物館・詩帖前",
@@ -8555,7 +8553,7 @@
       },
       {
         "at": 254,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-modern-poem",
         "title": "博物館・詩帖前",
@@ -8566,7 +8564,7 @@
       },
       {
         "at": 255,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-modern-poem",
         "title": "博物館・詩帖前",
@@ -8577,7 +8575,7 @@
       },
       {
         "at": 248,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-modern-poem",
         "title": "博物館・詩帖前",
@@ -8588,7 +8586,7 @@
       },
       {
         "at": 249,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-modern-poem",
         "title": "博物館・詩帖前",
@@ -8599,7 +8597,7 @@
       },
       {
         "at": 292,
-        "type": "line",
+        "type": "skip",
         "chapter": 4,
         "scene": "ending-modern-poem",
         "title": "博物館・詩帖前",
@@ -17147,13 +17145,13 @@
     "order": {},
     "requests": {},
     "counts": {
-      "activeDialogue": 266,
+      "activeDialogue": 226,
       "dialogueSlots": 377,
       "pos": 251,
       "exam": 5
     }
   },
-  "revision": "public-650912dc415e3347c4b91739f5ab383f0ac87b5d8bfb568eb65256c448a180a7",
+  "revision": "public-e955af2a6becb59d2e82df9c21c74ebad71f5e117f4daba88ec2766ee26873c9",
   "publishEnabled": false,
   "busy": null
 }

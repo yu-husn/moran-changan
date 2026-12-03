@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796264382572",
+  "versionTag": "dialogue-editor-1796265795764",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "c065c80e864079c1b723964f8140c66e00d4e851289499a460bac3a09e2a12d0",
+  "gameSha256": "d21cc8ba3f2215eeb3005a5e0606201bae3d12a38d94cf0c5dd772438e8de60c",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
   "pngImages": 92,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 576861,
-      "sha256": "c065c80e864079c1b723964f8140c66e00d4e851289499a460bac3a09e2a12d0"
+      "bytes": 573363,
+      "sha256": "d21cc8ba3f2215eeb3005a5e0606201bae3d12a38d94cf0c5dd772438e8de60c"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -459,8 +459,8 @@
     },
     {
       "path": "review/index.html",
-      "bytes": 290987,
-      "sha256": "c193f38b24810758abbaccfc440a1a313b39f9f8e3b275f1ed8a6d51cd0268d7"
+      "bytes": 289700,
+      "sha256": "c2c449db19a13daba8b02e014fdc8ff8f1dab432f66e692914661a56abea0671"
     },
     {
       "path": "review/review.js",
@@ -479,18 +479,18 @@
     },
     {
       "path": "review/data.json",
-      "bytes": 446232,
-      "sha256": "1027d84f42cd6feb411c775359f7536d6ab6c36a76f9d67a42350503066c80df"
+      "bytes": 444927,
+      "sha256": "59e66a7bf4e03f7f2889409dd4bb5cdec043b3d3e1ef6bcb26aa537de7866cd1"
     },
     {
       "path": "review/dialogues.txt",
-      "bytes": 38547,
-      "sha256": "e69bfc195ed0378f7034c3336f15af2b41632f9248ae39f24d1d29c8b1e2236d"
+      "bytes": 36515,
+      "sha256": "21b323420ee6f3c6f838a356a283e801062ba5da2ef0e9b0fbf8658c2432432d"
     },
     {
       "path": "review/questions.json",
       "bytes": 154745,
-      "sha256": "eb68e606ac9765e3207522c9d115509903bbd48a1deb14dc28cb433f3d0eeeb3"
+      "sha256": "bcfcf777253d53c2767e8960e10ac40fa5a9b0ba2d9f9e92741628f3476055d3"
     },
     {
       "path": "review/questions.txt",
@@ -500,7 +500,7 @@
     {
       "path": "review/README.md",
       "bytes": 1000,
-      "sha256": "fa5f35a43a4461e27902155a5fb28965041c7724ba8981f463369f7b0302f1e1"
+      "sha256": "1444b48b68e437c01cd2e7e73fce69c3ebfee78a38ad828fadbbca37b46c1e5e"
     },
     {
       "path": "artwork-drafts/scene-study-window-whisper-approved-v6.png",
@@ -1210,13 +1210,13 @@
   ],
   "answerFreeGuidanceEntries": 245,
   "speakingCharacters": 11,
-  "checkedDialogueInstances": 266,
-  "storyDialogueInstances": 266,
+  "checkedDialogueInstances": 226,
+  "storyDialogueInstances": 226,
   "quotedClueInstances": 0,
-  "skippedDialogueSlots": 81,
+  "skippedDialogueSlots": 118,
   "followupOnlySlots": 3,
-  "removedDialogueSlots": 85,
-  "removedReplySlots": 55,
+  "removedDialogueSlots": 122,
+  "removedReplySlots": 58,
   "visualAssets": {
     "touhuBackground": "artwork-drafts/scene-touhu-garden-empty-v3.png",
     "touhuQuiver": "minigames/assets/touhu-wood-quiver-matching-v1.png",
@@ -1230,9 +1230,9 @@
   "updatedDate": "2026-12-03",
   "reviewEntry": "review/index.html",
   "reviewData": "review/data.json",
-  "reviewRevision": "public-650912dc415e3347c4b91739f5ab383f0ac87b5d8bfb568eb65256c448a180a7",
-  "reviewDataSha256": "1027d84f42cd6feb411c775359f7536d6ab6c36a76f9d67a42350503066c80df",
-  "activeReviewDialogue": 266,
+  "reviewRevision": "public-e955af2a6becb59d2e82df9c21c74ebad71f5e117f4daba88ec2766ee26873c9",
+  "reviewDataSha256": "59e66a7bf4e03f7f2889409dd4bb5cdec043b3d3e1ef6bcb26aa537de7866cd1",
+  "activeReviewDialogue": 226,
   "availableReviewPosQuestions": 251,
   "webpImages": 85
 }
