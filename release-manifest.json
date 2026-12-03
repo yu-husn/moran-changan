@@ -1,16 +1,16 @@
 {
   "title": "墨染長安：一筆相思",
   "releaseDate": "2026-11-27",
-  "versionTag": "dialogue-editor-1796256166638",
+  "versionTag": "dialogue-editor-1796257238722",
   "gameEntry": "minigames/index.html",
-  "gameSha256": "4ce577463ca75088d3b905c589286abbceacb95c5a8db745ade325fef9f83bfa",
+  "gameSha256": "9d242ca2129d180f9e7c201dd72e65ba5baa14d87bc76caaec939556cdbb9069",
   "officialBankSha256": "25bd3078426d22d94ee19743acbcf58a6995e367b37452b505eedb21a3068f43",
   "pngImages": 92,
   "files": [
     {
       "path": "minigames/index.html",
-      "bytes": 576849,
-      "sha256": "4ce577463ca75088d3b905c589286abbceacb95c5a8db745ade325fef9f83bfa"
+      "bytes": 576975,
+      "sha256": "9d242ca2129d180f9e7c201dd72e65ba5baa14d87bc76caaec939556cdbb9069"
     },
     {
       "path": "artwork-drafts/item-tongxin-jade-pendant-v1.png",
@@ -459,8 +459,8 @@
     },
     {
       "path": "review/index.html",
-      "bytes": 294111,
-      "sha256": "9e8fc48eca2d7058cf92c70067401209766ac979f272dbc15e1197409f298f13"
+      "bytes": 291101,
+      "sha256": "1ecf228bcf544b2befdbf88e9ce80e6253663b29818581176accae8a81b407b9"
     },
     {
       "path": "review/review.js",
@@ -479,8 +479,8 @@
     },
     {
       "path": "review/data.json",
-      "bytes": 452601,
-      "sha256": "c5eb6fb4c32c35b7b758a0e3309cab2889e7eeaa41cfe78e9a5c75780666e407"
+      "bytes": 446346,
+      "sha256": "17b123c3ec833339f50a0dcfb7f91b751faf52fc7be5236bfa17a073483e2e60"
     },
     {
       "path": "review/dialogues.txt",
@@ -490,7 +490,7 @@
     {
       "path": "review/questions.json",
       "bytes": 154745,
-      "sha256": "15ceac183873f33204bbdfc3c301ffdf4dd11ae4cb4bd17ce027f32e09fdd0ca"
+      "sha256": "5008cbf3c686809032b258044bc970b36307dae5e9f8edc31b81a3e68cc01e24"
     },
     {
       "path": "review/questions.txt",
@@ -1230,8 +1230,8 @@
   "updatedDate": "2026-12-03",
   "reviewEntry": "review/index.html",
   "reviewData": "review/data.json",
-  "reviewRevision": "public-18a9181a1744d18a7d784258f61c263a69a57983428d3cc9b78d832259e62a7b",
-  "reviewDataSha256": "c5eb6fb4c32c35b7b758a0e3309cab2889e7eeaa41cfe78e9a5c75780666e407",
+  "reviewRevision": "public-e7003e951bd84e11366e13b6fba240aa9a12797fa01d1350403c1b93356367eb",
+  "reviewDataSha256": "17b123c3ec833339f50a0dcfb7f91b751faf52fc7be5236bfa17a073483e2e60",
   "activeReviewDialogue": 266,
   "availableReviewPosQuestions": 251,
   "webpImages": 85
