@@ -3542,7 +3542,7 @@
       "kind": "line",
       "at": 172,
       "speaker": "懷瑾",
-      "text": "清霜，這代表我對你的仰慕之情，我想與你同心。",
+      "text": "清霜，這代表我對你的情意，我想與你同心。",
       "scene": "lantern-tongxin-lit",
       "title": "同心結燈海・十區全亮",
       "conditions": [],
@@ -17153,7 +17153,7 @@
       "exam": 5
     }
   },
-  "revision": "public-e7003e951bd84e11366e13b6fba240aa9a12797fa01d1350403c1b93356367eb",
+  "revision": "public-9858da819b6da842d34accbad1d4f2b12653ed7eb2ac10d572c1e389f049ee6e",
   "publishEnabled": false,
   "busy": null
 }
