@@ -912,7 +912,7 @@
       "kind": "line",
       "at": 64,
       "speaker": "清霜",
-      "text": "找到了！椅子這側的桌緣下有一道細縫，應該就是機關所在！",
+      "text": "找到了！仔細看，桌緣下有一道細縫，應該就是機關所在！",
       "scene": "luban",
       "title": "書桌裡的暗格",
       "conditions": [],
@@ -17448,7 +17448,7 @@
       "exam": 5
     }
   },
-  "revision": "public-42611815b0563c9104837444b7c5d85490f4559ce6e959d13e544dcfb867ab63",
+  "revision": "public-18a9181a1744d18a7d784258f61c263a69a57983428d3cc9b78d832259e62a7b",
   "publishEnabled": false,
   "busy": null
 }
