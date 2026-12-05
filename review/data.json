@@ -1558,7 +1558,7 @@
       "kind": "line",
       "at": 99,
       "speaker": "懷瑾",
-      "text": "投進了！第一次就這麼準！有初！",
+      "text": "投進了！第一次就這麼準！",
       "scene": "touhu-first-hit",
       "title": "庭園・第一箭投中了",
       "conditions": [],
@@ -17151,7 +17151,7 @@
       "exam": 5
     }
   },
-  "revision": "public-38000378c56d0652ca49d6c756317d819b48bcb3eda4965e8869eaf2c1c1755a",
+  "revision": "public-7ecf2b448dae71ff90f80c7e34e507765b4618fe4daa12a1fde6250b5f838fed",
   "publishEnabled": false,
   "busy": null
 }
